@@ -1,0 +1,651 @@
+<h1
+  align="left"
+  style="
+    font-size: 12pt;
+    margin-right: 6.5pt;
+    margin-top: 4pt;
+    margin-bottom: 6pt;
+    text-align: left;
+  "
+>
+  <b
+    ><font
+      size="2"
+      style="font-family: &quot;Arial&quot;; font-size: 10pt; font-weight: bold"
+      >TextToSpeechUnloadUserDictionary</font
+    ></b
+  >
+</h1>
+<p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
+  <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
+    >The </font
+  ><b
+    ><font
+      size="2"
+      style="
+        font-family: &quot;Helvetica&quot;;
+        font-size: 10pt;
+        font-weight: bold;
+      "
+      >TextToSpeechUnloadUserDictionary</font
+    ></b
+  ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
+    call unloads a user dictionary. You must unload any previously loaded
+    dictionary before you can load a new one. That is, only one user dictionary
+    can be loaded at a time.</font
+  >
+</p>
+<table width="522" cellspacing="0" cellpadding="1">
+  <tbody>
+    <tr valign="top">
+      <td width="18.39%">
+        <h3
+          align="left"
+          style="
+            font-size: 12pt;
+            margin-top: 2pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <b
+            ><font
+              size="2"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 10pt;
+                font-weight: bold;
+              "
+              >Syntax</font
+            ></b
+          >
+        </h3>
+      </td>
+      <td width="51.72%">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >MMRESULT </font
+          ><b
+            ><font
+              size="1"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                font-weight: bold;
+                letter-spacing: -0.25pt;
+              "
+              >TextToSpeechUnloadUserDictionary</font
+            ></b
+          >
+        </p>
+      </td>
+      <td width="29.89%">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <i
+            ><font
+              size="1"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                font-style: italic;
+                letter-spacing: -0.25pt;
+              "
+              >(LPTTS_HANDLE_T phTTS)</font
+            ></i
+          >
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="18.39%">
+        <h3
+          align="left"
+          style="
+            font-size: 12pt;
+            margin-top: 2pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <b
+            ><font
+              size="2"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 10pt;
+                font-weight: bold;
+              "
+              >Parameters</font
+            ></b
+          >
+        </h3>
+      </td>
+      <td width="33.33%">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <i
+            ><font
+              size="1"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                font-style: italic;
+                letter-spacing: -0.25pt;
+              "
+              >LPTTS_HANDLE_T phTTS</font
+            ></i
+          >
+        </p>
+      </td>
+      <td width="48.28%">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >Specifies a text-to-speech handle.</font
+          >
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="18.39%">
+        <h3
+          align="left"
+          style="
+            font-size: 12pt;
+            margin-top: 2pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <b
+            ><font
+              size="2"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 10pt;
+                font-weight: bold;
+              "
+              >Return Value</font
+            ></b
+          >
+        </h3>
+      </td>
+      <td width="81.61%" colspan="2">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >This call returns a value of type MMRESULT. The value is zero if
+            the call is successful. The return value is one of the following
+            constants:</font
+          >
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="51.72%" colspan="4">
+        <p
+          align="center"
+          style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
+        >
+          <b
+            ><font
+              size="1"
+              color="black"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                color: black;
+                font-weight: bold;
+                letter-spacing: -0.25pt;
+              "
+              >Constants</font
+            ></b
+          >
+        </p>
+      </td>
+      <td width="48.28%">
+        <p
+          align="center"
+          style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
+        >
+          <b
+            ><font
+              size="1"
+              color="black"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                color: black;
+                font-weight: bold;
+                letter-spacing: -0.25pt;
+              "
+              >Description</font
+            ></b
+          >
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="51.72%" colspan="4">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >MMSYSERR_NOERROR</font
+          >
+        </p>
+      </td>
+      <td width="48.28%">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >Normal successful completion (zero).</font
+          >
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="51.72%" colspan="4">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >MMSYSERR_INVALHANDLE</font
+          >
+        </p>
+      </td>
+      <td width="48.28%">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >The text-to-speech handle was invalid.</font
+          >
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="51.72%" colspan="4">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          &nbsp;
+        </p>
+      </td>
+      <td width="48.28%">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          &nbsp;
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="18.39%">
+        <h3
+          align="left"
+          style="
+            font-size: 12pt;
+            margin-top: 2pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <b
+            ><font
+              size="2"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 10pt;
+                font-weight: bold;
+              "
+              >Comments</font
+            ></b
+          >
+        </h3>
+      </td>
+      <td width="81.61%" colspan="2">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >A user dictionary is created using the User Dictionary Build tool.
+          </font>
+        </p>
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+            >If you build an application for the static version of DECtalk
+            Software, you must include the winmm.lib file in the list of input
+            files for the linker.</font
+          >
+        </p>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td width="18.39%">
+        <h3
+          align="left"
+          style="
+            font-size: 12pt;
+            margin-top: 2pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <b
+            ><font
+              size="2"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 10pt;
+                font-weight: bold;
+              "
+              >See Also</font
+            ></b
+          >
+        </h3>
+      </td>
+      <td width="81.61%" colspan="2">
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <a href="idh_sdk_1_dictionary_functions_unix_only.md"
+            ><img
+              src="btn_mini.gif"
+              border="0"
+              height="14"
+              width="14"
+              alt="btn_mini.gif" /></a
+          ><font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+          >
+          </font
+          ><a href="idh_sdk_1_dictionary_functions_unix_only.md"
+            ><font
+              size="1"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                color: black;
+                text-decoration: none;
+                letter-spacing: -0.25pt;
+              "
+              >Dictionary Functions (UNIX)</font
+            ></a
+          ><font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+          >
+          </font>
+        </p>
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <a href="idh_sdk_1_dictionary_functions_windows_only.md"
+            ><img
+              src="btn_mini.gif"
+              border="0"
+              height="14"
+              width="14"
+              alt="btn_mini.gif" /></a
+          ><font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+          >
+          </font
+          ><a href="idh_sdk_1_dictionary_functions_windows_only.md"
+            ><font
+              size="1"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                color: black;
+                text-decoration: none;
+                letter-spacing: -0.25pt;
+              "
+              >Dictionary Functions (Windows)</font
+            ></a
+          ><font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+          >
+          </font>
+        </p>
+        <p
+          align="left"
+          style="
+            margin-left: 5.05pt;
+            margin-right: 5.05pt;
+            margin-top: 3pt;
+            margin-bottom: 3pt;
+            text-align: left;
+          "
+        >
+          <a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+            ><img
+              src="btn_mini.gif"
+              border="0"
+              height="14"
+              width="14"
+              alt="btn_mini.gif" /></a
+          ><font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+          >
+          </font
+          ><a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+            ><font
+              size="1"
+              style="
+                font-family: &quot;Helvetica&quot;;
+                font-size: 9pt;
+                color: black;
+                text-decoration: none;
+                letter-spacing: -0.25pt;
+              "
+              >TextToSpeechLoadUserDictionary</font
+            ></a
+          ><font
+            size="1"
+            style="
+              font-family: &quot;Helvetica&quot;;
+              font-size: 9pt;
+              letter-spacing: -0.25pt;
+            "
+          >
+          </font>
+        </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
