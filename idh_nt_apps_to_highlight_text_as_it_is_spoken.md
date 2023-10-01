@@ -34,10 +34,10 @@
     to see a numbered graphic illustrating the following procedure.</font
   >
 </p>
-<table width="546" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="20.09%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -58,7 +58,7 @@
           >
         </p>
       </td>
-      <td width="10.53%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -66,7 +66,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="30.97%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -87,7 +87,7 @@
           >
         </p>
       </td>
-      <td width="38.41%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -109,8 +109,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.09%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -125,7 +125,7 @@
           Edit pull-down menu (1)<br />
         </p>
       </td>
-      <td width="10.53%">
+      <td>
         <p
           align="left"
           style="
@@ -149,7 +149,7 @@
           >
         </p>
       </td>
-      <td width="30.97%">
+      <td>
         <p
           align="left"
           style="
@@ -164,7 +164,7 @@
           Click Highlighting. ( 2 )<br />
         </p>
       </td>
-      <td width="38.41%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -188,8 +188,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.09%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -212,7 +212,7 @@
           >
         </p>
       </td>
-      <td width="10.53%">
+      <td>
         <p
           align="left"
           style="
@@ -236,7 +236,7 @@
           >
         </p>
       </td>
-      <td width="30.97%">
+      <td>
         <p
           align="left"
           style="
@@ -259,7 +259,7 @@
           </font>
         </p>
       </td>
-      <td width="38.41%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

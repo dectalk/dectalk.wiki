@@ -36,10 +36,10 @@
     integer.</font
   >
 </p>
-<table width="498" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <h3
           align="left"
           style="
@@ -62,7 +62,7 @@
           >
         </h3>
       </td>
-      <td width="36.14%">
+      <td>
         <p
           align="left"
           style="
@@ -95,7 +95,7 @@
           >
         </p>
       </td>
-      <td width="44.58%">
+      <td>
         <p
           align="left"
           style="
@@ -121,8 +121,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <h3
           align="left"
           style="
@@ -145,7 +145,7 @@
           >
         </h3>
       </td>
-      <td width="36.14%">
+      <td>
         <p
           align="left"
           style="
@@ -170,7 +170,7 @@
           >
         </p>
       </td>
-      <td width="44.58%">
+      <td>
         <p
           align="left"
           style="
@@ -194,8 +194,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <h3
           align="left"
           style="
@@ -218,7 +218,7 @@
           >
         </h3>
       </td>
-      <td width="80.72%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="

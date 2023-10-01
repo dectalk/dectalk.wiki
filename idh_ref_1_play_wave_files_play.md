@@ -46,10 +46,10 @@
     (wave-file, log-file, or speech-to-memory), then this command will fail.
   </font>
 </p>
-<table width="390" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -68,7 +68,7 @@
           >
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="
@@ -92,8 +92,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -112,7 +112,7 @@
           >
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="
@@ -136,8 +136,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -156,7 +156,7 @@
           >
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="
@@ -180,8 +180,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -200,7 +200,7 @@
           >
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="
@@ -224,8 +224,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -244,7 +244,7 @@
           >
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="
@@ -268,8 +268,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -288,7 +288,7 @@
           >
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="
@@ -312,8 +312,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -321,7 +321,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="
@@ -337,8 +337,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="36.92%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -357,7 +357,7 @@
           >
         </p>
       </td>
-      <td width="63.08%">
+      <td>
         <p
           align="left"
           style="

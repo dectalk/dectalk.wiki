@@ -60,10 +60,10 @@
     >To edit a text file:</font
   >
 </p>
-<table width="554" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.08%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -84,7 +84,7 @@
           >
         </p>
       </td>
-      <td width="10.38%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -92,7 +92,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="32.28%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -113,7 +113,7 @@
           >
         </p>
       </td>
-      <td width="39.26%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -135,8 +135,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.08%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -159,7 +159,7 @@
           >
         </p>
       </td>
-      <td width="10.38%">
+      <td>
         <p
           align="left"
           style="
@@ -183,7 +183,7 @@
           >
         </p>
       </td>
-      <td width="32.28%">
+      <td>
         <p
           align="left"
           style="
@@ -206,7 +206,7 @@
           >
         </p>
       </td>
-      <td width="39.26%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -222,8 +222,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.08%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -238,7 +238,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.38%">
+      <td>
         <p
           align="left"
           style="
@@ -262,7 +262,7 @@
           >
         </p>
       </td>
-      <td width="32.28%">
+      <td>
         <p
           align="left"
           style="
@@ -280,7 +280,7 @@
           and typing.<br />
         </p>
       </td>
-      <td width="39.26%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -296,8 +296,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.08%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -312,7 +312,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.38%">
+      <td>
         <p
           align="left"
           style="
@@ -336,7 +336,7 @@
           >
         </p>
       </td>
-      <td width="32.28%">
+      <td>
         <p
           align="left"
           style="
@@ -359,7 +359,7 @@
           >
         </p>
       </td>
-      <td width="39.26%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

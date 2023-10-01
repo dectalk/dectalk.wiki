@@ -264,10 +264,10 @@
     >_ is one of the following:</font
   >
 </p>
-<table width="496" cellspacing="0" cellpadding="1" style="margin-left: 120.6pt">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="42.03%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -277,7 +277,7 @@
           >
         </p>
       </td>
-      <td width="57.97%">
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -288,8 +288,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.03%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -299,7 +299,7 @@
           >
         </p>
       </td>
-      <td width="57.97%">
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -310,8 +310,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.03%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -321,7 +321,7 @@
           >
         </p>
       </td>
-      <td width="57.97%">
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -332,8 +332,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.03%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -343,7 +343,7 @@
           >
         </p>
       </td>
-      <td width="57.97%">
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -354,8 +354,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.03%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -365,7 +365,7 @@
           >
         </p>
       </td>
-      <td width="57.97%">
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -376,8 +376,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.03%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"
@@ -387,7 +387,7 @@
           >
         </p>
       </td>
-      <td width="57.97%">
+      <td>
         <p
           align="left"
           style="margin-top: 0pt; margin-bottom: 6pt; text-align: left"

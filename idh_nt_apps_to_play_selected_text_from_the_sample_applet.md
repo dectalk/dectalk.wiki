@@ -42,10 +42,10 @@
     to see a numbered graphic illustrating the following procedure.
   </font>
 </p>
-<table width="591" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="16.98%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -66,7 +66,7 @@
           >
         </p>
       </td>
-      <td width="9.75%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -74,7 +74,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="30.31%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -95,7 +95,7 @@
           >
         </p>
       </td>
-      <td width="42.97%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -117,8 +117,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="16.98%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -141,7 +141,7 @@
           >
         </p>
       </td>
-      <td width="9.75%">
+      <td>
         <p
           align="left"
           style="
@@ -165,7 +165,7 @@
           >
         </p>
       </td>
-      <td width="30.31%">
+      <td>
         <p
           align="left"
           style="
@@ -188,7 +188,7 @@
           </font>
         </p>
       </td>
-      <td width="42.97%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -204,8 +204,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="16.98%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -220,7 +220,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="9.75%">
+      <td>
         <p
           align="left"
           style="
@@ -244,7 +244,7 @@
           >
         </p>
       </td>
-      <td width="30.31%">
+      <td>
         <p
           align="left"
           style="
@@ -259,7 +259,7 @@
           Click the right mouse <br />(MB2 or 3) button.
         </p>
       </td>
-      <td width="42.97%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

@@ -34,10 +34,10 @@
     from the DECtalk Multi-Language (ML) engine.
   </font>
 </p>
-<table width="510" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.82%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -61,7 +61,7 @@
           >
         </p>
       </td>
-      <td width="38.82%">
+      <td>
         <p
           align="left"
           style="
@@ -94,7 +94,7 @@
           >
         </p>
       </td>
-      <td width="42.35%">
+      <td>
         <p
           align="left"
           style="
@@ -138,10 +138,10 @@
     </tr>
   </tbody>
 </table>
-<table width="504" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -165,7 +165,7 @@
           >
         </p>
       </td>
-      <td width="29.76%">
+      <td>
         <p
           align="left"
           style="
@@ -190,7 +190,7 @@
           >
         </p>
       </td>
-      <td width="51.19%">
+      <td>
         <p
           align="left"
           style="
@@ -214,8 +214,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -239,7 +239,7 @@
           >
         </p>
       </td>
-      <td width="29.76%">
+      <td>
         <p
           align="left"
           style="
@@ -261,7 +261,7 @@
           >
         </p>
       </td>
-      <td width="51.19%">
+      <td>
         <p
           align="left"
           style="
@@ -286,8 +286,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -311,7 +311,7 @@
           >
         </p>
       </td>
-      <td width="80.95%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -361,8 +361,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -386,7 +386,7 @@
           >
         </p>
       </td>
-      <td width="80.95%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="

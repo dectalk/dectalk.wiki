@@ -54,10 +54,10 @@
     >To save and compile a new dictionary:</font
   >
 </p>
-<table width="525" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.26%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -78,7 +78,7 @@
           >
         </p>
       </td>
-      <td width="10.96%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -86,7 +86,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="31.96%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -107,7 +107,7 @@
           >
         </p>
       </td>
-      <td width="38.81%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -129,8 +129,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.26%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -153,7 +153,7 @@
           >
         </p>
       </td>
-      <td width="10.96%">
+      <td>
         <p
           align="left"
           style="
@@ -177,7 +177,7 @@
           >
         </p>
       </td>
-      <td width="31.96%">
+      <td>
         <p
           align="left"
           style="
@@ -192,7 +192,7 @@
           (2)<br /><br />Save (3)<br /><br />Save As... (4) <br />
         </p>
       </td>
-      <td width="38.81%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -216,8 +216,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.26%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -240,7 +240,7 @@
           >
         </p>
       </td>
-      <td width="10.96%">
+      <td>
         <p
           align="left"
           style="
@@ -264,7 +264,7 @@
           >
         </p>
       </td>
-      <td width="31.96%">
+      <td>
         <p
           align="left"
           style="
@@ -286,7 +286,7 @@
           >
         </p>
       </td>
-      <td width="38.81%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -331,10 +331,10 @@
     >To save and compile an existing dictionary:</font
   >
 </p>
-<table width="524" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.72%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -355,7 +355,7 @@
           >
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -363,7 +363,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="31.45%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -384,7 +384,7 @@
           >
         </p>
       </td>
-      <td width="38.86%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -406,8 +406,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.72%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -430,7 +430,7 @@
           >
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -454,7 +454,7 @@
           >
         </p>
       </td>
-      <td width="31.45%">
+      <td>
         <p
           align="left"
           style="
@@ -467,7 +467,7 @@
           Choose Open from the File menu to open an existing file.<br />
         </p>
       </td>
-      <td width="38.86%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -493,8 +493,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.72%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -509,7 +509,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -533,7 +533,7 @@
           >
         </p>
       </td>
-      <td width="31.45%">
+      <td>
         <p
           align="left"
           style="
@@ -546,7 +546,7 @@
           Edit the file as described in the topic To build a user dictionary.<br />
         </p>
       </td>
-      <td width="38.86%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -562,8 +562,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.72%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -586,7 +586,7 @@
           >
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -610,7 +610,7 @@
           >
         </p>
       </td>
-      <td width="31.45%">
+      <td>
         <p
           align="left"
           style="
@@ -624,7 +624,7 @@
           the dictionary, pull down the File menu (1) and click Save (3).<br />
         </p>
       </td>
-      <td width="38.86%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -648,8 +648,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.72%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -672,7 +672,7 @@
           >
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -696,7 +696,7 @@
           >
         </p>
       </td>
-      <td width="31.45%">
+      <td>
         <p
           align="left"
           style="
@@ -718,7 +718,7 @@
           >
         </p>
       </td>
-      <td width="38.86%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

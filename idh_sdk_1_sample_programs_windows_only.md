@@ -21,10 +21,10 @@
     >Sample programs include:</font
   >
 </p>
-<table width="462" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="20.78%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -47,7 +47,7 @@
           >
         </p>
       </td>
-      <td width="79.22%">
+      <td>
         <p
           align="left"
           style="
@@ -72,8 +72,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.78%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -96,7 +96,7 @@
           >
         </p>
       </td>
-      <td width="79.22%">
+      <td>
         <p
           align="left"
           style="
@@ -121,8 +121,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.78%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -145,7 +145,7 @@
           >
         </p>
       </td>
-      <td width="79.22%">
+      <td>
         <p
           align="left"
           style="
@@ -169,8 +169,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.78%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -193,7 +193,7 @@
           >
         </p>
       </td>
-      <td width="79.22%">
+      <td>
         <p
           align="left"
           style="

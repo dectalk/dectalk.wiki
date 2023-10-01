@@ -91,10 +91,10 @@
 >
   &nbsp;
 </p>
-<table width="438" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -120,7 +120,7 @@
           >
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="
@@ -144,8 +144,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -171,7 +171,7 @@
           >
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="
@@ -195,8 +195,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -222,7 +222,7 @@
           >
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="
@@ -246,8 +246,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -273,7 +273,7 @@
           >
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="
@@ -297,8 +297,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -324,7 +324,7 @@
           >
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="
@@ -348,8 +348,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -375,7 +375,7 @@
           >
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="
@@ -399,8 +399,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -415,7 +415,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="
@@ -431,8 +431,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="35.62%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -458,7 +458,7 @@
           >
         </p>
       </td>
-      <td width="64.38%">
+      <td>
         <p
           align="left"
           style="

@@ -16,10 +16,10 @@
     ></b
   >
 </h1>
-<table width="474" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="28.09%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -42,7 +42,7 @@
           >
         </p>
       </td>
-      <td width="71.91%">
+      <td>
         <p
           align="left"
           style="

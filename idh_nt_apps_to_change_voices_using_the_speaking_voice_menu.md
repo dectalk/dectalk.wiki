@@ -42,10 +42,10 @@
     to see a numbered graphic illustrating the following procedure.
   </font>
 </p>
-<table width="531" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="20.32%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -66,7 +66,7 @@
           >
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -74,7 +74,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="31.60%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -95,7 +95,7 @@
           >
         </p>
       </td>
-      <td width="37.25%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -117,8 +117,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -141,7 +141,7 @@
           </font>
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="left"
           style="
@@ -165,7 +165,7 @@
           >
         </p>
       </td>
-      <td width="31.60%">
+      <td>
         <p
           align="left"
           style="
@@ -180,7 +180,7 @@
           Select the desired speaking voice from the Voice menu. (2)<br />
         </p>
       </td>
-      <td width="37.25%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -196,8 +196,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -212,7 +212,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="left"
           style="
@@ -236,7 +236,7 @@
           >
         </p>
       </td>
-      <td width="31.60%">
+      <td>
         <p
           align="left"
           style="
@@ -259,7 +259,7 @@
           >
         </p>
       </td>
-      <td width="37.25%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

@@ -34,10 +34,10 @@
     to see a numbered graphic illustrating the following procedure.</font
   >
 </p>
-<table width="561" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.16%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -58,7 +58,7 @@
           >
         </p>
       </td>
-      <td width="10.26%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -66,7 +66,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="33.12%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -87,7 +87,7 @@
           >
         </p>
       </td>
-      <td width="38.46%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -109,8 +109,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.16%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -133,7 +133,7 @@
           >
         </p>
       </td>
-      <td width="10.26%">
+      <td>
         <p
           align="left"
           style="
@@ -157,7 +157,7 @@
           >
         </p>
       </td>
-      <td width="33.12%">
+      <td>
         <p
           align="left"
           style="
@@ -173,7 +173,7 @@
           is defined in the dectalk.ini file and is loaded if available.<br />
         </p>
       </td>
-      <td width="38.46%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -197,8 +197,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.16%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -213,7 +213,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.26%">
+      <td>
         <p
           align="left"
           style="
@@ -237,7 +237,7 @@
           >
         </p>
       </td>
-      <td width="33.12%">
+      <td>
         <p
           align="left"
           style="
@@ -261,7 +261,7 @@
           >
         </p>
       </td>
-      <td width="38.46%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

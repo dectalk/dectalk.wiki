@@ -58,10 +58,10 @@
     >To associate a macro with a toolbar button:</font
   >
 </p>
-<table width="548" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.59%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -82,7 +82,7 @@
           >
         </p>
       </td>
-      <td width="10.50%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -90,7 +90,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="29.74%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -111,7 +111,7 @@
           >
         </p>
       </td>
-      <td width="41.17%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -135,10 +135,10 @@
     </tr>
   </tbody>
 </table>
-<table width="547" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.62%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -153,7 +153,7 @@
           Word dialog <br />Tools menu <br />
         </p>
       </td>
-      <td width="10.51%">
+      <td>
         <p
           align="left"
           style="
@@ -177,7 +177,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -200,7 +200,7 @@
           </font>
         </p>
       </td>
-      <td width="38.34%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -224,8 +224,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.62%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -248,7 +248,7 @@
           >
         </p>
       </td>
-      <td width="10.51%">
+      <td>
         <p
           align="left"
           style="
@@ -272,7 +272,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -287,7 +287,7 @@
           Select the Toolbars tab and click on Macros (2).<br />
         </p>
       </td>
-      <td width="38.34%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -303,8 +303,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.62%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -319,7 +319,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.51%">
+      <td>
         <p
           align="left"
           style="
@@ -343,7 +343,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -358,7 +358,7 @@
           Locate the macro you created and click the name. (3)<br />
         </p>
       </td>
-      <td width="38.34%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -374,8 +374,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.62%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -390,7 +390,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.51%">
+      <td>
         <p
           align="left"
           style="
@@ -414,7 +414,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -439,7 +439,7 @@
           >(4)<br />
         </p>
       </td>
-      <td width="38.34%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -455,8 +455,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.62%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -479,7 +479,7 @@
           >
         </p>
       </td>
-      <td width="10.51%">
+      <td>
         <p
           align="left"
           style="
@@ -503,7 +503,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -526,7 +526,7 @@
           >(4)<br />
         </p>
       </td>
-      <td width="38.34%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -558,8 +558,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.62%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -590,7 +590,7 @@
           >
         </p>
       </td>
-      <td width="10.51%">
+      <td>
         <p
           align="left"
           style="
@@ -614,7 +614,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -629,7 +629,7 @@
           Click the button you want to associate with the DECtalk macro. (6)<br />
         </p>
       </td>
-      <td width="38.34%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -653,8 +653,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.62%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -669,7 +669,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.51%">
+      <td>
         <p
           align="left"
           style="
@@ -693,7 +693,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -716,7 +716,7 @@
           >
         </p>
       </td>
-      <td width="38.34%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

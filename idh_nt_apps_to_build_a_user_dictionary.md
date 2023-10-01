@@ -61,10 +61,10 @@
     >To create or modify dictionary entries:</font
   >
 </p>
-<table width="524" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.54%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -85,7 +85,7 @@
           >
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -93,7 +93,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="32.77%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -114,7 +114,7 @@
           >
         </p>
       </td>
-      <td width="37.72%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -136,8 +136,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.54%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -151,7 +151,7 @@
           DECtalk Software (1) program group <br />
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -175,7 +175,7 @@
           >
         </p>
       </td>
-      <td width="32.77%">
+      <td>
         <p
           align="left"
           style="
@@ -198,7 +198,7 @@
           </font>
         </p>
       </td>
-      <td width="37.72%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -223,8 +223,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.54%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -246,7 +246,7 @@
           >
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -270,7 +270,7 @@
           >
         </p>
       </td>
-      <td width="32.77%">
+      <td>
         <p
           align="left"
           style="
@@ -287,7 +287,7 @@
           entering words directly.<br />
         </p>
       </td>
-      <td width="37.72%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -312,8 +312,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.54%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -335,7 +335,7 @@
           >
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -359,7 +359,7 @@
           >
         </p>
       </td>
-      <td width="70.49%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -400,8 +400,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.54%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -416,7 +416,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -440,7 +440,7 @@
           >
         </p>
       </td>
-      <td width="32.91%">
+      <td>
         <p
           align="left"
           style="
@@ -456,7 +456,7 @@
           Yugoslavian name Jovicic sounds like<br /><br />Yoeveecheech<br />
         </p>
       </td>
-      <td width="37.58%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -474,8 +474,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.54%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -490,7 +490,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -514,7 +514,7 @@
           >
         </p>
       </td>
-      <td width="32.91%">
+      <td>
         <p
           align="left"
           style="
@@ -530,7 +530,7 @@
           and click Pronounce Word. (5)<br />
         </p>
       </td>
-      <td width="37.58%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -554,8 +554,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.54%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -570,7 +570,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.97%">
+      <td>
         <p
           align="left"
           style="
@@ -594,7 +594,7 @@
           >
         </p>
       </td>
-      <td width="70.49%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="

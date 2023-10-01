@@ -34,10 +34,10 @@
     to see a numbered graphic illustrating the following procedure.</font
   >
 </p>
-<table width="543" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="16.56%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -58,7 +58,7 @@
           >
         </p>
       </td>
-      <td width="10.60%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -66,7 +66,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="33.11%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -87,7 +87,7 @@
           >
         </p>
       </td>
-      <td width="39.74%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -109,8 +109,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="16.56%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -133,7 +133,7 @@
           >
         </p>
       </td>
-      <td width="10.60%">
+      <td>
         <p
           align="left"
           style="
@@ -157,7 +157,7 @@
           >
         </p>
       </td>
-      <td width="33.11%">
+      <td>
         <p
           align="left"
           style="
@@ -181,7 +181,7 @@
           </font>
         </p>
       </td>
-      <td width="39.74%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

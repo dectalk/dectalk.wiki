@@ -3,13 +3,7 @@
   style="position:absolute; left:0; top:0; height:30 z-index:1; visibility:visible"
 >
   <form name="IndexInputForm" onsubmit="IndexInputSubmit(); return false;">
-    <table
-      width="120%"
-      bgcolor="#c0c0c0"
-      cellspacing="0"
-      cellpadding="5"
-      border="2"
-    >
+    <table bgcolor="#c0c0c0" border="2">
       <tbody>
         <tr>
           <td>

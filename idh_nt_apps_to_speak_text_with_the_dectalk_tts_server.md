@@ -47,10 +47,10 @@
     >To speak text in a Microsoft Word .doc file:
   </font>
 </p>
-<table width="387" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="34.06%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -71,7 +71,7 @@
           >
         </p>
       </td>
-      <td width="14.86%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -92,7 +92,7 @@
           >
         </p>
       </td>
-      <td width="51.08%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -116,10 +116,10 @@
     </tr>
   </tbody>
 </table>
-<table width="561" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="20.30%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -151,7 +151,7 @@
           >
         </p>
       </td>
-      <td width="10.26%">
+      <td>
         <p
           align="left"
           style="
@@ -175,7 +175,7 @@
           >
         </p>
       </td>
-      <td width="34.19%">
+      <td>
         <p
           align="left"
           style="
@@ -206,7 +206,7 @@
           >
         </p>
       </td>
-      <td width="35.26%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -222,8 +222,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.30%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -238,7 +238,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.26%">
+      <td>
         <p
           align="left"
           style="
@@ -262,7 +262,7 @@
           >
         </p>
       </td>
-      <td width="34.19%">
+      <td>
         <p
           align="left"
           style="
@@ -293,7 +293,7 @@
           ><br />
         </p>
       </td>
-      <td width="35.26%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -318,8 +318,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.30%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -350,7 +350,7 @@
           >
         </p>
       </td>
-      <td width="10.26%">
+      <td>
         <p
           align="left"
           style="
@@ -374,7 +374,7 @@
           >
         </p>
       </td>
-      <td width="34.19%">
+      <td>
         <p
           align="left"
           style="
@@ -414,7 +414,7 @@
           >
         </p>
       </td>
-      <td width="35.26%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

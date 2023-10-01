@@ -34,10 +34,10 @@
     DECtalk Software.</font
   >
 </p>
-<table width="498" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -61,7 +61,7 @@
           >
         </p>
       </td>
-      <td width="48.19%">
+      <td>
         <p
           align="left"
           style="
@@ -97,7 +97,7 @@
           >
         </p>
       </td>
-      <td width="32.53%">
+      <td>
         <p
           align="left"
           style="
@@ -123,8 +123,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -148,7 +148,7 @@
           >
         </p>
       </td>
-      <td width="27.71%">
+      <td>
         <p
           align="left"
           style="
@@ -173,7 +173,7 @@
           >
         </p>
       </td>
-      <td width="53.01%">
+      <td>
         <p
           align="left"
           style="
@@ -188,8 +188,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -213,7 +213,7 @@
           >
         </p>
       </td>
-      <td width="27.71%">
+      <td>
         <p
           align="left"
           style="
@@ -235,7 +235,7 @@
           >
         </p>
       </td>
-      <td width="53.01%">
+      <td>
         <p
           align="left"
           style="
@@ -259,8 +259,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -284,7 +284,7 @@
           >
         </p>
       </td>
-      <td width="80.72%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -310,8 +310,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.28%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -325,7 +325,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="80.72%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="

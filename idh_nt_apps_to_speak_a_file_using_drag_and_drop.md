@@ -16,10 +16,10 @@
     ></b
   >
 </h1>
-<table width="567" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="26.43%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -40,7 +40,7 @@
           >
         </p>
       </td>
-      <td width="10.15%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -48,7 +48,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="30.66%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -69,7 +69,7 @@
           >
         </p>
       </td>
-      <td width="32.77%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -91,8 +91,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="26.43%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -115,7 +115,7 @@
           >
         </p>
       </td>
-      <td width="10.15%">
+      <td>
         <p
           align="left"
           style="
@@ -140,7 +140,7 @@
           >
         </p>
       </td>
-      <td width="30.66%">
+      <td>
         <p
           align="left"
           style="
@@ -160,7 +160,7 @@
           desktop.
         </p>
       </td>
-      <td width="32.77%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

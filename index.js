@@ -21,6 +21,13 @@ for (const file of fs.readdirSync(".")) {
         $(el).attr("href", href.replace(".htm", ""))
       }
     })
+    $("table, tr, td, th, tbody, thead, tfoot").each((i, el) => {
+      $(el).removeAttr("width")
+      $(el).removeAttr("style")
+      $(el).removeAttr("valign")
+      $(el).removeAttr("cellspacing")
+      $(el).removeAttr("cellpadding")
+    })
   
     fs.writeFileSync(file.replace(".htm", ".md"), await prettier.format($("body").html(), { parser: "html" }));
   })();

@@ -1,4 +1,4 @@
-<table width="100%">
+<table>
   <tbody>
     <tr>
       <td bgcolor="#c0c0c0">

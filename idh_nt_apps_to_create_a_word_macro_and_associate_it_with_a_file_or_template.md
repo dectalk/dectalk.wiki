@@ -49,10 +49,10 @@
     >To create a Word macro:</font
   >
 </p>
-<table width="531" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.06%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -73,7 +73,7 @@
           >
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -81,7 +81,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="33.86%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -102,7 +102,7 @@
           >
         </p>
       </td>
-      <td width="37.25%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -124,8 +124,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.06%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -148,7 +148,7 @@
           >
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="left"
           style="
@@ -172,7 +172,7 @@
           >
         </p>
       </td>
-      <td width="33.86%">
+      <td>
         <p
           align="left"
           style="
@@ -187,7 +187,7 @@
           Select Macro from the Tools Menu. (1)<br />
         </p>
       </td>
-      <td width="37.25%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -227,8 +227,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.06%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -259,7 +259,7 @@
           >
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="left"
           style="
@@ -283,7 +283,7 @@
           >
         </p>
       </td>
-      <td width="33.86%">
+      <td>
         <p
           align="left"
           style="
@@ -306,7 +306,7 @@
           >(3)<br />
         </p>
       </td>
-      <td width="37.25%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -322,8 +322,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="18.06%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -346,7 +346,7 @@
           >(2)<br />
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="left"
           style="
@@ -370,7 +370,7 @@
           >
         </p>
       </td>
-      <td width="33.86%">
+      <td>
         <p
           align="left"
           style="
@@ -401,7 +401,7 @@
           >
         </p>
       </td>
-      <td width="37.25%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -435,10 +435,10 @@
     </tr>
   </tbody>
 </table>
-<table width="597" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="16.06%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -469,7 +469,7 @@
           >
         </p>
       </td>
-      <td width="9.64%">
+      <td>
         <p
           align="left"
           style="
@@ -493,7 +493,7 @@
           >
         </p>
       </td>
-      <td width="74.30%">
+      <td>
         <p
           align="left"
           style="
@@ -957,10 +957,10 @@
     </tr>
   </tbody>
 </table>
-<table width="531" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.06%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -983,7 +983,7 @@
           </font>
         </p>
       </td>
-      <td width="10.84%">
+      <td>
         <p
           align="left"
           style="
@@ -1007,7 +1007,7 @@
           >
         </p>
       </td>
-      <td width="34.70%">
+      <td>
         <p
           align="left"
           style="
@@ -1031,7 +1031,7 @@
           >
         </p>
       </td>
-      <td width="36.41%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

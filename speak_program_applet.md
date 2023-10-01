@@ -49,10 +49,10 @@
     alt="ebx_361438578.gif"
   />
 </p>
-<table width="456" cellspacing="0" cellpadding="1" style="margin-left: 9pt">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="100.00%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="
@@ -77,8 +77,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="10.53%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -96,7 +96,7 @@
           >
         </p>
       </td>
-      <td width="38.16%">
+      <td>
         <p
           align="left"
           style="
@@ -112,7 +112,7 @@
           >
         </p>
       </td>
-      <td width="9.21%">
+      <td>
         <p
           align="left"
           style="
@@ -130,7 +130,7 @@
           >
         </p>
       </td>
-      <td width="42.11%">
+      <td>
         <p
           align="left"
           style="
@@ -147,8 +147,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="10.53%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -166,7 +166,7 @@
           >
         </p>
       </td>
-      <td width="38.16%">
+      <td>
         <p
           align="left"
           style="
@@ -182,7 +182,7 @@
           </font>
         </p>
       </td>
-      <td width="9.21%">
+      <td>
         <p
           align="left"
           style="
@@ -200,7 +200,7 @@
           >
         </p>
       </td>
-      <td width="42.11%">
+      <td>
         <p
           align="left"
           style="
@@ -217,8 +217,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="10.53%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -236,7 +236,7 @@
           >
         </p>
       </td>
-      <td width="38.16%">
+      <td>
         <p
           align="left"
           style="
@@ -252,7 +252,7 @@
           >
         </p>
       </td>
-      <td width="51.32%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="

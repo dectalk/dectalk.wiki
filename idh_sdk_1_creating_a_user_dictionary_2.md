@@ -23,10 +23,10 @@
     while the text-to-speech system is active.</font
   >
 </p>
-<table width="522" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="17.24%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -47,7 +47,7 @@
           >
         </p>
       </td>
-      <td width="33.33%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -68,7 +68,7 @@
           >
         </p>
       </td>
-      <td width="49.43%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -90,8 +90,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.24%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -107,7 +107,7 @@
           >
         </p>
       </td>
-      <td width="33.33%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -123,7 +123,7 @@
           >
         </p>
       </td>
-      <td width="49.43%">
+      <td>
         <p
           align="left"
           style="
@@ -247,8 +247,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.24%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -264,7 +264,7 @@
           >
         </p>
       </td>
-      <td width="33.33%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -280,7 +280,7 @@
           >
         </p>
       </td>
-      <td width="49.43%">
+      <td>
         <p
           align="left"
           style="

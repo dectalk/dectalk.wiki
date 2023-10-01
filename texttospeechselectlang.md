@@ -33,10 +33,10 @@
     call selects a loaded language for a program thread.</font
   >
 </p>
-<table width="504" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -60,7 +60,7 @@
           >
         </p>
       </td>
-      <td width="38.10%">
+      <td>
         <p
           align="left"
           style="
@@ -93,7 +93,7 @@
           >
         </p>
       </td>
-      <td width="42.86%">
+      <td>
         <p
           align="left"
           style="
@@ -108,8 +108,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -133,7 +133,7 @@
           >
         </p>
       </td>
-      <td width="33.33%">
+      <td>
         <p
           align="left"
           style="
@@ -158,7 +158,7 @@
           >
         </p>
       </td>
-      <td width="47.62%">
+      <td>
         <p
           align="left"
           style="
@@ -181,8 +181,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -196,7 +196,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="33.33%">
+      <td>
         <p
           align="left"
           style="
@@ -221,7 +221,7 @@
           >
         </p>
       </td>
-      <td width="47.62%">
+      <td>
         <p
           align="left"
           style="
@@ -245,8 +245,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -270,7 +270,7 @@
           >
         </p>
       </td>
-      <td width="33.33%">
+      <td>
         <p
           align="left"
           style="
@@ -292,7 +292,7 @@
           >
         </p>
       </td>
-      <td width="47.62%">
+      <td>
         <p
           align="left"
           style="
@@ -315,8 +315,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -340,7 +340,7 @@
           >
         </p>
       </td>
-      <td width="80.95%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -363,8 +363,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="19.05%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -388,7 +388,7 @@
           >
         </p>
       </td>
-      <td width="80.95%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="

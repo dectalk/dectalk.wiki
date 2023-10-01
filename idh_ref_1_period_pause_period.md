@@ -33,10 +33,10 @@
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   &nbsp;
 </p>
-<table width="336" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -55,7 +55,7 @@
           >
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -72,8 +72,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -92,7 +92,7 @@
           >
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -109,8 +109,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -129,7 +129,7 @@
           >
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -146,8 +146,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -166,7 +166,7 @@
           >
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -183,8 +183,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -203,7 +203,7 @@
           >
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -220,8 +220,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -240,7 +240,7 @@
           >
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -257,8 +257,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -266,7 +266,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -275,8 +275,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -295,7 +295,7 @@
           >
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -312,8 +312,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="42.86%">
+    <tr>
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -321,7 +321,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="57.14%">
+      <td>
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"

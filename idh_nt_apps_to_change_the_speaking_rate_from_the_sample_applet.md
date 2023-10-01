@@ -48,10 +48,10 @@
     speaks a file or a section of a file.
   </font>
 </p>
-<table width="566" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="17.70%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -72,7 +72,7 @@
           >
         </p>
       </td>
-      <td width="10.16%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -80,7 +80,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="31.60%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -101,7 +101,7 @@
           >
         </p>
       </td>
-      <td width="40.55%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -123,8 +123,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.70%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -148,7 +148,7 @@
           >
         </p>
       </td>
-      <td width="10.16%">
+      <td>
         <p
           align="left"
           style="
@@ -172,7 +172,7 @@
           >
         </p>
       </td>
-      <td width="31.60%">
+      <td>
         <p
           align="left"
           style="
@@ -190,7 +190,7 @@
           (5)<br />
         </p>
       </td>
-      <td width="40.55%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -238,8 +238,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.70%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -262,7 +262,7 @@
           >
         </p>
       </td>
-      <td width="10.16%">
+      <td>
         <p
           align="left"
           style="
@@ -286,7 +286,7 @@
           >
         </p>
       </td>
-      <td width="31.60%">
+      <td>
         <p
           align="left"
           style="
@@ -310,7 +310,7 @@
           >
         </p>
       </td>
-      <td width="40.55%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

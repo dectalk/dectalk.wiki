@@ -117,10 +117,10 @@
     type MMRESULT. The values can be found in the ttsapi.h file.</font
   >
 </p>
-<table width="390" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="center"
           style="
@@ -146,8 +146,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -170,8 +170,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -194,8 +194,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -218,8 +218,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -242,8 +242,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -266,8 +266,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -290,8 +290,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -314,8 +314,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -338,8 +338,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -362,8 +362,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -386,8 +386,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -410,8 +410,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -434,8 +434,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="100.00%">
+    <tr>
+      <td>
         <p
           align="left"
           style="

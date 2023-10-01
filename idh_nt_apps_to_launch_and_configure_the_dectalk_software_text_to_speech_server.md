@@ -63,10 +63,10 @@
     >To launch and configure the DECtalk Software Text-To-Speech Server:</font
   >
 </p>
-<table width="548" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="18.30%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -87,7 +87,7 @@
           >
         </p>
       </td>
-      <td width="10.49%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -95,7 +95,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="37.58%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -116,7 +116,7 @@
           >
         </p>
       </td>
-      <td width="33.63%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -138,8 +138,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.91%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -162,7 +162,7 @@
           >
         </p>
       </td>
-      <td width="10.49%">
+      <td>
         <p
           align="left"
           style="
@@ -186,7 +186,7 @@
           >
         </p>
       </td>
-      <td width="35.52%">
+      <td>
         <p
           align="left"
           style="
@@ -229,7 +229,7 @@
           to go to help on associating a macro with a toolbar button.) <br />
         </p>
       </td>
-      <td width="36.07%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -261,8 +261,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.91%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -285,7 +285,7 @@
           >
         </p>
       </td>
-      <td width="10.49%">
+      <td>
         <p
           align="left"
           style="
@@ -309,7 +309,7 @@
           >
         </p>
       </td>
-      <td width="35.52%">
+      <td>
         <p
           align="left"
           style="
@@ -349,7 +349,7 @@
           ><br />
         </p>
       </td>
-      <td width="36.07%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -381,8 +381,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.91%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -413,7 +413,7 @@
           >
         </p>
       </td>
-      <td width="10.49%">
+      <td>
         <p
           align="left"
           style="
@@ -437,7 +437,7 @@
           >
         </p>
       </td>
-      <td width="35.52%">
+      <td>
         <p
           align="left"
           style="
@@ -460,7 +460,7 @@
           >
         </p>
       </td>
-      <td width="36.07%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -476,8 +476,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.91%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -492,7 +492,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.49%">
+      <td>
         <p
           align="left"
           style="
@@ -516,7 +516,7 @@
           >
         </p>
       </td>
-      <td width="35.52%">
+      <td>
         <p
           align="left"
           style="
@@ -531,7 +531,7 @@
           Click the Test button (7) to preview your selections.<br />
         </p>
       </td>
-      <td width="36.07%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -547,8 +547,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.91%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -563,7 +563,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.49%">
+      <td>
         <p
           align="left"
           style="
@@ -587,7 +587,7 @@
           >
         </p>
       </td>
-      <td width="35.52%">
+      <td>
         <p
           align="left"
           style="
@@ -602,7 +602,7 @@
           Adjust the settings until you produce the desired result.<br />
         </p>
       </td>
-      <td width="36.07%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -618,8 +618,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="17.91%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -634,7 +634,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.49%">
+      <td>
         <p
           align="left"
           style="
@@ -658,7 +658,7 @@
           >
         </p>
       </td>
-      <td width="35.52%">
+      <td>
         <p
           align="left"
           style="
@@ -681,7 +681,7 @@
           >
         </p>
       </td>
-      <td width="36.07%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

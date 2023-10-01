@@ -28,10 +28,10 @@
 >
   &nbsp;
 </p>
-<table width="444" cellspacing="0" cellpadding="2">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="55.41%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -52,7 +52,7 @@
           >
         </p>
       </td>
-      <td width="44.59%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -74,8 +74,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="55.41%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -126,7 +126,7 @@
           </font>
         </p>
       </td>
-      <td width="44.59%">
+      <td>
         <p
           align="left"
           style="
@@ -150,8 +150,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="55.41%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -202,7 +202,7 @@
           </font>
         </p>
       </td>
-      <td width="44.59%">
+      <td>
         <p
           align="left"
           style="

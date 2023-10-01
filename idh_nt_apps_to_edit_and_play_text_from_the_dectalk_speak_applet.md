@@ -35,10 +35,10 @@
     to see a numbered graphic illustrating the following procedure.</font
   >
 </p>
-<table width="540" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="20.32%">
+    <tr>
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -59,7 +59,7 @@
           >
         </p>
       </td>
-      <td width="10.65%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -67,7 +67,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="33.53%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -88,7 +88,7 @@
           >
         </p>
       </td>
-      <td width="35.50%">
+      <td>
         <p
           align="center"
           style="margin-top: 2.05pt; margin-bottom: 3.95pt; text-align: center"
@@ -110,8 +110,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -147,7 +147,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.65%">
+      <td>
         <p
           align="left"
           style="
@@ -171,7 +171,7 @@
           >
         </p>
       </td>
-      <td width="33.53%">
+      <td>
         <p
           align="left"
           style="
@@ -194,7 +194,7 @@
           >
         </p>
       </td>
-      <td width="35.50%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -218,8 +218,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -242,7 +242,7 @@
           >
         </p>
       </td>
-      <td width="10.65%">
+      <td>
         <p
           align="left"
           style="
@@ -266,7 +266,7 @@
           >
         </p>
       </td>
-      <td width="33.53%">
+      <td>
         <p
           align="left"
           style="
@@ -290,7 +290,7 @@
           >
         </p>
       </td>
-      <td width="35.50%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -315,8 +315,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -339,7 +339,7 @@
           >
         </p>
       </td>
-      <td width="10.65%">
+      <td>
         <p
           align="left"
           style="
@@ -363,7 +363,7 @@
           >
         </p>
       </td>
-      <td width="33.53%">
+      <td>
         <p
           align="left"
           style="
@@ -378,7 +378,7 @@
           Select the range of text you want to edit or play. (5)<br />
         </p>
       </td>
-      <td width="35.50%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -394,8 +394,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -410,7 +410,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.65%">
+      <td>
         <p
           align="left"
           style="
@@ -434,7 +434,7 @@
           >
         </p>
       </td>
-      <td width="33.53%">
+      <td>
         <p
           align="left"
           style="
@@ -451,7 +451,7 @@
           a single sentence for DECtalk Software to speak.<br />
         </p>
       </td>
-      <td width="35.50%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -467,8 +467,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -483,7 +483,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="10.65%">
+      <td>
         <p
           align="left"
           style="
@@ -507,7 +507,7 @@
           >
         </p>
       </td>
-      <td width="33.53%">
+      <td>
         <p
           align="left"
           style="
@@ -522,7 +522,7 @@
           Click on the face of the voice you want to speak. (6)<br />
         </p>
       </td>
-      <td width="35.50%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -538,8 +538,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="20.32%" bgcolor="#e5e5e5">
+    <tr>
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="
@@ -562,7 +562,7 @@
           </font>
         </p>
       </td>
-      <td width="10.65%">
+      <td>
         <p
           align="left"
           style="
@@ -586,7 +586,7 @@
           >
         </p>
       </td>
-      <td width="33.53%">
+      <td>
         <p
           align="left"
           style="
@@ -610,7 +610,7 @@
           </font>
         </p>
       </td>
-      <td width="35.50%" bgcolor="#e5e5e5">
+      <td bgcolor="#e5e5e5">
         <p
           align="left"
           style="

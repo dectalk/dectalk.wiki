@@ -58,10 +58,10 @@
     applet.</font
   >
 </p>
-<table width="456" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="55.82%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -87,7 +87,7 @@
           >
         </p>
       </td>
-      <td width="6.55%">
+      <td>
         <p
           align="left"
           style="
@@ -102,7 +102,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="37.63%">
+      <td>
         <p
           align="left"
           style="
@@ -118,8 +118,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -138,7 +138,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="
@@ -212,8 +212,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -232,7 +232,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="
@@ -504,8 +504,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -524,7 +524,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="
@@ -793,8 +793,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -813,7 +813,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="
@@ -864,8 +864,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -884,7 +884,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="
@@ -948,8 +948,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -968,7 +968,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="
@@ -1022,8 +1022,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -1042,7 +1042,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="
@@ -1094,8 +1094,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="7.89%" colspan="4">
+    <tr>
+      <td colspan="4">
         <p
           align="left"
           style="margin-top: 2pt; margin-bottom: 2.5pt; text-align: left"
@@ -1114,7 +1114,7 @@
           >
         </p>
       </td>
-      <td width="92.11%">
+      <td>
         <p
           align="left"
           style="

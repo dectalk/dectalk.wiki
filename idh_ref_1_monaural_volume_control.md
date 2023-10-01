@@ -26,10 +26,10 @@
     range of 0 to 99.</font
   >
 </p>
-<table width="420" cellspacing="0" cellpadding="1">
+<table>
   <tbody>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -55,7 +55,7 @@
           >
         </p>
       </td>
-      <td width="65.71%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -79,8 +79,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -106,7 +106,7 @@
           >
         </p>
       </td>
-      <td width="65.71%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -130,8 +130,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -157,7 +157,7 @@
           >
         </p>
       </td>
-      <td width="65.71%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -181,8 +181,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -210,7 +210,7 @@
           >
         </p>
       </td>
-      <td width="12.86%">
+      <td>
         <p
           align="left"
           style="
@@ -236,7 +236,7 @@
           >
         </p>
       </td>
-      <td width="52.86%">
+      <td>
         <p
           align="left"
           style="
@@ -260,8 +260,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -276,7 +276,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="12.86%">
+      <td>
         <p
           align="left"
           style="
@@ -302,7 +302,7 @@
           >
         </p>
       </td>
-      <td width="52.86%">
+      <td>
         <p
           align="left"
           style="
@@ -326,8 +326,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -342,7 +342,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="12.86%">
+      <td>
         <p
           align="left"
           style="
@@ -368,7 +368,7 @@
           >
         </p>
       </td>
-      <td width="52.86%">
+      <td>
         <p
           align="left"
           style="
@@ -392,8 +392,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -421,7 +421,7 @@
           >
         </p>
       </td>
-      <td width="65.71%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -445,8 +445,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -472,7 +472,7 @@
           >
         </p>
       </td>
-      <td width="65.71%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -496,8 +496,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -512,7 +512,7 @@
           &nbsp;
         </p>
       </td>
-      <td width="65.71%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
@@ -528,8 +528,8 @@
         </p>
       </td>
     </tr>
-    <tr valign="top">
-      <td width="34.29%">
+    <tr>
+      <td>
         <p
           align="left"
           style="
@@ -555,7 +555,7 @@
           >
         </p>
       </td>
-      <td width="65.71%" colspan="2">
+      <td colspan="2">
         <p
           align="left"
           style="
