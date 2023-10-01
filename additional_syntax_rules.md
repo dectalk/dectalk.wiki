@@ -129,7 +129,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >DECtalk Software interprets text between brackets as </font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps_phoneme.md');"
+    href="javascript:BSSCPopup('idh_nt_apps_phoneme');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >phonemes</font
@@ -137,7 +137,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     only after the [:</font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps_phoneme_arpabet_command.md');"
+    href="javascript:BSSCPopup('idh_nt_apps_phoneme_arpabet_command');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >phoneme arpabet</font

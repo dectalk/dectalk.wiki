@@ -25,7 +25,7 @@
     callback routine defined in the startup function. On Windows, the
     information is passed back through window messages or callback routines,
     depending on which startup function was called. See the </font
-  ><a href="idh_sdk_2_dectalk_software_api_function_calls.md"
+  ><a href="idh_sdk_2_dectalk_software_api_function_calls"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >DECtalk Software API Calls</font
     ></a
@@ -43,13 +43,13 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Both the </font
-  ><a href="idh_sdk_1_window_procedure_example.md"
+  ><a href="idh_sdk_1_window_procedure_example"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >window procedures</font
     ></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     and the </font
-  ><a href="idh_sdk_1_callback_routine_example.md"
+  ><a href="idh_sdk_1_callback_routine_example"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >callback routines</font
     ></a
@@ -75,7 +75,7 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >one for </font
-  ><a href="idh_sdk_1_error_messages.md"
+  ><a href="idh_sdk_1_error_messages"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >error and status messages</font
     ></a
@@ -98,7 +98,7 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >one for </font
-  ><a href="idh_sdk_1_index_mark_messages.md"
+  ><a href="idh_sdk_1_index_mark_messages"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >index marks</font
     ></a
@@ -121,7 +121,7 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >one to return </font
-  ><a href="idh_sdk_1_buffer_messages.md"
+  ><a href="idh_sdk_1_buffer_messages"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >memory buffers</font
     ></a

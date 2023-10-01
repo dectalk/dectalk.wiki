@@ -87,7 +87,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+          <a href="idh_sdk_2_texttospeechloaduserdictionary"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -103,7 +103,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+          ><a href="idh_sdk_2_texttospeechloaduserdictionary"
             ><font
               size="1"
               style="
@@ -163,7 +163,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+          <a href="idh_sdk_2_texttospeechunloaduserdictionary"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -179,7 +179,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+          ><a href="idh_sdk_2_texttospeechunloaduserdictionary"
             ><font
               size="1"
               style="

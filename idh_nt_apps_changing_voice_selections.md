@@ -41,7 +41,7 @@
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Each </font
-  ><a href="idh_nt_apps_dectalk_voices_and_their_associated_values.md"
+  ><a href="idh_nt_apps_dectalk_voices_and_their_associated_values"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >voice selection</font
     ></a

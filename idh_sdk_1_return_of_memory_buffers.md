@@ -72,7 +72,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_phonemic_symbols.md"
+  <a href="idh_ref_3_phonemic_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -81,7 +81,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_phonemic_symbols.md"
+  ><a href="idh_ref_3_phonemic_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -119,7 +119,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_2_index_marks_for_speech_status.md"
+  <a href="idh_ref_2_index_marks_for_speech_status"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -128,7 +128,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_2_index_marks_for_speech_status.md"
+  ><a href="idh_ref_2_index_marks_for_speech_status"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -181,7 +181,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >When the memory buffer, a </font
-  ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h.md"
+  ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_BUFFER_T</font
     ></a

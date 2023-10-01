@@ -87,7 +87,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechsync.md"
+          <a href="idh_sdk_2_texttospeechsync"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -103,7 +103,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsync.md"
+          ><a href="idh_sdk_2_texttospeechsync"
             ><font
               size="1"
               style="

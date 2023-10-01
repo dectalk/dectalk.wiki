@@ -87,7 +87,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechpause.md"
+          <a href="idh_sdk_2_texttospeechpause"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -103,7 +103,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechpause.md"
+          ><a href="idh_sdk_2_texttospeechpause"
             ><font
               size="1"
               style="
@@ -163,7 +163,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechresume.md"
+          <a href="idh_sdk_2_texttospeechresume"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -179,7 +179,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechresume.md"
+          ><a href="idh_sdk_2_texttospeechresume"
             ><font
               size="1"
               style="
@@ -239,7 +239,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechreset.md"
+          <a href="idh_sdk_2_texttospeechreset"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -255,7 +255,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechreset.md"
+          ><a href="idh_sdk_2_texttospeechreset"
             ><font
               size="1"
               style="

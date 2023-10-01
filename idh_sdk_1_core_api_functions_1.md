@@ -100,7 +100,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+          <a href="idh_sdk_2_texttospeechstartup_windows_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -116,7 +116,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+          ><a href="idh_sdk_2_texttospeechstartup_windows_only"
             ><font
               size="1"
               style="
@@ -137,7 +137,7 @@
             "
           >
           </font
-          ><br /><br /><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+          ><br /><br /><a href="idh_sdk_2_texttospeechstartup_unix_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -153,7 +153,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+          ><a href="idh_sdk_2_texttospeechstartup_unix_only"
             ><font
               size="1"
               style="
@@ -329,7 +329,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartupex.md"
+          <a href="idh_sdk_2_texttospeechstartupex"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -345,7 +345,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartupex.md"
+          ><a href="idh_sdk_2_texttospeechstartupex"
             ><font
               size="1"
               style="
@@ -419,7 +419,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechspeak.md"
+          <a href="idh_sdk_2_texttospeechspeak"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -435,7 +435,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechspeak.md"
+          ><a href="idh_sdk_2_texttospeechspeak"
             ><font
               size="1"
               style="
@@ -495,7 +495,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechshutdown.md"
+          <a href="idh_sdk_2_texttospeechshutdown"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -511,7 +511,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechshutdown.md"
+          ><a href="idh_sdk_2_texttospeechshutdown"
             ><font
               size="1"
               style="

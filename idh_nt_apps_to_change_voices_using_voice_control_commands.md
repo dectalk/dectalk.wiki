@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_changing_dectalk_software_voices.md"
+  <a href="idh_nt_apps_changing_dectalk_software_voices"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -30,7 +30,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
     Click </font
-  ><a href="idh_nt_apps_changing_dectalk_software_voices.md"
+  ><a href="idh_nt_apps_changing_dectalk_software_voices"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

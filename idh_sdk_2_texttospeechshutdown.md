@@ -511,7 +511,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+          <a href="idh_sdk_2_texttospeechstartup_unix_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -527,7 +527,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+          ><a href="idh_sdk_2_texttospeechstartup_unix_only"
             ><font
               size="1"
               style="
@@ -558,7 +558,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+          <a href="idh_sdk_2_texttospeechstartup_windows_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -574,7 +574,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+          ><a href="idh_sdk_2_texttospeechstartup_windows_only"
             ><font
               size="1"
               style="
@@ -606,7 +606,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartupex.md"
+          <a href="idh_sdk_2_texttospeechstartupex"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -622,7 +622,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartupex.md"
+          ><a href="idh_sdk_2_texttospeechstartupex"
             ><font
               size="1"
               style="

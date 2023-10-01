@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_components_of_the_user_dictionary_build_tool.md"
+  <a href="idh_nt_apps_components_of_the_user_dictionary_build_tool"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -30,7 +30,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
     Click </font
-  ><a href="idh_nt_apps_components_of_the_user_dictionary_build_tool.md"
+  ><a href="idh_nt_apps_components_of_the_user_dictionary_build_tool"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -46,7 +46,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps_user_dictionary_builder.md');"
+    href="javascript:BSSCPopup('idh_nt_apps_user_dictionary_builder');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >User Dictionary Build Tool</font
@@ -188,7 +188,7 @@
             predefined or not pronounced as desired in the DECtalk Software user
             dictionary. A word-pronunciation pair is a word, followed by its </font
           ><a
-            href="javascript:BSSCPopup('idh_nt_apps_phoneme.md');"
+            href="javascript:BSSCPopup('idh_nt_apps_phoneme');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -291,7 +291,7 @@
             "
             >A pop-up dialog box that opens up a dictionary definition file </font
           ><a
-            href="javascript:BSSCPopup('idh_nt_apps__tab_file.md');"
+            href="javascript:BSSCPopup('idh_nt_apps__tab_file');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -379,7 +379,7 @@
           >
             Compiles the current file to a</font
           ><a
-            href="javascript:BSSCPopup('idh_nt_apps__dic_file.md');"
+            href="javascript:BSSCPopup('idh_nt_apps__dic_file');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"

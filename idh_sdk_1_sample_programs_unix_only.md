@@ -345,7 +345,7 @@
   &nbsp;
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_building_sample_programs.md"
+  <a href="idh_sdk_1_building_sample_programs"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -354,7 +354,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_building_sample_programs.md"
+  ><a href="idh_sdk_1_building_sample_programs"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Building Sample Programs</font
     ></a
@@ -362,7 +362,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_header_files.md"
+  <a href="idh_sdk_1_header_files"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -371,7 +371,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_header_files.md"
+  ><a href="idh_sdk_1_header_files"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Header Files</font
     ></a
@@ -379,7 +379,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_shareable_libraries.md"
+  <a href="idh_sdk_1_shareable_libraries"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -388,7 +388,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_shareable_libraries.md"
+  ><a href="idh_sdk_1_shareable_libraries"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Shareable Libraries</font
     ></a

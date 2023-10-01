@@ -35,7 +35,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+    href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -45,7 +45,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
   ><a
-    href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+    href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Creating a Word macro and associating it with a file or document
       template</font
@@ -54,7 +54,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+  <a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -63,7 +63,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+  ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Associating the macro with a button, menu selection, or hot key</font
     ></a
@@ -72,7 +72,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+    href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -82,7 +82,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
   ><a
-    href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+    href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Launching the DECtalk TTS Server and speaking the text</font
     ></a
@@ -90,7 +90,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+  <a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -99,7 +99,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+  ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Speaking the text from within the document</font
     ></a

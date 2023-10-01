@@ -49,7 +49,7 @@
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+  <a href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -62,7 +62,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+  ><a href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Edit and play text</font
     ></a
@@ -75,7 +75,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+    href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -85,7 +85,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
   ><a
-    href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+    href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Change the speaking rate</font
     ></a
@@ -93,8 +93,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a
-    href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet.md"
+  <a href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -103,8 +102,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a
-    href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet.md"
+  ><a href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Load a user dictionary</font
     ></a
@@ -113,7 +111,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application.md"
+    href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -123,7 +121,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
   ><a
-    href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application.md"
+    href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Save text as a WAVE file</font
     ></a
@@ -137,7 +135,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_to_highlight_text_as_it_is_spoken.md"
+  <a href="idh_nt_apps_to_highlight_text_as_it_is_spoken"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -146,7 +144,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken.md"
+  ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
       Highlight text as it is spoken</font
     ></a

@@ -85,7 +85,7 @@
     </font></i
   ><font size="1" style="font-family: &quot;Arial&quot;; font-size: 9pt"
     >See </font
-  ><a href="supported_sapi_functions.md"
+  ><a href="supported_sapi_functions"
     ><font size="1" style="font-family: &quot;Arial&quot;; font-size: 9pt"
       >Supported SAPI Functions (Windows 95/98/ME/NT/2000 Only)</font
     ></a
@@ -116,7 +116,7 @@
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_core_api_functions_1.md"
+  <a href="idh_sdk_1_core_api_functions_1"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -125,7 +125,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_core_api_functions_1.md"
+  ><a href="idh_sdk_1_core_api_functions_1"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Core API Calls</font
     ></a
@@ -133,7 +133,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_audio_output_control_functions_1.md"
+  <a href="idh_sdk_1_audio_output_control_functions_1"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -142,7 +142,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_audio_output_control_functions_1.md"
+  ><a href="idh_sdk_1_audio_output_control_functions_1"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Audio Output Control</font
     ></a
@@ -150,7 +150,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_blocking_synchronization_function_1.md"
+  <a href="idh_sdk_1_blocking_synchronization_function_1"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -159,7 +159,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_blocking_synchronization_function_1.md"
+  ><a href="idh_sdk_1_blocking_synchronization_function_1"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Blocking Synchronization</font
     ></a
@@ -167,7 +167,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_control_and_status_functions_1.md"
+  <a href="idh_sdk_1_control_and_status_functions_1"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -176,7 +176,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_control_and_status_functions_1.md"
+  ><a href="idh_sdk_1_control_and_status_functions_1"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Control and Status</font
     ></a
@@ -184,7 +184,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_special_text_to_speech_modes_1.md"
+  <a href="idh_sdk_1_special_text_to_speech_modes_1"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -193,7 +193,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_special_text_to_speech_modes_1.md"
+  ><a href="idh_sdk_1_special_text_to_speech_modes_1"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Special Text-To-Speech Modes</font
     ></a
@@ -201,7 +201,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_loading_and_unloading_a_user_dictionary_1.md"
+  <a href="idh_sdk_1_loading_and_unloading_a_user_dictionary_1"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -210,7 +210,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_loading_and_unloading_a_user_dictionary_1.md"
+  ><a href="idh_sdk_1_loading_and_unloading_a_user_dictionary_1"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Loading and Unloading a User Dictionary</font
     ></a

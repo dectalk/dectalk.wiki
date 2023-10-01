@@ -58,7 +58,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="javascript:BSSCPopup('idh_ref_1_monaural_volume_control.md');"
+    href="javascript:BSSCPopup('idh_ref_1_monaural_volume_control');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><b
       ><font
@@ -75,7 +75,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="javascript:BSSCPopup('idh_ref_1_stereo_volume_control.md');"
+    href="javascript:BSSCPopup('idh_ref_1_stereo_volume_control');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><b
       ><font

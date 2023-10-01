@@ -86,7 +86,7 @@
             text-align: center;
           "
         >
-          <a href="what_s_new_in_dectalk_v4_61.md"
+          <a href="what_s_new_in_dectalk_v4_61"
             ><font
               size="2"
               style="font-family: &quot;Arial&quot;; font-size: 10pt"
@@ -108,7 +108,7 @@
             text-align: center;
           "
         >
-          <a href="what_s_new_in_dectalk_software_v4_6.md"
+          <a href="what_s_new_in_dectalk_software_v4_6"
             ><font
               size="2"
               style="font-family: &quot;Arial&quot;; font-size: 10pt"
@@ -252,7 +252,7 @@
             text-align: center;
           "
         >
-          <a href="idh_nt_apps_about_the_sample_applet.md"
+          <a href="idh_nt_apps_about_the_sample_applet"
             ><font
               size="2"
               style="font-family: &quot;Arial&quot;; font-size: 10pt"
@@ -276,7 +276,7 @@
             text-align: center;
           "
         >
-          <a href="idh_nt_apps_using_the_dectalk_software_speak_applet1.md"
+          <a href="idh_nt_apps_using_the_dectalk_software_speak_applet1"
             ><font
               size="2"
               style="font-family: &quot;Arial&quot;; font-size: 10pt"
@@ -296,7 +296,7 @@
             text-align: center;
           "
         >
-          <a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+          <a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
             ><font
               size="2"
               style="font-family: &quot;Arial&quot;; font-size: 10pt"
@@ -316,8 +316,7 @@
             text-align: center;
           "
         >
-          <a
-            href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+          <a href="idh_nt_apps_running_dectalk_software_from_other_applications"
             ><font
               size="2"
               style="font-family: &quot;Arial&quot;; font-size: 10pt"
@@ -337,7 +336,7 @@
             text-align: center;
           "
         >
-          <a href="idh_nt_apps_using_the_say_command_line_applet.md"
+          <a href="idh_nt_apps_using_the_say_command_line_applet"
             ><font
               size="2"
               style="font-family: &quot;Arial&quot;; font-size: 10pt"

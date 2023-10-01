@@ -527,7 +527,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopeninmemory.md"
+          <a href="idh_sdk_2_texttospeechopeninmemory"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -543,7 +543,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+          ><a href="idh_sdk_2_texttospeechopeninmemory"
             ><font
               size="1"
               style="
@@ -575,7 +575,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenlogfile.md"
+          <a href="idh_sdk_2_texttospeechopenlogfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -591,7 +591,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+          ><a href="idh_sdk_2_texttospeechopenlogfile"
             ><font
               size="1"
               style="
@@ -623,7 +623,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          <a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -639,7 +639,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><font
               size="1"
               style="
@@ -671,7 +671,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechresume.md"
+          <a href="idh_sdk_2_texttospeechresume"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -687,7 +687,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechresume.md"
+          ><a href="idh_sdk_2_texttospeechresume"
             ><font
               size="1"
               style="
@@ -719,7 +719,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechsync.md"
+          <a href="idh_sdk_2_texttospeechsync"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -735,7 +735,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsync.md"
+          ><a href="idh_sdk_2_texttospeechsync"
             ><font
               size="1"
               style="
@@ -823,7 +823,7 @@
             "
             >Note that the TextToSpeechPause() call will NOT resume audio output
             if the text-to-speech system has been paused by the </font
-          ><a href="idh_sdk_2_texttospeechpause.md"
+          ><a href="idh_sdk_2_texttospeechpause"
             ><font
               size="1"
               style="
@@ -882,7 +882,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopeninmemory.md"
+          <a href="idh_sdk_2_texttospeechopeninmemory"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -898,7 +898,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+          ><a href="idh_sdk_2_texttospeechopeninmemory"
             ><font
               size="1"
               style="
@@ -930,7 +930,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenlogfile.md"
+          <a href="idh_sdk_2_texttospeechopenlogfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -946,7 +946,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+          ><a href="idh_sdk_2_texttospeechopenlogfile"
             ><font
               size="1"
               style="
@@ -978,7 +978,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          <a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -994,7 +994,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><font
               size="1"
               style="
@@ -1025,7 +1025,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechreset.md"
+          <a href="idh_sdk_2_texttospeechreset"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1041,7 +1041,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechreset.md"
+          ><a href="idh_sdk_2_texttospeechreset"
             ><font
               size="1"
               style="
@@ -1072,7 +1072,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechresume.md"
+          <a href="idh_sdk_2_texttospeechresume"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1088,7 +1088,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechresume.md"
+          ><a href="idh_sdk_2_texttospeechresume"
             ><font
               size="1"
               style="
@@ -1119,7 +1119,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechspeak.md"
+          <a href="idh_sdk_2_texttospeechspeak"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1135,7 +1135,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechspeak.md"
+          ><a href="idh_sdk_2_texttospeechspeak"
             ><font
               size="1"
               style="
@@ -1167,7 +1167,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechsync.md"
+          <a href="idh_sdk_2_texttospeechsync"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1183,7 +1183,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsync.md"
+          ><a href="idh_sdk_2_texttospeechsync"
             ><font
               size="1"
               style="

@@ -564,7 +564,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenlogfile.md"
+          <a href="idh_sdk_2_texttospeechopenlogfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -580,7 +580,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+          ><a href="idh_sdk_2_texttospeechopenlogfile"
             ><font
               size="1"
               style="

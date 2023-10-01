@@ -213,7 +213,7 @@
     >The *lpLanguageParamsArray element is a pointer to an array of structures
     of type </font
   ><a
-    href="javascript:BSSCPopup('idh_sdk_2_the_langauge_params_t_structure_ttsapi_h.md');"
+    href="javascript:BSSCPopup('idh_sdk_2_the_langauge_params_t_structure_ttsapi_h');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >LANGUAGE_PARAMS_T</font
@@ -235,7 +235,7 @@
   "
 >
   <a
-    href="javascript:BSSCPopup('idh_sdk_2_tts_american_english_1_ttsapi_h.md');"
+    href="javascript:BSSCPopup('idh_sdk_2_tts_american_english_1_ttsapi_h');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_AMERICAN_ENGLISH</font
@@ -258,7 +258,7 @@
   "
 >
   <a
-    href="javascript:BSSCPopup('idh_sdk_2_proper_name_pronunciation_0x00000001_ttsapi_h.md');"
+    href="javascript:BSSCPopup('idh_sdk_2_proper_name_pronunciation_0x00000001_ttsapi_h');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >PROPER_NAME_PRONUNCIATION</font

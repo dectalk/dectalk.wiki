@@ -33,7 +33,7 @@
     call lists the current capabilities of the DECtalk Software by filling in
     the structure of type </font
   ><a
-    href="javascript:BSSCPopup('idh_sdk_2_tts_caps_t_structure_ttsapi_h.md');"
+    href="javascript:BSSCPopup('idh_sdk_2_tts_caps_t_structure_ttsapi_h');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_CAPS_T</font

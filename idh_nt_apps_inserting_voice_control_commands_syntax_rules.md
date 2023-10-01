@@ -20,7 +20,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Before you can use DECtalk Software </font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps_voice_control_command.md');"
+    href="javascript:BSSCPopup('idh_nt_apps_voice_control_command');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >in-line commands</font

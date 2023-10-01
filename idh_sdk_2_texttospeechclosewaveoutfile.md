@@ -544,7 +544,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          <a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -560,7 +560,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><font
               size="1"
               style="

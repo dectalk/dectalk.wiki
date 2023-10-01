@@ -363,7 +363,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+          <a href="idh_sdk_1_callback_routines_and_window_procedures"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -379,7 +379,7 @@
             "
           >
             Click </font
-          ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+          ><a href="idh_sdk_1_callback_routines_and_window_procedures"
             ><font
               size="1"
               style="
@@ -552,7 +552,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_own_audio_device_0x00000001_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_own_audio_device_0x00000001_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -644,7 +644,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_report_open_error_0x00000002_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_report_open_error_0x00000002_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -715,7 +715,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_do_not_use_audio_device_0x80000000_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_do_not_use_audio_device_0x80000000_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"

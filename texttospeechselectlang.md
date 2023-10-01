@@ -399,7 +399,7 @@
             text-align: left;
           "
         >
-          <a href="texttospeechcloselang.md"
+          <a href="texttospeechcloselang"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -415,7 +415,7 @@
             "
           >
           </font
-          ><a href="texttospeechcloselang.md"
+          ><a href="texttospeechcloselang"
             ><font
               size="1"
               style="
@@ -447,7 +447,7 @@
             text-align: left;
           "
         >
-          <a href="texttospeechenumlangs.md"
+          <a href="texttospeechenumlangs"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -463,7 +463,7 @@
             "
           >
           </font
-          ><a href="texttospeechenumlangs.md"
+          ><a href="texttospeechenumlangs"
             ><font
               size="1"
               style="
@@ -495,7 +495,7 @@
             text-align: left;
           "
         >
-          <a href="texttospeechstartlang.md"
+          <a href="texttospeechstartlang"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -511,7 +511,7 @@
             "
           >
           </font
-          ><a href="texttospeechstartlang.md"
+          ><a href="texttospeechstartlang"
             ><font
               size="1"
               style="

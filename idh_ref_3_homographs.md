@@ -69,7 +69,7 @@
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_homograph_phonetics_a.md"
+  <a href="idh_ref_3_homograph_phonetics_a"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -78,7 +78,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_homograph_phonetics_a.md"
+  ><a href="idh_ref_3_homograph_phonetics_a"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homograph Phonetics - (A)</font
     ></a
@@ -86,7 +86,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_homograph_phonetics_b_c.md"
+  <a href="idh_ref_3_homograph_phonetics_b_c"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -95,7 +95,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_homograph_phonetics_b_c.md"
+  ><a href="idh_ref_3_homograph_phonetics_b_c"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homograph Phonetics - (B-C)</font
     ></a
@@ -103,7 +103,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_homograph_phonetics_d_g.md"
+  <a href="idh_ref_3_homograph_phonetics_d_g"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -112,7 +112,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_homograph_phonetics_d_g.md"
+  ><a href="idh_ref_3_homograph_phonetics_d_g"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homograph Phonetics - (D-G)</font
     ></a
@@ -120,7 +120,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_homograph_phonetics_i_l.md"
+  <a href="idh_ref_3_homograph_phonetics_i_l"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -129,7 +129,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_homograph_phonetics_i_l.md"
+  ><a href="idh_ref_3_homograph_phonetics_i_l"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homograph Phonetics - (I-L)</font
     ></a
@@ -137,7 +137,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_homograph_phonetics_m_p.md"
+  <a href="idh_ref_3_homograph_phonetics_m_p"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -146,7 +146,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_homograph_phonetics_m_p.md"
+  ><a href="idh_ref_3_homograph_phonetics_m_p"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homograph Phonetics - (M-P)</font
     ></a
@@ -154,7 +154,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_homograph_phonetics_r.md"
+  <a href="idh_ref_3_homograph_phonetics_r"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -163,7 +163,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_homograph_phonetics_r.md"
+  ><a href="idh_ref_3_homograph_phonetics_r"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homograph Phonetics - (R)</font
     ></a
@@ -171,7 +171,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_homograph_phonetics_s_w.md"
+  <a href="idh_ref_3_homograph_phonetics_s_w"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -180,7 +180,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_homograph_phonetics_s_w.md"
+  ><a href="idh_ref_3_homograph_phonetics_s_w"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homograph Phonetics - (S-W)</font
     ></a

@@ -42,7 +42,7 @@
     >On Windows systems, if your text-to-speech engine is a dynamic engine,
     which uses DLLs, or a static engine, which uses only LIBs, the default
     locations for the main and user dictionaries are defined as </font
-  ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary.md"
+  ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >registry entries</font
     ></a

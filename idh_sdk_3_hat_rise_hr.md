@@ -110,7 +110,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_stress_and_syntactic_symbols.md"
+  <a href="idh_ref_3_stress_and_syntactic_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -119,7 +119,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_stress_and_syntactic_symbols.md"
+  ><a href="idh_ref_3_stress_and_syntactic_symbols"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >here</font
     ></a

@@ -30,7 +30,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Use the [:pronounce alternate] command to obtain an alternative
     pronunciation for a word. The Homograph tables in the </font
-  ><a href="idh_nt_apps_homograph.md"
+  ><a href="idh_nt_apps_homograph"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Homographs</font
     ></a

@@ -31,7 +31,7 @@
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_ref_3_stress_symbols.md"
+  <a href="idh_ref_3_stress_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -40,7 +40,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_stress_symbols.md"
+  ><a href="idh_ref_3_stress_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Stress Symbols</font
     ></a
@@ -48,7 +48,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_ref_3_syntactic_symbols.md"
+  <a href="idh_ref_3_syntactic_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -57,7 +57,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_syntactic_symbols.md"
+  ><a href="idh_ref_3_syntactic_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Syntactic Symbols</font
     ></a

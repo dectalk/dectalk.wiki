@@ -19,7 +19,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >After calling the startup function, an application can call the </font
-  ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+  ><a href="idh_sdk_2_texttospeechopenlogfile"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechOpenLogFile</font
     ></a
@@ -38,7 +38,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The phonemes and syllables are written using the arpabet phoneme alphabet.
     The </font
-  ><a href="idh_sdk_2_texttospeechcloselogfile.md"
+  ><a href="idh_sdk_2_texttospeechcloselogfile"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechCloseLogFile</font
     ></a

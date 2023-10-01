@@ -19,7 +19,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
-  ><a href="idh_sdk_2_texttospeechsync.md"
+  ><a href="idh_sdk_2_texttospeechsync"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechSync</font
     ></a
@@ -29,7 +29,7 @@
     there is no way to abort until all text is processed. This could take hours
     if there is a great deal of text queued. Non-blocking synchronization can be
     provided using the </font
-  ><a href="idh_ref_1_index_mark_index_mark.md"
+  ><a href="idh_ref_1_index_mark_index_mark"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Index Mark</font
     ></a

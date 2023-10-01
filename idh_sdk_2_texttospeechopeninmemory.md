@@ -309,7 +309,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_wave_format_1m08_0x00000001_mmsystem_h.md');"
+            href="javascript:BSSCPopup('idh_wave_format_1m08_0x00000001_mmsystem_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -367,7 +367,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_wave_format_1m16_0x00000004_mmsystem.md');"
+            href="javascript:BSSCPopup('idh_wave_format_1m16_0x00000004_mmsystem');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -425,7 +425,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_wave_format_08m08_0x00001000_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_wave_format_08m08_0x00001000_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -910,7 +910,7 @@
             successfully invoking this call. The memory buffer is passed using
             the structure </font
           ><a
-            href="javascript:BSSCPopup('idh_sdk_1_tts_buffer_t_structure_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_sdk_1_tts_buffer_t_structure_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -943,7 +943,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_1_speech_to_memory_mode.md"
+          <a href="idh_sdk_1_speech_to_memory_mode"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -959,7 +959,7 @@
             "
           >
             Click </font
-          ><a href="idh_sdk_1_speech_to_memory_mode.md"
+          ><a href="idh_sdk_1_speech_to_memory_mode"
             ><font
               size="1"
               style="
@@ -1014,7 +1014,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+          <a href="idh_sdk_1_callback_routines_and_window_procedures"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1030,7 +1030,7 @@
             "
           >
             Click </font
-          ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+          ><a href="idh_sdk_1_callback_routines_and_window_procedures"
             ><font
               size="1"
               style="
@@ -1131,7 +1131,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+          <a href="idh_sdk_1_callback_routines_and_window_procedures"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1147,7 +1147,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+          ><a href="idh_sdk_1_callback_routines_and_window_procedures"
             ><font
               size="1"
               style="
@@ -1179,7 +1179,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_1_speech_to_memory_mode.md"
+          <a href="idh_sdk_1_speech_to_memory_mode"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1195,7 +1195,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_1_speech_to_memory_mode.md"
+          ><a href="idh_sdk_1_speech_to_memory_mode"
             ><font
               size="1"
               style="
@@ -1227,7 +1227,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechaddbuffer.md"
+          <a href="idh_sdk_2_texttospeechaddbuffer"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1243,7 +1243,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechaddbuffer.md"
+          ><a href="idh_sdk_2_texttospeechaddbuffer"
             ><font
               size="1"
               style="
@@ -1275,7 +1275,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechcloseinmemory.md"
+          <a href="idh_sdk_2_texttospeechcloseinmemory"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1291,7 +1291,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechcloseinmemory.md"
+          ><a href="idh_sdk_2_texttospeechcloseinmemory"
             ><font
               size="1"
               style="
@@ -1323,7 +1323,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechpause.md"
+          <a href="idh_sdk_2_texttospeechpause"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1339,7 +1339,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechpause.md"
+          ><a href="idh_sdk_2_texttospeechpause"
             ><font
               size="1"
               style="
@@ -1370,7 +1370,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechreset.md"
+          <a href="idh_sdk_2_texttospeechreset"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1386,7 +1386,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechreset.md"
+          ><a href="idh_sdk_2_texttospeechreset"
             ><font
               size="1"
               style="
@@ -1418,7 +1418,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechreturnbuffer.md"
+          <a href="idh_sdk_2_texttospeechreturnbuffer"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1434,7 +1434,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechreturnbuffer.md"
+          ><a href="idh_sdk_2_texttospeechreturnbuffer"
             ><font
               size="1"
               style="
@@ -1465,7 +1465,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechspeak.md"
+          <a href="idh_sdk_2_texttospeechspeak"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1481,7 +1481,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechspeak.md"
+          ><a href="idh_sdk_2_texttospeechspeak"
             ><font
               size="1"
               style="
@@ -1512,7 +1512,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+          <a href="idh_sdk_2_texttospeechstartup_unix_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1528,7 +1528,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+          ><a href="idh_sdk_2_texttospeechstartup_unix_only"
             ><font
               size="1"
               style="
@@ -1559,7 +1559,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+          <a href="idh_sdk_2_texttospeechstartup_windows_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1575,7 +1575,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+          ><a href="idh_sdk_2_texttospeechstartup_windows_only"
             ><font
               size="1"
               style="
@@ -1607,7 +1607,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechstartupex.md"
+          <a href="idh_sdk_2_texttospeechstartupex"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1623,7 +1623,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechstartupex.md"
+          ><a href="idh_sdk_2_texttospeechstartupex"
             ><font
               size="1"
               style="

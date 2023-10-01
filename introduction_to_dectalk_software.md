@@ -24,7 +24,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="features_and_functions.md"
+  <a href="features_and_functions"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -33,7 +33,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="features_and_functions.md"
+  ><a href="features_and_functions"
     ><font
       size="2"
       style="
@@ -48,7 +48,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="components.md"
+  <a href="components"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -57,7 +57,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="components.md"
+  ><a href="components"
     ><font
       size="2"
       style="
@@ -72,7 +72,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="programming_aids.md"
+  <a href="programming_aids"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -81,7 +81,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="programming_aids.md"
+  ><a href="programming_aids"
     ><font
       size="2"
       style="
@@ -96,7 +96,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="text_to_speech_dde_server.md"
+  <a href="text_to_speech_dde_server"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -105,7 +105,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="text_to_speech_dde_server.md"
+  ><a href="text_to_speech_dde_server"
     ><font
       size="2"
       style="
@@ -120,7 +120,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="using_the_components.md"
+  <a href="using_the_components"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -129,7 +129,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="using_the_components.md"
+  ><a href="using_the_components"
     ><font
       size="2"
       style="
@@ -144,7 +144,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="how_it_works.md"
+  <a href="how_it_works"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -153,7 +153,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="how_it_works.md"
+  ><a href="how_it_works"
     ><font
       size="2"
       style="

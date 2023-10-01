@@ -465,7 +465,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_stress_symbols.md"
+  <a href="idh_ref_3_stress_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -474,7 +474,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_stress_symbols.md"
+  ><a href="idh_ref_3_stress_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -507,7 +507,7 @@
     text-align: left;
   "
 >
-  <a href="idh_sdk_3_design_voice_dv.md"
+  <a href="idh_sdk_3_design_voice_dv"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -516,7 +516,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_sdk_3_design_voice_dv.md"
+  ><a href="idh_sdk_3_design_voice_dv"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

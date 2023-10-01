@@ -87,7 +87,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechsetspeaker.md"
+          <a href="idh_sdk_2_texttospeechsetspeaker"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -103,7 +103,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsetspeaker.md"
+          ><a href="idh_sdk_2_texttospeechsetspeaker"
             ><font
               size="1"
               style="
@@ -163,7 +163,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+          <a href="idh_sdk_2_texttospeechclosewaveoutfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -179,7 +179,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+          ><a href="idh_sdk_2_texttospeechclosewaveoutfile"
             ><font
               size="1"
               style="
@@ -240,7 +240,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenlogfile.md"
+          <a href="idh_sdk_2_texttospeechopenlogfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -256,7 +256,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+          ><a href="idh_sdk_2_texttospeechopenlogfile"
             ><font
               size="1"
               style="
@@ -317,7 +317,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechcloselogfile.md"
+          <a href="idh_sdk_2_texttospeechcloselogfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -333,7 +333,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechcloselogfile.md"
+          ><a href="idh_sdk_2_texttospeechcloselogfile"
             ><font
               size="1"
               style="
@@ -394,7 +394,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechopeninmemory.md"
+          <a href="idh_sdk_2_texttospeechopeninmemory"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -410,7 +410,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+          ><a href="idh_sdk_2_texttospeechopeninmemory"
             ><font
               size="1"
               style="
@@ -472,7 +472,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechcloseinmemory.md"
+          <a href="idh_sdk_2_texttospeechcloseinmemory"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -488,7 +488,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechcloseinmemory.md"
+          ><a href="idh_sdk_2_texttospeechcloseinmemory"
             ><font
               size="1"
               style="
@@ -548,7 +548,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechaddbuffer.md"
+          <a href="idh_sdk_2_texttospeechaddbuffer"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -564,7 +564,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechaddbuffer.md"
+          ><a href="idh_sdk_2_texttospeechaddbuffer"
             ><font
               size="1"
               style="
@@ -625,7 +625,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechreturnbuffer.md"
+          <a href="idh_sdk_2_texttospeechreturnbuffer"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -641,7 +641,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechreturnbuffer.md"
+          ><a href="idh_sdk_2_texttospeechreturnbuffer"
             ><font
               size="1"
               style="

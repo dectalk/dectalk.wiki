@@ -708,7 +708,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_1_dictionary_functions_unix_only.md"
+          <a href="idh_sdk_1_dictionary_functions_unix_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -724,7 +724,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_1_dictionary_functions_unix_only.md"
+          ><a href="idh_sdk_1_dictionary_functions_unix_only"
             ><font
               size="1"
               style="
@@ -756,7 +756,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_1_dictionary_functions_windows_only.md"
+          <a href="idh_sdk_1_dictionary_functions_windows_only"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -772,7 +772,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_1_dictionary_functions_windows_only.md"
+          ><a href="idh_sdk_1_dictionary_functions_windows_only"
             ><font
               size="1"
               style="
@@ -804,7 +804,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+          <a href="idh_sdk_2_texttospeechunloaduserdictionary"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -820,7 +820,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+          ><a href="idh_sdk_2_texttospeechunloaduserdictionary"
             ><font
               size="1"
               style="

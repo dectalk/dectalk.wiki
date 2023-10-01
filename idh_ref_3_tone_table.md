@@ -32,7 +32,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_phonemic_syntax_for_singing.md"
+  <a href="idh_ref_3_phonemic_syntax_for_singing"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -41,7 +41,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_phonemic_syntax_for_singing.md"
+  ><a href="idh_ref_3_phonemic_syntax_for_singing"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -59,7 +59,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_dectalk_software_singing_happy_birthday.md"
+  <a href="idh_ref_3_dectalk_software_singing_happy_birthday"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -68,7 +68,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_dectalk_software_singing_happy_birthday.md"
+  ><a href="idh_ref_3_dectalk_software_singing_happy_birthday"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -78,7 +78,7 @@
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_phonemic_symbols_2.md"
+  <a href="idh_ref_3_phonemic_symbols_2"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -87,7 +87,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_phonemic_symbols_2.md"
+  ><a href="idh_ref_3_phonemic_symbols_2"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -106,7 +106,7 @@
 >
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
-  ><a href="idh_ref_3_tone_table_2.md"
+  ><a href="idh_ref_3_tone_table_2"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Tone Table</font
     ></a

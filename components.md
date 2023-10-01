@@ -38,13 +38,13 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Sample graphical applets </font
-  ><a href="sample_program_applet.md"
+  ><a href="sample_program_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Dtsample</font
     ></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     (Windows only) and </font
-  ><a href="speak_program_applet.md"
+  ><a href="speak_program_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Speak</font
     ></a

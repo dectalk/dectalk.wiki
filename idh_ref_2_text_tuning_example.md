@@ -42,7 +42,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_stress_symbols.md"
+  <a href="idh_ref_3_stress_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -51,7 +51,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_stress_symbols.md"
+  ><a href="idh_ref_3_stress_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -69,7 +69,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_syntactic_symbols.md"
+  <a href="idh_ref_3_syntactic_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -78,7 +78,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_syntactic_symbols.md"
+  ><a href="idh_ref_3_syntactic_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -409,7 +409,7 @@
     border-top: 0.75pt solid black;
   "
 >
-  <a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+  <a href="idh_ref_1_phoneme_interpretation_phoneme"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -418,7 +418,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     For more information, click </font
-  ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+  ><a href="idh_ref_1_phoneme_interpretation_phoneme"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

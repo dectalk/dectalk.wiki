@@ -20,13 +20,13 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >DECtalk Software applications and application-building components are
     intended for two specific audiences: the </font
-  ><a href="application_programmer.md"
+  ><a href="application_programmer"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >application programmer</font
     ></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     and the </font
-  ><a href="general_user.md"
+  ><a href="general_user"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >general user</font
     ></a

@@ -328,7 +328,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_input_character_count_0_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_input_character_count_0_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -379,7 +379,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_status_speaking_1_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_status_speaking_1_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -438,7 +438,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_wave_out_device_id_2_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_wave_out_device_id_2_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"

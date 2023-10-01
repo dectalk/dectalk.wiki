@@ -27,7 +27,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
-  ><a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+  ><a href="idh_sdk_2_texttospeechloaduserdictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechLoadUserDictionary</font
     ></a
@@ -39,7 +39,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
-  ><a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+  ><a href="idh_sdk_2_texttospeechunloaduserdictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechUnloadUserDictionary</font
     ></a
@@ -48,7 +48,7 @@
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_creating_a_user_dictionary_2.md"
+  <a href="idh_sdk_1_creating_a_user_dictionary_2"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -57,7 +57,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_creating_a_user_dictionary_2.md"
+  ><a href="idh_sdk_1_creating_a_user_dictionary_2"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Creating a User Dictionary</font
     ></a
@@ -65,7 +65,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_loading_the_main_pronunciation_dictionary.md"
+  <a href="idh_sdk_1_loading_the_main_pronunciation_dictionary"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -74,7 +74,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary.md"
+  ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Loading the Main Dictionary</font
     ></a
@@ -82,7 +82,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_1_loading_the_user_dictionary.md"
+  <a href="idh_sdk_1_loading_the_user_dictionary"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -91,7 +91,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_loading_the_user_dictionary.md"
+  ><a href="idh_sdk_1_loading_the_user_dictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Loading the User Dictionary</font
     ></a

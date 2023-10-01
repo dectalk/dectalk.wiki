@@ -37,7 +37,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_ref_3_stress_symbols.md"
+  ><a href="idh_ref_3_stress_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Stress Symbols</font
     ></a
@@ -59,7 +59,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_ref_3_syntactic_symbols.md"
+  ><a href="idh_ref_3_syntactic_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Syntactic Symbols</font
     ></a
@@ -67,7 +67,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+  <a href="idh_ref_1_phoneme_interpretation_phoneme"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phoneme interpretation</font
     ></a

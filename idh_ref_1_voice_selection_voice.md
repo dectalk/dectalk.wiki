@@ -1061,7 +1061,7 @@
     ></b
   ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt">
     command, which saves the changes as the voice of Val. </font
-  ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+  ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -1070,7 +1070,7 @@
       alt="btn_mini.gif" /></a
   ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt">
     Click </font
-  ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+  ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
     ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt"
       >here</font
     ></a

@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_using_the_dectalk_software_speak_applet.md"
+  <a href="idh_nt_apps_using_the_dectalk_software_speak_applet"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -26,7 +26,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet.md"
+  ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -205,7 +205,7 @@
             >The rate in words per minute displays to the right of the slider
             bar. Rate changes occur only at a </font
           ><a
-            href="javascript:BSSCPopup('idh_nt_apps_clause_boundary.md');"
+            href="javascript:BSSCPopup('idh_nt_apps_clause_boundary');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"

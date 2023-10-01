@@ -14,7 +14,7 @@
   <div id="Book1_0Child" class="child">
     <p>
       <nobr
-        ><a href="idh_main_index.md" onclick="MarkIt();"
+        ><a href="idh_main_index" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;DECtalk Applet Master
           Index</a
         ></nobr
@@ -22,7 +22,7 @@
     </p>
     <p>
       <nobr
-        ><a href="what_s_new_in_dectalk_v4_61.md" onclick="MarkIt();"
+        ><a href="what_s_new_in_dectalk_v4_61" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;What's New in DECtalk
           Software V4.61?</a
         ></nobr
@@ -30,7 +30,7 @@
     </p>
     <p>
       <nobr
-        ><a href="what_s_new_in_dectalk_software_v4_6.md" onclick="MarkIt();"
+        ><a href="what_s_new_in_dectalk_software_v4_6" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;What's New in DECtalk
           Software V4.6?</a
         ></nobr
@@ -71,14 +71,14 @@
       <div id="Book2_2Child" class="child">
         <p>
           <nobr
-            ><a href="introduction_to_dectalk_software.md" onclick="MarkIt();"
+            ><a href="introduction_to_dectalk_software" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Overview</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="features_and_functions.md" onclick="MarkIt();"
+            ><a href="features_and_functions" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Features and
               Functions</a
             ></nobr
@@ -86,7 +86,7 @@
         </p>
         <p>
           <nobr
-            ><a href="components.md" onclick="MarkIt();"
+            ><a href="components" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;DECtalk Software
               Components</a
             ></nobr
@@ -94,7 +94,7 @@
         </p>
         <p>
           <nobr
-            ><a href="text_to_speech_dde_server.md" onclick="MarkIt();"
+            ><a href="text_to_speech_dde_server" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Text-to-Speech DDE
               Server</a
             ></nobr
@@ -102,14 +102,14 @@
         </p>
         <p>
           <nobr
-            ><a href="programming_aids.md" onclick="MarkIt();"
+            ><a href="programming_aids" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Programming Aids</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="using_the_components.md" onclick="MarkIt();"
+            ><a href="using_the_components" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Using the
               Components</a
             ></nobr
@@ -117,7 +117,7 @@
         </p>
         <p>
           <nobr
-            ><a href="how_it_works.md" onclick="MarkIt();"
+            ><a href="how_it_works" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;How It Works</a
             ></nobr
           >
@@ -141,7 +141,7 @@
         <p>
           <nobr
             ><a
-              href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics.md"
+              href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Using the Program
               Applets to Learn DECtalk Software</a
@@ -168,7 +168,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+                  href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Speaking a File
                   using the Sample Applet</a
@@ -178,7 +178,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_speak_a_file_using_drag_and_drop.md"
+                  href="idh_nt_apps_to_speak_a_file_using_drag_and_drop"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Speaking a File
                   using Drag and Drop</a
@@ -207,7 +207,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+                  href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Inserting DECtalk
                   Software In-Line Commands (Syntax Rules)</a
@@ -216,7 +216,7 @@
             </p>
             <p>
               <nobr
-                ><a href="additional_syntax_rules.md" onclick="MarkIt();"
+                ><a href="additional_syntax_rules" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Additional Syntax
                   Rules for DECtalk Software In-line Commands</a
                 ></nobr
@@ -244,7 +244,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu.md"
+                  href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Changing voices
                   using the Voice menu</a
@@ -254,7 +254,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_changing_voice_selections.md"
+                  href="idh_nt_apps_changing_voice_selections"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Changing Speaking
                   Voices</a
@@ -264,7 +264,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+                  href="idh_nt_apps_to_change_voices_using_voice_control_commands"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Changing voices
                   using DECtalk Software in-line commands</a
@@ -293,7 +293,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+                  href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Editing a Text
                   File</a
@@ -303,7 +303,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_play_selected_text_from_the_sample_applet.md"
+                  href="idh_nt_apps_to_play_selected_text_from_the_sample_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Playing Selected
                   Text</a
@@ -313,7 +313,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+                  href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Changing the
                   Speaking Rate</a
@@ -339,7 +339,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+                  href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of the
                   User Dictionary Build Tool</a
@@ -349,7 +349,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_build_a_user_dictionary.md"
+                  href="idh_nt_apps_to_build_a_user_dictionary"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Building a User
                   Dictionary</a
@@ -359,7 +359,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_save_and_compile_the_user_dictionary.md"
+                  href="idh_nt_apps_to_save_and_compile_the_user_dictionary"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Saving and
                   Compiling the User Dictionary</a
@@ -385,7 +385,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_using_the_dectalk_software_speak_applet1.md"
+                  href="idh_nt_apps_using_the_dectalk_software_speak_applet1"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of the
                   DECtalk Software Speak Applet</a
@@ -395,7 +395,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+                  href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Editing and
                   Playing Text</a
@@ -405,7 +405,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+                  href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Changing the
                   Speaking Rate</a
@@ -415,7 +415,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet.md"
+                  href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Loading a User
                   Dictionary</a
@@ -425,7 +425,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application.md"
+                  href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Saving Text as a
                   WAVE File</a
@@ -435,7 +435,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_highlight_text_as_it_is_spoken.md"
+                  href="idh_nt_apps_to_highlight_text_as_it_is_spoken"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Highlighting Text
                   as it is Spoken</a
@@ -461,7 +461,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+                  href="idh_nt_apps_running_dectalk_software_from_other_applications"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Running DECtalk
                   Software from Other Applications</a
@@ -471,7 +471,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+                  href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Creating a Word
                   Macro</a
@@ -481,7 +481,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+                  href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Associating a
                   Macro with a Tool Bar Button</a
@@ -491,7 +491,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+                  href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Launching and
                   Configuring the DECtalk Software Text-to-Speech Server</a
@@ -501,7 +501,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+                  href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Speaking Text with
                   the DECtalk TTS Server</a
@@ -527,7 +527,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_using_the_say_command_line_applet.md"
+                  href="idh_nt_apps_using_the_say_command_line_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Using the SAY
                   command-line applet</a
@@ -536,28 +536,28 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_nt_apps_help_options.md" onclick="MarkIt();"
+                ><a href="idh_nt_apps_help_options" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Help Options</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_nt_apps_output_options.md" onclick="MarkIt();"
+                ><a href="idh_nt_apps_output_options" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Output Options</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_nt_apps_input_options.md" onclick="MarkIt();"
+                ><a href="idh_nt_apps_input_options" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Input Options</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_nt_apps_dictionary_options.md" onclick="MarkIt();"
+                ><a href="idh_nt_apps_dictionary_options" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Dictionary
                   Options</a
                 ></nobr
@@ -585,7 +585,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_starting_the_sample_applet_and_opening_a_text_file.md"
+                  href="idh_nt_apps_starting_the_sample_applet_and_opening_a_text_file"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Speaking a File
                   using the Sample Applet</a
@@ -595,7 +595,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_changing_dectalk_software_voices.md"
+                  href="idh_nt_apps_changing_dectalk_software_voices"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Changing DECtalk
                   Software Voices</a
@@ -605,7 +605,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_editing_a_text_file_and_changing_the_speaking_rate.md"
+                  href="idh_nt_apps_editing_a_text_file_and_changing_the_speaking_rate"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Editing a Text
                   File and Changing the Speaking Rate</a
@@ -615,7 +615,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_components_of_the_user_dictionary_build_tool.md"
+                  href="idh_nt_apps_components_of_the_user_dictionary_build_tool"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Components of the
                   User Dictionary Build Tool</a
@@ -625,7 +625,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_building_a_user_dictionary.md"
+                  href="idh_nt_apps_building_a_user_dictionary"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Building a User
                   Dictionary</a
@@ -635,7 +635,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_saving_and_compiling_the_dictionary.md"
+                  href="idh_nt_apps_saving_and_compiling_the_dictionary"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Saving and
                   Compiling the Dictionary</a
@@ -645,7 +645,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_using_the_dectalk_software_speak_applet.md"
+                  href="idh_nt_apps_using_the_dectalk_software_speak_applet"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Using the DECtalk
                   Software Speak Applet</a
@@ -655,7 +655,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_highlighting_text_as_it_is_spoken_illustrated.md"
+                  href="idh_nt_apps_highlighting_text_as_it_is_spoken_illustrated"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Highlighting Text
                   as it is Spoken</a
@@ -664,9 +664,7 @@
             </p>
             <p>
               <nobr
-                ><a
-                  href="idh_nt_apps_creating_a_word_macro.md"
-                  onclick="MarkIt();"
+                ><a href="idh_nt_apps_creating_a_word_macro" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Creating a Word
                   Macro</a
                 ></nobr
@@ -675,7 +673,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_associating_the_macro_with_atool_bar_button.md"
+                  href="idh_nt_apps_associating_the_macro_with_atool_bar_button"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Associating the
                   Macro with a Tool Bar Button</a
@@ -685,7 +683,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_launching_and_configuring_the_dectalk_tts_server.md"
+                  href="idh_nt_apps_launching_and_configuring_the_dectalk_tts_server"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Launching and
                   Configuring the DECtalk TTS Server</a
@@ -695,7 +693,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_nt_apps_speaking_text_with_the_dectalk_software_tts_server.md"
+                  href="idh_nt_apps_speaking_text_with_the_dectalk_software_tts_server"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Speaking Text with
                   the DECtalk Software TTS Server</a
@@ -726,7 +724,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_1_introduction_to_the_dectalk_software_api.md"
+              href="idh_sdk_1_introduction_to_the_dectalk_software_api"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Introduction to the
               DECtalk Software API</a
@@ -749,7 +747,7 @@
           <div id="Book3_14Child" class="child">
             <p>
               <nobr
-                ><a href="idh_sdk_1_core_api_functions_1.md" onclick="MarkIt();"
+                ><a href="idh_sdk_1_core_api_functions_1" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Core API Calls
                   Index</a
                 ></nobr
@@ -757,9 +755,7 @@
             </p>
             <p>
               <nobr
-                ><a
-                  href="idh_sdk_1_the_core_api_functions.md"
-                  onclick="MarkIt();"
+                ><a href="idh_sdk_1_the_core_api_functions" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of the
                   Core API Calls</a
                 ></nobr
@@ -768,7 +764,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_controlling_queuing_with_flags.md"
+                  href="idh_sdk_1_controlling_queuing_with_flags"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Controlling
                   Queuing with Flags</a
@@ -778,7 +774,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_important_text_queuing_information.md"
+                  href="idh_sdk_1_important_text_queuing_information"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Important
                   Text-Queuing Information</a
@@ -787,9 +783,7 @@
             </p>
             <p>
               <nobr
-                ><a
-                  href="idh_sdk_1_clause_based_synthesis.md"
-                  onclick="MarkIt();"
+                ><a href="idh_sdk_1_clause_based_synthesis" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Clause-Based
                   Synthesis</a
                 ></nobr
@@ -798,7 +792,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_callback_routines_and_window_procedures.md"
+                  href="idh_sdk_1_callback_routines_and_window_procedures"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Callback Routines
                   and Window Procedures</a
@@ -807,7 +801,7 @@
             </p>
             <p>
               <nobr
-                ><a href="phoneme_notifications.md" onclick="MarkIt();"
+                ><a href="phoneme_notifications" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Phoneme
                   Notifications</a
                 ></nobr
@@ -815,14 +809,14 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_1_error_messages.md" onclick="MarkIt();"
+                ><a href="idh_sdk_1_error_messages" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Error Messages</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_1_index_mark_messages.md" onclick="MarkIt();"
+                ><a href="idh_sdk_1_index_mark_messages" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Index Mark
                   Messages</a
                 ></nobr
@@ -830,7 +824,7 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_1_buffer_messages.md" onclick="MarkIt();"
+                ><a href="idh_sdk_1_buffer_messages" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Buffer Messages</a
                 ></nobr
               >
@@ -838,7 +832,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_callback_routine_example.md"
+                  href="idh_sdk_1_callback_routine_example"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Callback Routine
                   Example</a
@@ -848,7 +842,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_window_procedure_example.md"
+                  href="idh_sdk_1_window_procedure_example"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Window Procedure
                   Example</a
@@ -877,7 +871,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_audio_output_control_functions_1.md"
+                  href="idh_sdk_1_audio_output_control_functions_1"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Audio Output
                   Control Calls Index</a
@@ -887,7 +881,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_audio_output_control_functions.md"
+                  href="idh_sdk_1_audio_output_control_functions"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of Audio
                   Output Control Calls</a
@@ -916,7 +910,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_blocking_synchronization_function_1.md"
+                  href="idh_sdk_1_blocking_synchronization_function_1"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Blocking
                   Synchronization Call Index</a
@@ -926,7 +920,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_blocking_synchronization_function.md"
+                  href="idh_sdk_1_blocking_synchronization_function"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of the
                   Blocking Synchronization Call</a
@@ -955,7 +949,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_control_and_status_functions_1.md"
+                  href="idh_sdk_1_control_and_status_functions_1"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Control and Status
                   Calls Index</a
@@ -965,7 +959,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_control_and_status_functions.md"
+                  href="idh_sdk_1_control_and_status_functions"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of
                   Control and Status Calls</a
@@ -994,7 +988,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_special_text_to_speech_modes_1.md"
+                  href="idh_sdk_1_special_text_to_speech_modes_1"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Special
                   Text-To-Speech Modes Index</a
@@ -1004,7 +998,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_special_text_to_speech_modes.md"
+                  href="idh_sdk_1_special_text_to_speech_modes"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of
                   Special Text-To-Speech Modes</a
@@ -1013,14 +1007,14 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_1_wave_file_mode.md" onclick="MarkIt();"
+                ><a href="idh_sdk_1_wave_file_mode" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Wave-File Mode</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_1_log_file_mode.md" onclick="MarkIt();"
+                ><a href="idh_sdk_1_log_file_mode" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Log-File Mode</a
                 ></nobr
               >
@@ -1045,7 +1039,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_speech_to_memory_mode.md"
+                      href="idh_sdk_1_speech_to_memory_mode"
                       onclick="MarkIt();"
                       ><img
                         src="bssctoc3.gif"
@@ -1057,7 +1051,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_initialization_of_memory_buffers.md"
+                      href="idh_sdk_1_initialization_of_memory_buffers"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Initialization
                       of Memory Buffers</a
@@ -1067,7 +1061,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_return_of_memory_buffers.md"
+                      href="idh_sdk_1_return_of_memory_buffers"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Return of
                       Memory Buffers</a
@@ -1098,7 +1092,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_1_loading_and_unloading_a_user_dictionary_1.md"
+                  href="idh_sdk_1_loading_and_unloading_a_user_dictionary_1"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Loading and
                   Unloading a User Dictionary</a
@@ -1125,7 +1119,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_dictionary_functions_unix_only.md"
+                      href="idh_sdk_1_dictionary_functions_unix_only"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Dictionary
                       Calls (UNIX only)</a
@@ -1135,7 +1129,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_creating_a_user_dictionary.md"
+                      href="idh_sdk_1_creating_a_user_dictionary"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Creating a
                       User Dictionary</a
@@ -1145,7 +1139,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary.md"
+                      href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Loading the
                       Main Dictionary</a
@@ -1155,7 +1149,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_loading_of_the_user_dictionary.md"
+                      href="idh_sdk_1_loading_of_the_user_dictionary"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Loading the
                       User Dictionary</a
@@ -1184,7 +1178,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_dictionary_functions_windows_only.md"
+                      href="idh_sdk_1_dictionary_functions_windows_only"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Dictionary
                       Calls (Windows only)</a
@@ -1194,7 +1188,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_creating_a_user_dictionary_2.md"
+                      href="idh_sdk_1_creating_a_user_dictionary_2"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Creating a
                       User Dictionary</a
@@ -1204,7 +1198,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_loading_the_main_pronunciation_dictionary.md"
+                      href="idh_sdk_1_loading_the_main_pronunciation_dictionary"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Loading the
                       Main Dictionary (Dynamic Engine)</a
@@ -1214,7 +1208,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="loading_the_main_dictionary_static_engine.md"
+                      href="loading_the_main_dictionary_static_engine"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Loading the
                       Main Dictionary (Static Engine)</a
@@ -1224,7 +1218,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_loading_the_user_dictionary.md"
+                      href="idh_sdk_1_loading_the_user_dictionary"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Loading the
                       User Dictionary</a
@@ -1253,7 +1247,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_sample_programs_unix_only.md"
+                      href="idh_sdk_1_sample_programs_unix_only"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Sample
                       Programs (UNIX only)</a
@@ -1263,7 +1257,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_building_sample_programs.md"
+                      href="idh_sdk_1_building_sample_programs"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Building
                       Sample Programs</a
@@ -1272,7 +1266,7 @@
                 </p>
                 <p>
                   <nobr
-                    ><a href="idh_sdk_1_header_files.md" onclick="MarkIt();"
+                    ><a href="idh_sdk_1_header_files" onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Header
                       Files</a
                     ></nobr
@@ -1280,9 +1274,7 @@
                 </p>
                 <p>
                   <nobr
-                    ><a
-                      href="idh_sdk_1_shareable_libraries.md"
-                      onclick="MarkIt();"
+                    ><a href="idh_sdk_1_shareable_libraries" onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Shareable
                       Libraries</a
                     ></nobr
@@ -1310,7 +1302,7 @@
                 <p>
                   <nobr
                     ><a
-                      href="idh_sdk_1_sample_programs_windows_only.md"
+                      href="idh_sdk_1_sample_programs_windows_only"
                       onclick="MarkIt();"
                       ><img src="bssctoc3.gif" border="0" />&nbsp;Sample
                       Programs (Windows only)</a
@@ -1339,23 +1331,21 @@
       <div id="Book2_25Child" class="child">
         <p>
           <nobr
-            ><a
-              href="how_to_do_multi_language_programming.md"
-              onclick="MarkIt();"
+            ><a href="how_to_do_multi_language_programming" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Introduction</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="starting_a_language.md" onclick="MarkIt();"
+            ><a href="starting_a_language" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Starting a Language</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="selecting_a_language.md" onclick="MarkIt();"
+            ><a href="selecting_a_language" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Selecting a
               Language</a
             ></nobr
@@ -1363,14 +1353,14 @@
         </p>
         <p>
           <nobr
-            ><a href="closing_a_language.md" onclick="MarkIt();"
+            ><a href="closing_a_language" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Closing a Language</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="multi_language_programming_example.md" onclick="MarkIt();"
+            ><a href="multi_language_programming_example" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Multi-Language
               Programming Example</a
             ></nobr
@@ -1411,7 +1401,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_2_dectalk_software_api_function_calls.md"
+              href="idh_sdk_2_dectalk_software_api_function_calls"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;DECtalk Software API
               Calls Summary</a
@@ -1420,7 +1410,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechaddbuffer.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechaddbuffer" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1430,9 +1420,7 @@
         </p>
         <p>
           <nobr
-            ><a
-              href="idh_sdk_2_texttospeechcloseinmemory.md"
-              onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechcloseinmemory" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1442,7 +1430,7 @@
         </p>
         <p>
           <nobr
-            ><a href="texttospeechcloselang.md" onclick="MarkIt();"
+            ><a href="texttospeechcloselang" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1452,7 +1440,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechcloselogfile.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechcloselogfile" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1463,7 +1451,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+              href="idh_sdk_2_texttospeechclosewaveoutfile"
               onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
@@ -1474,7 +1462,7 @@
         </p>
         <p>
           <nobr
-            ><a href="texttospeechenumlangs.md" onclick="MarkIt();"
+            ><a href="texttospeechenumlangs" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1484,14 +1472,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechgetcaps.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechgetcaps" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechGetCaps</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="texttospeechgetfeatures.md" onclick="MarkIt();"
+            ><a href="texttospeechgetfeatures" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1501,7 +1489,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechgetlanguage.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechgetlanguage" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1511,14 +1499,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechgetrate.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechgetrate" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechGetRate</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechgetspeaker.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechgetspeaker" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1528,7 +1516,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechgetstatus.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechgetstatus" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1539,7 +1527,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_2_texttospeechloaduserdictionary.md"
+              href="idh_sdk_2_texttospeechloaduserdictionary"
               onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
@@ -1550,7 +1538,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechopeninmemory.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechopeninmemory" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1560,7 +1548,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechopenlogfile.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechopenlogfile" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1570,9 +1558,7 @@
         </p>
         <p>
           <nobr
-            ><a
-              href="idh_sdk_2_texttospeechopenwaveoutfile.md"
-              onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechopenwaveoutfile" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1582,28 +1568,28 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechpause.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechpause" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechPause</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechreset.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechreset" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechReset</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechresume.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechresume" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechResume</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechreturnbuffer.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechreturnbuffer" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1613,7 +1599,7 @@
         </p>
         <p>
           <nobr
-            ><a href="texttospeechselectlang.md" onclick="MarkIt();"
+            ><a href="texttospeechselectlang" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1623,7 +1609,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechsetlanguage.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechsetlanguage" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1633,14 +1619,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechsetrate.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechsetrate" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechSetRate</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechsetspeaker.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechsetspeaker" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1650,7 +1636,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechshutdown.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechshutdown" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1660,14 +1646,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechspeak.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechspeak" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechSpeak</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="texttospeechstartlang.md" onclick="MarkIt();"
+            ><a href="texttospeechstartlang" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1678,7 +1664,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_2_texttospeechstartup_unix_only.md"
+              href="idh_sdk_2_texttospeechstartup_unix_only"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechStartup
               (UNIX only)</a
@@ -1688,7 +1674,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_2_texttospeechstartup_windows_only.md"
+              href="idh_sdk_2_texttospeechstartup_windows_only"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechStartup
               (Windows only)</a
@@ -1697,7 +1683,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechstartupex.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechstartupex" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1707,14 +1693,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechsync.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechsync" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechSync</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="texttospeechtyping.md" onclick="MarkIt();"
+            ><a href="texttospeechtyping" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechTyping</a
             ></nobr
           >
@@ -1722,7 +1708,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+              href="idh_sdk_2_texttospeechunloaduserdictionary"
               onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
@@ -1733,14 +1719,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_2_texttospeechversion.md" onclick="MarkIt();"
+            ><a href="idh_sdk_2_texttospeechversion" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;TextToSpeechVersion</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="texttospeechversionex.md" onclick="MarkIt();"
+            ><a href="texttospeechversionex" onclick="MarkIt();"
               ><img
                 src="bssctoc3.gif"
                 border="0"
@@ -1767,7 +1753,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+              href="idh_ref_1_dectalk_software_in_line_commands_overview"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;DECtalk Software
               In-Line Commands: Overview</a
@@ -1776,7 +1762,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_comma_pause_comma.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_comma_pause_comma" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Comma Pause
               [:comma]</a
             ></nobr
@@ -1784,49 +1770,49 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_3_design_voice_dv.md" onclick="MarkIt();"
+            ><a href="idh_sdk_3_design_voice_dv" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Design Voice [:dv]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_dial_tones_dial.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_dial_tones_dial" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Dial Tones [:dial]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_error_error.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_error_error" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Error [:error]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_log_log.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_log_log" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Log [:log]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_mode_mode.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_mode_mode" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Mode [:mode]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_voice_selection_voice.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_voice_selection_voice" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Name [:name]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_period_pause_period.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_period_pause_period" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Period Pause
               [:period]</a
             ></nobr
@@ -1835,7 +1821,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_1_phoneme_interpretation_phoneme.md"
+              href="idh_ref_1_phoneme_interpretation_phoneme"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Phoneme Interpretation
               [:phoneme]</a
@@ -1844,14 +1830,14 @@
         </p>
         <p>
           <nobr
-            ><a href="pitch_pitch.md" onclick="MarkIt();"
+            ><a href="pitch_pitch" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Pitch [:pitch]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_play_wave_files_play.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_play_wave_files_play" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Play Wave Files
               [:play]</a
             ></nobr
@@ -1859,7 +1845,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_pronounce_pron.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_pronounce_pron" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Pronounce
               [:pronounce]</a
             ></nobr
@@ -1867,7 +1853,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_punctuation_punc.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_punctuation_punc" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Punctuation
               [:punct]</a
             ></nobr
@@ -1875,7 +1861,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_rate_selection_rate.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_rate_selection_rate" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Rate Selection
               [:rate]</a
             ></nobr
@@ -1883,35 +1869,35 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_say_say.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_say_say" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Say [:say]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_skip_skip_xx.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_skip_skip_xx" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Skip [:skip]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_sync_sync.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_sync_sync" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Sync [:sync]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_tone_tone.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_tone_tone" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Tone [:tone]</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_1_volume_volume.md" onclick="MarkIt();"
+            ><a href="idh_ref_1_volume_volume" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Volume [:volume]</a
             ></nobr
           >
@@ -1934,7 +1920,7 @@
       <div id="Book2_29Child" class="child">
         <p>
           <nobr
-            ><a href="idh_ref_2_using_in_line_commands.md" onclick="MarkIt();"
+            ><a href="idh_ref_2_using_in_line_commands" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Using In-Line
               Commands</a
             ></nobr
@@ -1943,7 +1929,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_2_changing_rhythm_stress_and_intonation.md"
+              href="idh_ref_2_changing_rhythm_stress_and_intonation"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Changing Rhythm,
               Stress, and Intonation</a
@@ -1953,7 +1939,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+              href="idh_ref_2_developing_an_electronic_mail_reading_application"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Developing an
               Electronic Mail-Reading Application</a
@@ -1963,7 +1949,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_2_optimizing_the_quality_of_spoken_text.md"
+              href="idh_ref_2_optimizing_the_quality_of_spoken_text"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Optimizing the Quality
               of Spoken Text</a
@@ -1973,7 +1959,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_2_index_marks_for_speech_status.md"
+              href="idh_ref_2_index_marks_for_speech_status"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Index Marks for Speech
               Status</a
@@ -1983,7 +1969,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_2_adjusting_period_and_comma_pause_durations.md"
+              href="idh_ref_2_adjusting_period_and_comma_pause_durations"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Adjusting Period and
               Comma Pause Durations</a
@@ -1992,14 +1978,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_2_text_tuning_example.md" onclick="MarkIt();"
+            ><a href="idh_ref_2_text_tuning_example" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Text-Tuning Example</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_2_avoiding_common_errors.md" onclick="MarkIt();"
+            ><a href="idh_ref_2_avoiding_common_errors" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Avoiding Common
               Errors</a
             ></nobr
@@ -2024,7 +2010,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_3_dectalk_software_reference_tables.md"
+              href="idh_ref_3_dectalk_software_reference_tables"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of DECtalk
               Software Reference Tables</a
@@ -2033,7 +2019,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_3_phonemic_symbols.md" onclick="MarkIt();"
+            ><a href="idh_ref_3_phonemic_symbols" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Phonemic Symbols
               Listed By Language</a
             ></nobr
@@ -2042,7 +2028,7 @@
         <p>
           <nobr
             ><a
-              href="idh_ref_3_stress_and_syntactic_symbols.md"
+              href="idh_ref_3_stress_and_syntactic_symbols"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Stress and Syntactic
               Symbols</a
@@ -2051,7 +2037,7 @@
         </p>
         <p>
           <nobr
-            ><a href="phonemes_in_unicode_sequence.md" onclick="MarkIt();"
+            ><a href="phonemes_in_unicode_sequence" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Phonemes in Unicode
               Sequence</a
             ></nobr
@@ -2059,7 +2045,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_3_tone_table.md" onclick="MarkIt();"
+            ><a href="idh_ref_3_tone_table" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Pitch and Duration of
               Tones</a
             ></nobr
@@ -2067,14 +2053,14 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_ref_3_homographs.md" onclick="MarkIt();"
+            ><a href="idh_ref_3_homographs" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Homographs</a
             ></nobr
           >
         </p>
         <p>
           <nobr
-            ><a href="supported_sapi_functions.md" onclick="MarkIt();"
+            ><a href="supported_sapi_functions" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Supported SAPI
               Functions</a
             ></nobr
@@ -2082,7 +2068,7 @@
         </p>
         <p>
           <nobr
-            ><a href="supported_sapi_version_5_features.md" onclick="MarkIt();"
+            ><a href="supported_sapi_version_5_features" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Supported SAPI Version
               5 Features</a
             ></nobr
@@ -2110,7 +2096,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+              href="idh_sdk_3_customizing_a_dectalk_software_voice"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Customizing a DECtalk
               Software Voice</a
@@ -2119,7 +2105,7 @@
         </p>
         <p>
           <nobr
-            ><a href="idh_sdk_3_design_voice_dv.md" onclick="MarkIt();"
+            ><a href="idh_sdk_3_design_voice_dv" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Design Voice [:dv]
               Command</a
             ></nobr
@@ -2128,7 +2114,7 @@
         <p>
           <nobr
             ><a
-              href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+              href="idh_sdk_3_definitions_of_dectalk_software_voices"
               onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Definitions of DECtalk
               Software Voices</a
@@ -2155,7 +2141,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_changing_gender_and_head_size.md"
+                  href="idh_sdk_3_changing_gender_and_head_size"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of
                   Changing Gender and Head Size</a
@@ -2164,14 +2150,14 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_sex_sx.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_sex_sx" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Sex, sx</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_head_size_hs.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_head_size_hs" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Head Size, hs</a
                 ></nobr
               >
@@ -2179,7 +2165,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+                  href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Higher Formants,
                   f4, f5, b4, and b5</a
@@ -2207,9 +2193,7 @@
           <div id="Book3_33Child" class="child">
             <p>
               <nobr
-                ><a
-                  href="idh_sdk_3_changing_voice_quality.md"
-                  onclick="MarkIt();"
+                ><a href="idh_sdk_3_changing_voice_quality" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of
                   Changing Voice Quality</a
                 ></nobr
@@ -2217,14 +2201,14 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_breathiness_br.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_breathiness_br" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Breathiness, br</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_lax_breathiness_lx.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_lax_breathiness_lx" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Lax Breathiness,
                   lx</a
                 ></nobr
@@ -2232,28 +2216,28 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_smoothness_sm.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_smoothness_sm" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Smoothness, sm</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_richness_ri.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_richness_ri" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Richness, ri</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_nopen_fixed_nf.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_nopen_fixed_nf" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Nopen Fixed, nf</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_laryngealization_la.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_laryngealization_la" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Laryngealization,
                   la</a
                 ></nobr
@@ -2281,7 +2265,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_changing_pitch_and_intonation.md"
+                  href="idh_sdk_3_changing_pitch_and_intonation"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of
                   Changing Pitch and Intonation</a
@@ -2290,7 +2274,7 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_baseline_fall_bf.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_baseline_fall_bf" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Baseline Fall,
                   bf</a
                 ></nobr
@@ -2298,21 +2282,21 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_hat_rise_hr.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_hat_rise_hr" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Hat Rise, hr</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_stress_rise_sr.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_stress_rise_sr" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Stress Rise, sr</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_assertiveness_as.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_assertiveness_as" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Assertiveness,
                   as</a
                 ></nobr
@@ -2320,7 +2304,7 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_quickness_qu.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_quickness_qu" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Quickness, qu</a
                 ></nobr
               >
@@ -2328,7 +2312,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+                  href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Average Pitch, ap,
                   and Pitch Range, pr</a
@@ -2357,7 +2341,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+                  href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of
                   Changing Relative Gains and Avoiding Overloads</a
@@ -2366,7 +2350,7 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_loudness_g5.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_loudness_g5" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Loudness, g5</a
                 ></nobr
               >
@@ -2374,7 +2358,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+                  href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Sound Source
                   Gains, gv, gh, gf, and gn</a
@@ -2384,7 +2368,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+                  href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Cascade Vocal
                   Tract Gains, g1, g2, g3, and g4</a
@@ -2413,7 +2397,7 @@
             <p>
               <nobr
                 ><a
-                  href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+                  href="idh_sdk_3_saving_changes_to_val_s_voice"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Overview of Saving
                   Changes as Val's Voice</a
@@ -2422,7 +2406,7 @@
             </p>
             <p>
               <nobr
-                ><a href="idh_sdk_3_save_save.md" onclick="MarkIt();"
+                ><a href="idh_sdk_3_save_save" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Save, save</a
                 ></nobr
               >
@@ -2450,7 +2434,7 @@
       <div id="Book2_37Child" class="child">
         <p>
           <nobr
-            ><a href="rules.md" onclick="MarkIt();"
+            ><a href="rules" onclick="MarkIt();"
               ><img src="bssctoc3.gif" border="0" />&nbsp;Rules</a
             ></nobr
           >
@@ -2474,7 +2458,7 @@
           <div id="Book3_38Child" class="child">
             <p>
               <nobr
-                ><a href="email.md" onclick="MarkIt();"
+                ><a href="email" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Email</a
                 ></nobr
               >
@@ -2500,7 +2484,7 @@
           <div id="Book3_39Child" class="child">
             <p>
               <nobr
-                ><a href="punctuation.md" onclick="MarkIt();"
+                ><a href="punctuation" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Punctuation</a
                 ></nobr
               >
@@ -2508,7 +2492,7 @@
             <p>
               <nobr
                 ><a
-                  href="interpreting_punctuation_marks_as_punctuation.md"
+                  href="interpreting_punctuation_marks_as_punctuation"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Interpreting
                   Punctuation Marks as Punctuation</a
@@ -2518,7 +2502,7 @@
             <p>
               <nobr
                 ><a
-                  href="interpreting_punctuation_marks_as_words.md"
+                  href="interpreting_punctuation_marks_as_words"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Interpreting
                   Punctuation Marks as Words</a
@@ -2546,7 +2530,7 @@
           <div id="Book3_40Child" class="child">
             <p>
               <nobr
-                ><a href="german.md" onclick="MarkIt();"
+                ><a href="german" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;German</a
                 ></nobr
               >
@@ -2554,7 +2538,7 @@
             <p>
               <nobr
                 ><a
-                  href="spanish_castilian_and_latin_american.md"
+                  href="spanish_castilian_and_latin_american"
                   onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;Spanish (Castilian
                   and Latin American)</a
@@ -2563,14 +2547,14 @@
             </p>
             <p>
               <nobr
-                ><a href="english_uk.md" onclick="MarkIt();"
+                ><a href="english_uk" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;English (UK)</a
                 ></nobr
               >
             </p>
             <p>
               <nobr
-                ><a href="english_us_uk.md" onclick="MarkIt();"
+                ><a href="english_us_uk" onclick="MarkIt();"
                   ><img src="bssctoc3.gif" border="0" />&nbsp;English (US,
                   UK)</a
                 ></nobr
@@ -2597,266 +2581,266 @@
   <div id="Book1_41Child" class="child">
     <p>
       <nobr
-        ><a href="idh_nt_apps_allophone.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_allophone" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;allophone</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_applet.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_applet" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;applet</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_arpabet.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_arpabet" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;arpabet</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_clause_boundary.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_clause_boundary" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;clause boundary</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_clause_mode.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_clause_mode" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;clause mode</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_clause_terminator.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_clause_terminator" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;clause terminator</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_comma_pause.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_comma_pause" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;comma pause</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps__dic_file.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps__dic_file" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;.DIC file</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="dynamic_engine.md" onclick="MarkIt();"
+        ><a href="dynamic_engine" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;dynamic engine</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_emphatic_stress.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_emphatic_stress" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;emphatic stress</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_falling_intonation.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_falling_intonation" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;falling intonation</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_flush.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_flush" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;flush</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_heuristic.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_heuristic" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;heuristic</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_homograph.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_homograph" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;homograph</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_index_marker_flag.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_index_marker_flag" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;index marker (flag)</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_intonation.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_intonation" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;intonation</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_letter_mode.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_letter_mode" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;letter mode</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_log_file.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_log_file" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;log file</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_sdk_1_log_file_mode.md" onclick="MarkIt();"
+        ><a href="idh_sdk_1_log_file_mode" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;Log-File Mode</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_morpheme.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_morpheme" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;morpheme</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_period_pause.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_period_pause" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;period pause</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_phoneme.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_phoneme" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;phoneme</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_phoneme_arpabet_command.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_phoneme_arpabet_command" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;phoneme arpabet command</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_phoneme_string.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_phoneme_string" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;phoneme string</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_phonemicize.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_phonemicize" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;phonemicize</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_phonemic_mode.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_phonemic_mode" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;phonemic mode</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_phonemic_transcription.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_phonemic_transcription" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;phonemic transcription</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_phrase_boundary.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_phrase_boundary" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;phrase boundary</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_pitch_control_symbols.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_pitch_control_symbols" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;pitch control symbols</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_primary_stress.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_primary_stress" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;primary stress</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_proper_name.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_proper_name" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;proper name</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_secondary_stress.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_secondary_stress" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;secondary stress</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_silence_phonemes.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_silence_phonemes" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;silence phonemes</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_sdk_1_speech_to_memory_mode.md" onclick="MarkIt();"
+        ><a href="idh_sdk_1_speech_to_memory_mode" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;Speech-To-Memory Mode</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="startup_function.md" onclick="MarkIt();"
+        ><a href="startup_function" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;startup function</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="startup_state.md" onclick="MarkIt();"
+        ><a href="startup_state" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;startup state</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="static_engine.md" onclick="MarkIt();"
+        ><a href="static_engine" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;static engine</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_syntactic_function_words.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_syntactic_function_words" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;syntactic function
           words</a
         ></nobr
@@ -2864,63 +2848,63 @@
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps__tab_file.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps__tab_file" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;.TAB file</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_user_dictionary.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_user_dictionary" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;user dictionary</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_user_dictionary_builder.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_user_dictionary_builder" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;user dictionary builder</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_voice_control_command.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_voice_control_command" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;voice-control command</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_wave_file.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_wave_file" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;WAVE file</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_sdk_1_wave_file_mode.md" onclick="MarkIt();"
+        ><a href="idh_sdk_1_wave_file_mode" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;Wave-File Mode</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_wave_form_output.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_wave_form_output" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;wave form output</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_word_boundary.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_word_boundary" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;word boundary</a
         ></nobr
       >
     </p>
     <p>
       <nobr
-        ><a href="idh_nt_apps_word_mode.md" onclick="MarkIt();"
+        ><a href="idh_nt_apps_word_mode" onclick="MarkIt();"
           ><img src="bssctoc3.gif" border="0" />&nbsp;word mode</a
         ></nobr
       >

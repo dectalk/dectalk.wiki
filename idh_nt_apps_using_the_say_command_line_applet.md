@@ -87,7 +87,7 @@
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_help_options.md"
+  <a href="idh_nt_apps_help_options"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -96,7 +96,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_help_options.md"
+  ><a href="idh_nt_apps_help_options"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Help options</font
     ></a
@@ -104,7 +104,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_output_options.md"
+  <a href="idh_nt_apps_output_options"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -113,7 +113,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_output_options.md"
+  ><a href="idh_nt_apps_output_options"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Output options</font
     ></a
@@ -121,7 +121,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_input_options.md"
+  <a href="idh_nt_apps_input_options"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -130,7 +130,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_input_options.md"
+  ><a href="idh_nt_apps_input_options"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Input options</font
     ></a
@@ -138,7 +138,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_dictionary_options.md"
+  <a href="idh_nt_apps_dictionary_options"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -147,7 +147,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_dictionary_options.md"
+  ><a href="idh_nt_apps_dictionary_options"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Dictionary options</font
     ></a

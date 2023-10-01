@@ -32,7 +32,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_1_index_mark_index_mark.md"
+  <a href="idh_ref_1_index_mark_index_mark"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -41,7 +41,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_1_index_mark_index_mark.md"
+  ><a href="idh_ref_1_index_mark_index_mark"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

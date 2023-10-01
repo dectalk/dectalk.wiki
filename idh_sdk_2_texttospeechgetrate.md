@@ -548,7 +548,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechsetrate.md"
+          <a href="idh_sdk_2_texttospeechsetrate"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -564,7 +564,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsetrate.md"
+          ><a href="idh_sdk_2_texttospeechsetrate"
             ><font
               size="1"
               style="

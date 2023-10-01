@@ -38,7 +38,7 @@
   "
 >
   <a
-    href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics.md"
+    href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -48,7 +48,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
   ><a
-    href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics.md"
+    href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

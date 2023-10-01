@@ -36,7 +36,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_sdk_2_texttospeechpause.md"
+  ><a href="idh_sdk_2_texttospeechpause"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechPause</font
     ></a
@@ -57,7 +57,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_sdk_2_texttospeechresume.md"
+  ><a href="idh_sdk_2_texttospeechresume"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechResume</font
     ></a
@@ -78,7 +78,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_sdk_2_texttospeechreset.md"
+  ><a href="idh_sdk_2_texttospeechreset"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechReset</font
     ></a
@@ -94,7 +94,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >A reset discards all queued text and stops and discards all queued audio.
     If the application has called </font
-  ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+  ><a href="idh_sdk_2_texttospeechopeninmemory"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechOpenInMemory</font
     ></a

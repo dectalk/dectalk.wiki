@@ -82,7 +82,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -98,7 +98,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -173,7 +173,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -231,7 +231,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -289,7 +289,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -347,7 +347,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -382,7 +382,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -398,7 +398,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -473,7 +473,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -531,7 +531,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -589,7 +589,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -647,7 +647,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -682,7 +682,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_loudness_g5.md"
+          <a href="idh_sdk_3_loudness_g5"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -698,7 +698,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_loudness_g5.md"
+          ><a href="idh_sdk_3_loudness_g5"
             ><font
               size="1"
               style="
@@ -733,7 +733,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_loudness_g5.md"
+          <a href="idh_sdk_3_loudness_g5"
             ><font
               size="1"
               style="

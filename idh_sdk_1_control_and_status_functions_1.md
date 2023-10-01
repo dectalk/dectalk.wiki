@@ -87,7 +87,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechsetspeaker.md"
+          <a href="idh_sdk_2_texttospeechsetspeaker"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -103,7 +103,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsetspeaker.md"
+          ><a href="idh_sdk_2_texttospeechsetspeaker"
             ><font
               size="1"
               style="
@@ -163,7 +163,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechgetspeaker.md"
+          <a href="idh_sdk_2_texttospeechgetspeaker"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -179,7 +179,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechgetspeaker.md"
+          ><a href="idh_sdk_2_texttospeechgetspeaker"
             ><font
               size="1"
               style="
@@ -252,7 +252,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechsetrate.md"
+          <a href="idh_sdk_2_texttospeechsetrate"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -268,7 +268,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsetrate.md"
+          ><a href="idh_sdk_2_texttospeechsetrate"
             ><font
               size="1"
               style="
@@ -328,7 +328,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechgetrate.md"
+          <a href="idh_sdk_2_texttospeechgetrate"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -344,7 +344,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechgetrate.md"
+          ><a href="idh_sdk_2_texttospeechgetrate"
             ><font
               size="1"
               style="
@@ -404,7 +404,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechsetlanguage.md"
+          <a href="idh_sdk_2_texttospeechsetlanguage"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -420,7 +420,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsetlanguage.md"
+          ><a href="idh_sdk_2_texttospeechsetlanguage"
             ><font
               size="1"
               style="
@@ -480,7 +480,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechgetlanguage.md"
+          <a href="idh_sdk_2_texttospeechgetlanguage"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -496,7 +496,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechgetlanguage.md"
+          ><a href="idh_sdk_2_texttospeechgetlanguage"
             ><font
               size="1"
               style="
@@ -556,7 +556,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechgetstatus.md"
+          <a href="idh_sdk_2_texttospeechgetstatus"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -572,7 +572,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechgetstatus.md"
+          ><a href="idh_sdk_2_texttospeechgetstatus"
             ><font
               size="1"
               style="
@@ -632,7 +632,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechgetcaps.md"
+          <a href="idh_sdk_2_texttospeechgetcaps"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -648,7 +648,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechgetcaps.md"
+          ><a href="idh_sdk_2_texttospeechgetcaps"
             ><font
               size="1"
               style="

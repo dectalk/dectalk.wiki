@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_using_the_dectalk_software_speak_applet.md"
+  <a href="idh_nt_apps_using_the_dectalk_software_speak_applet"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -26,7 +26,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet.md"
+  ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

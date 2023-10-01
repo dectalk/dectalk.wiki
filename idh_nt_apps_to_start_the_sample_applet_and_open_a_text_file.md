@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_starting_the_sample_applet_and_opening_a_text_file.md"
+  <a href="idh_nt_apps_starting_the_sample_applet_and_opening_a_text_file"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -31,7 +31,7 @@
     color="black"
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
     >Click </font
-  ><a href="idh_nt_apps_starting_the_sample_applet_and_opening_a_text_file.md"
+  ><a href="idh_nt_apps_starting_the_sample_applet_and_opening_a_text_file"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

@@ -122,7 +122,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >A pointer to the </font
-  ><a href="idh_sdk_1_return_of_memory_buffers.md"
+  ><a href="idh_sdk_1_return_of_memory_buffers"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >returned memory buffer</font
     ></a

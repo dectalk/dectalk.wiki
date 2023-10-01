@@ -243,7 +243,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_sdk_2_typedef_dword_speaker_t_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_sdk_2_typedef_dword_speaker_t_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><i
               ><font
@@ -353,7 +353,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_paul_0_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_paul_0_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -411,7 +411,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_harry_2_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_harry_2_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -469,7 +469,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_frank_3_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_frank_3_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -527,7 +527,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_dennis_4_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_dennis_4_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -585,7 +585,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_betty_1_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_betty_1_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -643,7 +643,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_ursula_6_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_ursula_6_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -701,7 +701,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_wendy_8_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_wendy_8_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -759,7 +759,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_rita_7_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_rita_7_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -817,7 +817,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_kit_5_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_kit_5_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -1240,7 +1240,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechgetspeaker.md"
+          <a href="idh_sdk_2_texttospeechgetspeaker"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1256,7 +1256,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechgetspeaker.md"
+          ><a href="idh_sdk_2_texttospeechgetspeaker"
             ><font
               size="1"
               style="

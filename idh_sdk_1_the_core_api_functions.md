@@ -72,7 +72,7 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Arial&quot;; font-size: 10pt"
     >With the </font
-  ><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+  ><a href="idh_sdk_2_texttospeechstartup_unix_only"
     ><font size="2" style="font-family: &quot;Arial&quot;; font-size: 10pt"
       >TextToSpeechStartup call on UNIX</font
     ></a
@@ -97,7 +97,7 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Arial&quot;; font-size: 10pt"
     >With the </font
-  ><a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+  ><a href="idh_sdk_2_texttospeechstartup_windows_only"
     ><font size="2" style="font-family: &quot;Arial&quot;; font-size: 10pt"
       >TextToSpeechStartup call on Windows</font
     ></a
@@ -116,7 +116,7 @@
 >
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
-  ><a href="idh_sdk_2_texttospeechstartupex.md"
+  ><a href="idh_sdk_2_texttospeechstartupex"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechStartupEx</font
     ></a
@@ -140,7 +140,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_sdk_2_texttospeechspeak.md"
+  ><a href="idh_sdk_2_texttospeechspeak"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechSpeak</font
     ></a
@@ -171,7 +171,7 @@
     text-align: left;
   "
 >
-  <a href="idh_sdk_1_controlling_queuing_with_flags.md"
+  <a href="idh_sdk_1_controlling_queuing_with_flags"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -180,7 +180,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_controlling_queuing_with_flags.md"
+  ><a href="idh_sdk_1_controlling_queuing_with_flags"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Controlling queuing with flags</font
     ></a
@@ -196,7 +196,7 @@
     text-align: left;
   "
 >
-  <a href="idh_sdk_1_important_text_queuing_information.md"
+  <a href="idh_sdk_1_important_text_queuing_information"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -205,7 +205,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_important_text_queuing_information.md"
+  ><a href="idh_sdk_1_important_text_queuing_information"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Important text queuing information</font
     ></a
@@ -221,7 +221,7 @@
     text-align: left;
   "
 >
-  <a href="idh_sdk_1_clause_based_synthesis.md"
+  <a href="idh_sdk_1_clause_based_synthesis"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -230,7 +230,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_1_clause_based_synthesis.md"
+  ><a href="idh_sdk_1_clause_based_synthesis"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Clause-based synthesis</font
     ></a
@@ -252,7 +252,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_sdk_2_texttospeechshutdown.md"
+  ><a href="idh_sdk_2_texttospeechshutdown"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechShutdown</font
     ></a

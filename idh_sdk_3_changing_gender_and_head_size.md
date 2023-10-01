@@ -82,7 +82,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sex_sx.md"
+          <a href="idh_sdk_3_sex_sx"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -98,7 +98,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_sex_sx.md"
+          ><a href="idh_sdk_3_sex_sx"
             ><font
               size="1"
               style="
@@ -133,7 +133,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sex_sx.md"
+          <a href="idh_sdk_3_sex_sx"
             ><font
               size="1"
               style="
@@ -168,7 +168,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_head_size_hs.md"
+          <a href="idh_sdk_3_head_size_hs"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -184,7 +184,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_head_size_hs.md"
+          ><a href="idh_sdk_3_head_size_hs"
             ><font
               size="1"
               style="
@@ -219,7 +219,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_head_size_hs.md"
+          <a href="idh_sdk_3_head_size_hs"
             ><font
               size="1"
               style="
@@ -254,7 +254,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -270,7 +270,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -345,7 +345,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -403,7 +403,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -461,7 +461,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -519,7 +519,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="

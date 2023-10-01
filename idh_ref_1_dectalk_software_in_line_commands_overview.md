@@ -48,7 +48,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+  <a href="idh_ref_1_phoneme_interpretation_phoneme"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -57,7 +57,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     For more information, click </font
-  ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+  ><a href="idh_ref_1_phoneme_interpretation_phoneme"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -205,7 +205,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_comma_pause_comma.md"
+          <a href="idh_ref_1_comma_pause_comma"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -223,7 +223,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_comma_pause_comma.md"
+          ><a href="idh_ref_1_comma_pause_comma"
             ><font
               size="1"
               style="
@@ -306,7 +306,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_design_voice_dv.md"
+          <a href="idh_sdk_3_design_voice_dv"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -322,7 +322,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_design_voice_dv.md"
+          ><a href="idh_sdk_3_design_voice_dv"
             ><font
               size="1"
               style="
@@ -404,7 +404,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_dial_tones_dial.md"
+          <a href="idh_ref_1_dial_tones_dial"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -422,7 +422,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_dial_tones_dial.md"
+          ><a href="idh_ref_1_dial_tones_dial"
             ><font
               size="1"
               style="
@@ -505,7 +505,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_error_error.md"
+          <a href="idh_ref_1_error_error"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -523,7 +523,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_error_error.md"
+          ><a href="idh_ref_1_error_error"
             ><font
               size="1"
               style="
@@ -604,7 +604,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_index_mark_index_mark.md"
+          <a href="idh_ref_1_index_mark_index_mark"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -622,7 +622,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_index_mark_index_mark.md"
+          ><a href="idh_ref_1_index_mark_index_mark"
             ><font
               size="1"
               style="
@@ -706,7 +706,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_log_log.md"
+          <a href="idh_ref_1_log_log"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -724,7 +724,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_log_log.md"
+          ><a href="idh_ref_1_log_log"
             ><font
               size="1"
               style="
@@ -807,7 +807,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_mode_mode.md"
+          <a href="idh_ref_1_mode_mode"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -825,7 +825,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_mode_mode.md"
+          ><a href="idh_ref_1_mode_mode"
             ><font
               size="1"
               style="
@@ -908,7 +908,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_voice_selection_voice.md"
+          <a href="idh_ref_1_voice_selection_voice"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -926,7 +926,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_voice_selection_voice.md"
+          ><a href="idh_ref_1_voice_selection_voice"
             ><font
               size="1"
               style="
@@ -1009,7 +1009,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_period_pause_period.md"
+          <a href="idh_ref_1_period_pause_period"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1027,7 +1027,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_period_pause_period.md"
+          ><a href="idh_ref_1_period_pause_period"
             ><font
               size="1"
               style="
@@ -1111,7 +1111,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+          <a href="idh_ref_1_phoneme_interpretation_phoneme"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1129,7 +1129,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+          ><a href="idh_ref_1_phoneme_interpretation_phoneme"
             ><font
               size="1"
               style="
@@ -1284,7 +1284,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_play_wave_files_play.md"
+          <a href="idh_ref_1_play_wave_files_play"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1302,7 +1302,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_play_wave_files_play.md"
+          ><a href="idh_ref_1_play_wave_files_play"
             ><font
               size="1"
               style="
@@ -1385,7 +1385,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_pronounce_pron.md"
+          <a href="idh_ref_1_pronounce_pron"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1401,7 +1401,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_pronounce_pron.md"
+          ><a href="idh_ref_1_pronounce_pron"
             ><font
               size="1"
               style="
@@ -1483,7 +1483,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_punctuation_punc.md"
+          <a href="idh_ref_1_punctuation_punc"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1499,7 +1499,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_punctuation_punc.md"
+          ><a href="idh_ref_1_punctuation_punc"
             ><font
               size="1"
               style="
@@ -1580,7 +1580,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_rate_selection_rate.md"
+          <a href="idh_ref_1_rate_selection_rate"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1596,7 +1596,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_rate_selection_rate.md"
+          ><a href="idh_ref_1_rate_selection_rate"
             ><font
               size="1"
               style="
@@ -1677,7 +1677,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_say_say.md"
+          <a href="idh_ref_1_say_say"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1693,7 +1693,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_say_say.md"
+          ><a href="idh_ref_1_say_say"
             ><font
               size="1"
               style="
@@ -1774,7 +1774,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_skip_skip_xx.md"
+          <a href="idh_ref_1_skip_skip_xx"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1790,7 +1790,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_skip_skip_xx.md"
+          ><a href="idh_ref_1_skip_skip_xx"
             ><font
               size="1"
               style="
@@ -1872,7 +1872,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_sync_sync.md"
+          <a href="idh_ref_1_sync_sync"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1888,7 +1888,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_sync_sync.md"
+          ><a href="idh_ref_1_sync_sync"
             ><font
               size="1"
               style="
@@ -1970,7 +1970,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_tone_tone.md"
+          <a href="idh_ref_1_tone_tone"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -1988,7 +1988,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_tone_tone.md"
+          ><a href="idh_ref_1_tone_tone"
             ><font
               size="1"
               style="
@@ -2061,7 +2061,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_ref_1_volume_volume.md"
+          <a href="idh_ref_1_volume_volume"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -2079,7 +2079,7 @@
             "
           >
           </font
-          ><a href="idh_ref_1_volume_volume.md"
+          ><a href="idh_ref_1_volume_volume"
             ><font
               size="1"
               style="
@@ -2240,7 +2240,7 @@
     >Commands are not synchronous unless otherwise stated. In order to make a
     command synchronous, you may use the [:sync] command to achieve
     synchronization. See the </font
-  ><a href="idh_ref_1_sync_sync.md"
+  ><a href="idh_ref_1_sync_sync"
     ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt"
       >Sync command</font
     ></a

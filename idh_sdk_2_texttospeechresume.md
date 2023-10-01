@@ -520,7 +520,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechpause.md"
+          <a href="idh_sdk_2_texttospeechpause"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -536,7 +536,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechpause.md"
+          ><a href="idh_sdk_2_texttospeechpause"
             ><font
               size="1"
               style="

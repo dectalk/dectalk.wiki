@@ -319,7 +319,7 @@
             >Specifies a language. Refer to the ttsapi.h file for a list of
             valid languages, e.g. </font
           ><a
-            href="javascript:BSSCPopup('idh_sdk_2_tts_american_english_1_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_sdk_2_tts_american_english_1_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -594,7 +594,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechsetlanguage.md"
+          <a href="idh_sdk_2_texttospeechsetlanguage"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -610,7 +610,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechsetlanguage.md"
+          ><a href="idh_sdk_2_texttospeechsetlanguage"
             ><font
               size="1"
               style="

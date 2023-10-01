@@ -24,7 +24,7 @@
     modified speaker definition in a buffer while synthesizing speech with other
     voices. To save voice changes for use after the current speaker has changed,
     use the </font
-  ><a href="idh_sdk_3_save_save.md"
+  ><a href="idh_sdk_3_save_save"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >save option</font
     ></a

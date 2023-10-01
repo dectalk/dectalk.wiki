@@ -19,7 +19,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >A memory buffer is a </font
-  ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h.md"
+  ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_BUFFER_T</font
     ></a
@@ -80,7 +80,7 @@
     >If the lpPhonemeArray element is set to NULL, then no phonemes are
     returned. Otherwise, the lpPhonemeArray element must point to an
     application-allocated array of structures of type </font
-  ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h.md"
+  ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_PHONEME_T</font
     ></a
@@ -108,7 +108,7 @@
     >If the lpIndexArray element is set to NULL, then no index marks are
     returned. Otherwise, the lpIndexArray element must point to an
     application-allocated array of structures of type </font
-  ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h.md"
+  ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_INDEX_T</font
     ></a
@@ -132,7 +132,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="tts_caps_t_structure_ttsapi_h.md"
+  ><a href="tts_caps_t_structure_ttsapi_h"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_CAPS_T Structure (ttsapi.h)</font
     ></a
@@ -154,7 +154,7 @@
   ><span
     style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;"
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
-  ><a href="idh_sdk_1_return_of_memory_buffers.md"
+  ><a href="idh_sdk_1_return_of_memory_buffers"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Return of Memory Buffers</font
     ></a

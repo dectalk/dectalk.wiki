@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_building_a_user_dictionary.md"
+  <a href="idh_nt_apps_building_a_user_dictionary"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -30,7 +30,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
     Click </font
-  ><a href="idh_nt_apps_building_a_user_dictionary.md"
+  ><a href="idh_nt_apps_building_a_user_dictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -46,7 +46,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Building a user dictionary is a two-step process. First you create a </font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps__tab_file.md');"
+    href="javascript:BSSCPopup('idh_nt_apps__tab_file');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >.tab source file</font
@@ -381,7 +381,7 @@
             >Enter words that are not predefined or pronounced as desired in the
             DECtalk user dictionary. DECtalk needs to know both the word and the </font
           ><a
-            href="javascript:BSSCPopup('idh_nt_apps_phoneme.md');"
+            href="javascript:BSSCPopup('idh_nt_apps_phoneme');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -700,7 +700,7 @@
             ></i
           >, you would use the following pronunciation pairs:<br /><br />soda&nbsp;[p
           ' aap]<br />water&nbsp;[w  aotrr]<br />sub&nbsp;[hx' iyr ow]<br /><br /><a
-            href="idh_ref_3_dectalk_software_reference_tables.md"
+            href="idh_ref_3_dectalk_software_reference_tables"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -716,7 +716,7 @@
             "
           >
             Click </font
-          ><a href="idh_ref_3_dectalk_software_reference_tables.md"
+          ><a href="idh_ref_3_dectalk_software_reference_tables"
             ><font
               size="1"
               style="
@@ -729,7 +729,7 @@
           >
           to the online help Reference Tables for a complete list of phonemic,
           stress, and syntactic symbols. <br /><br /><a
-            href="idh_ref_2_using_in_line_commands.md"
+            href="idh_ref_2_using_in_line_commands"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -745,7 +745,7 @@
             "
           >
             Click </font
-          ><a href="idh_ref_2_using_in_line_commands.md"
+          ><a href="idh_ref_2_using_in_line_commands"
             ><font
               size="1"
               style="

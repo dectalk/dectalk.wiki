@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_highlighting_text_as_it_is_spoken_illustrated.md"
+  <a href="idh_nt_apps_highlighting_text_as_it_is_spoken_illustrated"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -26,7 +26,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_nt_apps_highlighting_text_as_it_is_spoken_illustrated.md"
+  ><a href="idh_nt_apps_highlighting_text_as_it_is_spoken_illustrated"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_launching_and_configuring_the_dectalk_tts_server.md"
+  <a href="idh_nt_apps_launching_and_configuring_the_dectalk_tts_server"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -26,7 +26,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_nt_apps_launching_and_configuring_the_dectalk_tts_server.md"
+  ><a href="idh_nt_apps_launching_and_configuring_the_dectalk_tts_server"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -199,7 +199,7 @@
         >
           Click the TTS Server icon you created when you associated your Word
           macro with a toolbar button. (1)<br /><br /><a
-            href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+            href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -215,7 +215,7 @@
             "
           >
             Click </font
-          ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+          ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
             ><font
               size="1"
               style="

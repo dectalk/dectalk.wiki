@@ -51,13 +51,13 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Once the startup function has completed successfully, the user can load and
     unload user dictionaries using the </font
-  ><a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+  ><a href="idh_sdk_2_texttospeechloaduserdictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechLoadUserDictionary</font
     ></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     and </font
-  ><a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+  ><a href="idh_sdk_2_texttospeechunloaduserdictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechUnloadUserDictionary</font
     ></a

@@ -27,7 +27,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="dectalk_software_apis.md"
+  <a href="dectalk_software_apis"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -36,7 +36,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="dectalk_software_apis.md"
+  ><a href="dectalk_software_apis"
     ><font
       size="2"
       style="
@@ -51,7 +51,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="voice_control_commands.md"
+  <a href="voice_control_commands"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -60,7 +60,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="voice_control_commands.md"
+  ><a href="voice_control_commands"
     ><font
       size="2"
       style="
@@ -75,7 +75,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="dectalk_software_dictionaries.md"
+  <a href="dectalk_software_dictionaries"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -84,7 +84,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="dectalk_software_dictionaries.md"
+  ><a href="dectalk_software_dictionaries"
     ><font
       size="2"
       style="
@@ -99,7 +99,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="default_locations_for_dictionaries.md"
+  <a href="default_locations_for_dictionaries"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -108,7 +108,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="default_locations_for_dictionaries.md"
+  ><a href="default_locations_for_dictionaries"
     ><font
       size="2"
       style="

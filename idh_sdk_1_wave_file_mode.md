@@ -19,7 +19,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >After calling the startup function, an application can call the </font
-  ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+  ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechOpenWaveOutFile</font
     ></a
@@ -30,7 +30,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >After the call returns, all text subsequently queued by the </font
-  ><a href="idh_sdk_2_texttospeechspeak.md"
+  ><a href="idh_sdk_2_texttospeechspeak"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechSpeak</font
     ></a
@@ -41,7 +41,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
-  ><a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+  ><a href="idh_sdk_2_texttospeechclosewaveoutfile"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechCloseWaveOutFile</font
     ></a

@@ -33,7 +33,7 @@
     ></b
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     commands are used to </font
-  ><a href="idh_ref_2_index_marks_for_speech_status.md"
+  ><a href="idh_ref_2_index_marks_for_speech_status"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >report the progress</font
     ></a
@@ -42,7 +42,7 @@
     modify heuristics or word pronunciations in any way. The index mark sequence
     inserts a flag into the text stream. When DECtalk Software encounters an
     Index Mark command, </font
-  ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+  ><a href="idh_sdk_1_callback_routines_and_window_procedures"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >a message is sent to the calling application</font
     ></a
@@ -428,7 +428,7 @@
     ></b
   ><br />This command is not recommended for use with the Microsoft Speech API
   (SAPI). This was designed for the
-  <a href="idh_sdk_1_introduction_to_the_dectalk_software_api.md"
+  <a href="idh_sdk_1_introduction_to_the_dectalk_software_api"
     ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt"
       >DECtalk Software API (DAPI)</font
     ></a

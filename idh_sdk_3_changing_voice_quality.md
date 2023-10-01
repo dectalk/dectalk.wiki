@@ -94,7 +94,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_breathiness_br.md"
+          <a href="idh_sdk_3_breathiness_br"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -110,7 +110,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_breathiness_br.md"
+          ><a href="idh_sdk_3_breathiness_br"
             ><font
               size="1"
               style="
@@ -145,7 +145,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_breathiness_br.md"
+          <a href="idh_sdk_3_breathiness_br"
             ><font
               size="1"
               style="
@@ -180,7 +180,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_lax_breathiness_lx.md"
+          <a href="idh_sdk_3_lax_breathiness_lx"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -196,7 +196,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_lax_breathiness_lx.md"
+          ><a href="idh_sdk_3_lax_breathiness_lx"
             ><font
               size="1"
               style="
@@ -231,7 +231,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_lax_breathiness_lx.md"
+          <a href="idh_sdk_3_lax_breathiness_lx"
             ><font
               size="1"
               style="
@@ -266,7 +266,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_smoothness_sm.md"
+          <a href="idh_sdk_3_smoothness_sm"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -282,7 +282,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_smoothness_sm.md"
+          ><a href="idh_sdk_3_smoothness_sm"
             ><font
               size="1"
               style="
@@ -317,7 +317,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_smoothness_sm.md"
+          <a href="idh_sdk_3_smoothness_sm"
             ><font
               size="1"
               style="
@@ -352,7 +352,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_richness_ri.md"
+          <a href="idh_sdk_3_richness_ri"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -368,7 +368,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_richness_ri.md"
+          ><a href="idh_sdk_3_richness_ri"
             ><font
               size="1"
               style="
@@ -403,7 +403,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_richness_ri.md"
+          <a href="idh_sdk_3_richness_ri"
             ><font
               size="1"
               style="
@@ -438,7 +438,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_nopen_fixed_nf.md"
+          <a href="idh_sdk_3_nopen_fixed_nf"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -454,7 +454,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_nopen_fixed_nf.md"
+          ><a href="idh_sdk_3_nopen_fixed_nf"
             ><font
               size="1"
               style="
@@ -489,7 +489,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_nopen_fixed_nf.md"
+          <a href="idh_sdk_3_nopen_fixed_nf"
             ><font
               size="1"
               style="
@@ -524,7 +524,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_laryngealization_la.md"
+          <a href="idh_sdk_3_laryngealization_la"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -540,7 +540,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_laryngealization_la.md"
+          ><a href="idh_sdk_3_laryngealization_la"
             ><font
               size="1"
               style="
@@ -575,7 +575,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_laryngealization_la.md"
+          <a href="idh_sdk_3_laryngealization_la"
             ><font
               size="1"
               style="

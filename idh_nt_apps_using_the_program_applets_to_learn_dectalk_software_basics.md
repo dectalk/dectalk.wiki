@@ -23,7 +23,7 @@
     the information you need to use the Dtsample, Speak, Say, and User
     Dictionary Build Tool </font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps_applet.md');"
+    href="javascript:BSSCPopup('idh_nt_apps_applet');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >applets</font
@@ -40,7 +40,7 @@
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+  <a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -49,7 +49,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+  ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Speaking a text file</font
     ></a
@@ -57,7 +57,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+  <a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -66,7 +66,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+  ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Inserting in-line commands</font
     ></a
@@ -78,7 +78,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_changing_voice_selections.md"
+  <a href="idh_nt_apps_changing_voice_selections"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -87,7 +87,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_changing_voice_selections.md"
+  ><a href="idh_nt_apps_changing_voice_selections"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Changing the speaking voice</font
     ></a
@@ -95,7 +95,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+  <a href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -104,14 +104,14 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+  ><a href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Changing the speaking rate</font
     ></a
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+  <a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -120,7 +120,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+  ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Overview of the User Dictionary Build Tool</font
     ></a
@@ -128,7 +128,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_to_build_a_user_dictionary.md"
+  <a href="idh_nt_apps_to_build_a_user_dictionary"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -137,14 +137,14 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+  ><a href="idh_nt_apps_to_build_a_user_dictionary"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Building a User Dictionary</font
     ></a
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_using_the_dectalk_software_speak_applet1.md"
+  <a href="idh_nt_apps_using_the_dectalk_software_speak_applet1"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -153,7 +153,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet1.md"
+  ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet1"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Using the Speak applet</font
     ></a
@@ -161,7 +161,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+  <a href="idh_nt_apps_running_dectalk_software_from_other_applications"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -170,7 +170,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+  ><a href="idh_nt_apps_running_dectalk_software_from_other_applications"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Using the Text-to-Speech server from Windows applications</font
     ></a
@@ -178,7 +178,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_using_the_say_command_line_applet.md"
+  <a href="idh_nt_apps_using_the_say_command_line_applet"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -187,7 +187,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_nt_apps_using_the_say_command_line_applet.md"
+  ><a href="idh_nt_apps_using_the_say_command_line_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Using the Say command-line applet</font
     ></a

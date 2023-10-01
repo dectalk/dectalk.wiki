@@ -18,7 +18,7 @@ for (const file of fs.readdirSync(".")) {
       const href = $(el).attr("href");
 
       if (href) {
-        $(el).attr("href", href.replace(".htm", ".md"))
+        $(el).attr("href", href.replace(".htm", ""))
       }
     })
   

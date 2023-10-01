@@ -17,7 +17,7 @@
   >
 </h1>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_creating_a_word_macro.md"
+  <a href="idh_nt_apps_creating_a_word_macro"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -26,7 +26,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_nt_apps_creating_a_word_macro.md"
+  ><a href="idh_nt_apps_creating_a_word_macro"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

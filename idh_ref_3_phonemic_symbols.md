@@ -20,7 +20,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The phonemic symbol can be used to replace words that are spoken
     incorrectly. See the </font
-  ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+  ><a href="idh_ref_1_phoneme_interpretation_phoneme"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phoneme Interpretation command</font
     ></a
@@ -42,7 +42,7 @@
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_ref_3_phonemic_symbols_2.md"
+  <a href="idh_ref_3_phonemic_symbols_2"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -51,7 +51,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="idh_ref_3_phonemic_symbols_2.md"
+  ><a href="idh_ref_3_phonemic_symbols_2"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phonemic Symbols - U.S. English</font
     ></a
@@ -59,7 +59,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="phonemic_symbols_u_k_english.md"
+  <a href="phonemic_symbols_u_k_english"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -68,7 +68,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="phonemic_symbols_u_k_english.md"
+  ><a href="phonemic_symbols_u_k_english"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phonemic Symbols - U.K. English</font
     ></a
@@ -76,7 +76,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="phonemic_symbols_castilian_spanish.md"
+  <a href="phonemic_symbols_castilian_spanish"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -85,7 +85,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="phonemic_symbols_castilian_spanish.md"
+  ><a href="phonemic_symbols_castilian_spanish"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phonemic Symbols - Castilian Spanish</font
     ></a
@@ -93,7 +93,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="phonemic_symbols_latin_american_spanish.md"
+  <a href="phonemic_symbols_latin_american_spanish"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -102,7 +102,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="phonemic_symbols_latin_american_spanish.md"
+  ><a href="phonemic_symbols_latin_american_spanish"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phonemic Symbols - Latin American Spanish</font
     ></a
@@ -110,7 +110,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="phonemic_symbols_german.md"
+  <a href="phonemic_symbols_german"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -119,7 +119,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="phonemic_symbols_german.md"
+  ><a href="phonemic_symbols_german"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phonemic Symbols - German</font
     ></a
@@ -127,7 +127,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="phonemic_symbols_french.md"
+  <a href="phonemic_symbols_french"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -136,7 +136,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="phonemic_symbols_german.md"
+  ><a href="phonemic_symbols_german"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phonemic Symbols - French</font
     ></a
@@ -148,7 +148,7 @@
     >Some dictionaries put the stress symbol after the vowel nucleus or at the
     start of the syllable. DECtalk Software requires that the stress symbol
     appear immediately before a syllable nucleus. </font
-  ><a href="idh_ref_3_stress_symbols.md"
+  ><a href="idh_ref_3_stress_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Click here</font
     ></a
@@ -160,7 +160,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Phonemes can also be given duration and pitch attributes to create special
     effects, such as </font
-  ><a href="idh_ref_3_tone_table.md"
+  ><a href="idh_ref_3_tone_table"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >singing and musical tones</font
     ></a

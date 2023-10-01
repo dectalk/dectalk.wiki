@@ -65,7 +65,7 @@
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="starting_a_language.md"
+  <a href="starting_a_language"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -74,7 +74,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="starting_a_language.md"
+  ><a href="starting_a_language"
     ><font
       size="2"
       style="
@@ -89,7 +89,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="selecting_a_language.md"
+  <a href="selecting_a_language"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -98,7 +98,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="selecting_a_language.md"
+  ><a href="selecting_a_language"
     ><font
       size="2"
       style="
@@ -113,7 +113,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="closing_a_language.md"
+  <a href="closing_a_language"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -122,7 +122,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="closing_a_language.md"
+  ><a href="closing_a_language"
     ><font
       size="2"
       style="
@@ -137,7 +137,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="multi_language_programming_example.md"
+  <a href="multi_language_programming_example"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -146,7 +146,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
   </font
-  ><a href="multi_language_programming_example.md"
+  ><a href="multi_language_programming_example"
     ><font
       size="2"
       style="

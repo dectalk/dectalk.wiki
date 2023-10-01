@@ -56,7 +56,7 @@
     border-top: 0.75pt solid black;
   "
 >
-  <a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+  <a href="idh_sdk_1_callback_routines_and_window_procedures"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -65,7 +65,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+  ><a href="idh_sdk_1_callback_routines_and_window_procedures"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a

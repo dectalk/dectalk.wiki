@@ -34,7 +34,7 @@
     speech-to-memory capability. The buffer can be empty or partially full when
     it is returned. The dwBufferLength element of the </font
   ><a
-    href="javascript:BSSCPopup('idh_sdk_1_tts_buffer_t_structure_ttsapi_h.md');"
+    href="javascript:BSSCPopup('idh_sdk_1_tts_buffer_t_structure_ttsapi_h');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_BUFFER_T</font
@@ -599,7 +599,7 @@
             >Most applications do not require this call because buffers are
             automatically returned when filled or when a </font
           ><a
-            href="javascript:BSSCPopup('idh_tts_force_0x00000001_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_tts_force_0x00000001_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -619,7 +619,7 @@
             "
           >
             is passed in the </font
-          ><a href="idh_sdk_2_texttospeechspeak.md"
+          ><a href="idh_sdk_2_texttospeechspeak"
             ><font
               size="1"
               style="
@@ -696,7 +696,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechaddbuffer.md"
+          <a href="idh_sdk_2_texttospeechaddbuffer"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -712,7 +712,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechaddbuffer.md"
+          ><a href="idh_sdk_2_texttospeechaddbuffer"
             ><font
               size="1"
               style="

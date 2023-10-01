@@ -165,7 +165,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><font
               size="1"
               style="
@@ -241,7 +241,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_assertiveness_as.md"
+          <a href="idh_sdk_3_assertiveness_as"
             ><font
               size="1"
               style="
@@ -317,7 +317,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -393,7 +393,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -469,7 +469,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_baseline_fall_bf.md"
+          <a href="idh_sdk_3_baseline_fall_bf"
             ><font
               size="1"
               style="
@@ -545,7 +545,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_breathiness_br.md"
+          <a href="idh_sdk_3_breathiness_br"
             ><font
               size="1"
               style="
@@ -621,7 +621,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -697,7 +697,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+          <a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
             ><font
               size="1"
               style="
@@ -773,7 +773,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -849,7 +849,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -917,7 +917,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -993,7 +993,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+          <a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
             ><font
               size="1"
               style="
@@ -1069,7 +1069,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_loudness_g5.md"
+          <a href="idh_sdk_3_loudness_g5"
             ><font
               size="1"
               style="
@@ -1145,7 +1145,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -1221,7 +1221,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -1297,7 +1297,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -1373,7 +1373,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+          <a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
             ><font
               size="1"
               style="
@@ -1449,7 +1449,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_hat_rise_hr.md"
+          <a href="idh_sdk_3_hat_rise_hr"
             ><font
               size="1"
               style="
@@ -1525,7 +1525,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_head_size_hs.md"
+          <a href="idh_sdk_3_head_size_hs"
             ><font
               size="1"
               style="
@@ -1601,7 +1601,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_laryngealization_la.md"
+          <a href="idh_sdk_3_laryngealization_la"
             ><font
               size="1"
               style="
@@ -1677,7 +1677,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_lax_breathiness_lx.md"
+          <a href="idh_sdk_3_lax_breathiness_lx"
             ><font
               size="1"
               style="
@@ -1753,7 +1753,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_nopen_fixed_nf.md"
+          <a href="idh_sdk_3_nopen_fixed_nf"
             ><font
               size="1"
               style="
@@ -1829,7 +1829,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><font
               size="1"
               style="
@@ -1905,7 +1905,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_quickness_qu.md"
+          <a href="idh_sdk_3_quickness_qu"
             ><font
               size="1"
               style="
@@ -1981,7 +1981,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_richness_ri.md"
+          <a href="idh_sdk_3_richness_ri"
             ><font
               size="1"
               style="
@@ -2057,7 +2057,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_smoothness_sm.md"
+          <a href="idh_sdk_3_smoothness_sm"
             ><font
               size="1"
               style="
@@ -2133,7 +2133,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_stress_rise_sr.md"
+          <a href="idh_sdk_3_stress_rise_sr"
             ><font
               size="1"
               style="
@@ -2209,7 +2209,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_sex_sx.md"
+          <a href="idh_sdk_3_sex_sx"
             ><font
               size="1"
               style="

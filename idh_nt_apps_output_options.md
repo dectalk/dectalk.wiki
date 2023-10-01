@@ -63,7 +63,7 @@
             "
             >Convert the text to the specified </font
           ><a
-            href="javascript:BSSCPopup('idh_nt_apps_wave_file.md');"
+            href="javascript:BSSCPopup('idh_nt_apps_wave_file');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"
@@ -252,7 +252,7 @@
             "
             >Turn on phoneme logging, which converts the input text to </font
           ><a
-            href="javascript:BSSCPopup('idh_nt_apps_phoneme.md');"
+            href="javascript:BSSCPopup('idh_nt_apps_phoneme');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"

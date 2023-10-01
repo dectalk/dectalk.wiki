@@ -33,7 +33,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     functionality from within your application. These functions perform a wide
     range of tasks associated with text-to-speech systems. See </font
-  ><a href="idh_sdk_2_dectalk_software_api_function_calls.md"
+  ><a href="idh_sdk_2_dectalk_software_api_function_calls"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >DECtalk Software API Calls</font
     ></a
@@ -44,7 +44,7 @@
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >See </font
-  ><a href="supported_sapi_functions.md"
+  ><a href="supported_sapi_functions"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Supported SAPI Functions (Windows 95/98/ME/NT/2000)</font
     ></a

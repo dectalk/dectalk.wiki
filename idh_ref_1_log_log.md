@@ -50,7 +50,7 @@
     >, can be found in the current directory. When opening a log file, DECtalk
     Software checks to see if the system is in startup mode. If it is in one of
     the </font
-  ><a href="idh_sdk_1_special_text_to_speech_modes.md"
+  ><a href="idh_sdk_1_special_text_to_speech_modes"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >special text-to-speech modes</font
     ></a

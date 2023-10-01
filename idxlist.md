@@ -4,7 +4,7 @@
       <tr>
         <td bgcolor="#c0c0c0">
           <nobr
-            ><a href="toclist.md" target="_self"
+            ><a href="toclist" target="_self"
               ><img src="bssctab2.gif" border="0" /></a
             ><img src="bssctab3.gif" border="0" /><img
               name="NavBar"
@@ -20,12 +20,12 @@
       &nbsp;&nbsp;<nobr><b>.DIC file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps__dic_file.md">.DIC file</a></nobr
+        ><a href="idh_nt_apps__dic_file">.DIC file</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>.DOC files</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
           >Speaking text with the DECtalk TTS Server</a
         ></nobr
       ><br />
@@ -33,24 +33,24 @@
         ><b>.DOC files:&nbsp;&nbsp; speaking with Word macro</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
           >Speaking text with the DECtalk TTS Server</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>.TAB file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps__tab_file.md">.TAB file</a></nobr
+        ><a href="idh_nt_apps__tab_file">.TAB file</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>.TAB file:&nbsp;&nbsp; creating</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
@@ -58,14 +58,14 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application.md"
+          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application"
           >Saving Text as a .WAV File from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>abbreviations</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
@@ -75,231 +75,217 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="additional_syntax_rules.md"
+        ><a href="additional_syntax_rules"
           >Additional Syntax Rules for DECtalk Software In-line Commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>allocate system resources</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_the_core_api_functions.md"
-          >The Core API Calls</a
-        ></nobr
+        ><a href="idh_sdk_1_the_core_api_functions">The Core API Calls</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>allophones</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>allophones:&nbsp;&nbsp; definition</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_allophone.md">allophone</a></nobr
+        ><a href="idh_nt_apps_allophone">allophone</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>allophones:&nbsp;&nbsp; phonemic symbols for</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>ap option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_audio_output_control_functions.md"
+        ><a href="idh_sdk_1_audio_output_control_functions"
           >Audio Output Control Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_blocking_synchronization_function.md"
+        ><a href="idh_sdk_1_blocking_synchronization_function"
           >Blocking Synchronization Call</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_control_and_status_functions.md"
+        ><a href="idh_sdk_1_control_and_status_functions"
           >Control and Status Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api.md"
+        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api"
           >Introduction to the DECtalk Software API</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_special_text_to_speech_modes.md"
+        ><a href="idh_sdk_1_special_text_to_speech_modes"
           >Special Text-To-Speech Modes</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechaddbuffer.md"
+        ><a href="idh_sdk_2_texttospeechaddbuffer"
           >TextToSpeechAddBuffer</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechcloseinmemory.md"
+        ><a href="idh_sdk_2_texttospeechcloseinmemory"
           >TextToSpeechCloseInMemory</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechcloselang.md">TextToSpeechCloseLang</a></nobr
+        ><a href="texttospeechcloselang">TextToSpeechCloseLang</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechcloselogfile.md"
+        ><a href="idh_sdk_2_texttospeechcloselogfile"
           >TextToSpeechCloseLogFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+        ><a href="idh_sdk_2_texttospeechclosewaveoutfile"
           >TextToSpeechCloseWaveOutFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechenumlangs.md">TextToSpeechEnumLangs</a></nobr
+        ><a href="texttospeechenumlangs">TextToSpeechEnumLangs</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetcaps.md"
-          >TextToSpeechGetCaps</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechgetcaps">TextToSpeechGetCaps</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechgetfeatures.md">TextToSpeechGetFeatures</a></nobr
+        ><a href="texttospeechgetfeatures">TextToSpeechGetFeatures</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetlanguage.md"
+        ><a href="idh_sdk_2_texttospeechgetlanguage"
           >TextToSpeechGetLanguage</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetrate.md"
-          >TextToSpeechGetRate</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechgetrate">TextToSpeechGetRate</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetspeaker.md"
+        ><a href="idh_sdk_2_texttospeechgetspeaker"
           >TextToSpeechGetSpeaker</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetstatus.md"
+        ><a href="idh_sdk_2_texttospeechgetstatus"
           >TextToSpeechGetStatus</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+        ><a href="idh_sdk_2_texttospeechloaduserdictionary"
           >TextToSpeechLoadUserDictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+        ><a href="idh_sdk_2_texttospeechopeninmemory"
           >TextToSpeechOpenInMemory</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+        ><a href="idh_sdk_2_texttospeechopenlogfile"
           >TextToSpeechOpenLogFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+        ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
           >TextToSpeechOpenWaveOutFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechpause.md">TextToSpeechPause</a></nobr
+        ><a href="idh_sdk_2_texttospeechpause">TextToSpeechPause</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechreset.md">TextToSpeechReset</a></nobr
+        ><a href="idh_sdk_2_texttospeechreset">TextToSpeechReset</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechresume.md">TextToSpeechResume</a></nobr
+        ><a href="idh_sdk_2_texttospeechresume">TextToSpeechResume</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechreturnbuffer.md"
+        ><a href="idh_sdk_2_texttospeechreturnbuffer"
           >TextToSpeechReturnBuffer</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechselectlang.md">TextToSpeechSelectLang</a></nobr
+        ><a href="texttospeechselectlang">TextToSpeechSelectLang</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetlanguage.md"
+        ><a href="idh_sdk_2_texttospeechsetlanguage"
           >TextToSpeechSetLanguage</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetrate.md"
-          >TextToSpeechSetRate</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechsetrate">TextToSpeechSetRate</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetspeaker.md"
+        ><a href="idh_sdk_2_texttospeechsetspeaker"
           >TextToSpeechSetSpeaker</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechshutdown.md"
-          >TextToSpeechShutdown</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechshutdown">TextToSpeechShutdown</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechspeak.md">TextToSpeechSpeak</a></nobr
+        ><a href="idh_sdk_2_texttospeechspeak">TextToSpeechSpeak</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechstartlang.md">TextToSpeechStartLang</a></nobr
+        ><a href="texttospeechstartlang">TextToSpeechStartLang</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+        ><a href="idh_sdk_2_texttospeechstartup_unix_only"
           >TextToSpeechStartup (UNIX only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+        ><a href="idh_sdk_2_texttospeechstartup_windows_only"
           >TextToSpeechStartup (Windows only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartupex.md"
+        ><a href="idh_sdk_2_texttospeechstartupex"
           >TextToSpeechStartupEx</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsync.md">TextToSpeechSync</a></nobr
+        ><a href="idh_sdk_2_texttospeechsync">TextToSpeechSync</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechtyping.md">TextToSpeechTyping</a></nobr
+        ><a href="texttospeechtyping">TextToSpeechTyping</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+        ><a href="idh_sdk_2_texttospeechunloaduserdictionary"
           >TextToSpeechUnloadUserDictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechversion.md"
-          >TextToSpeechVersion</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechversion">TextToSpeechVersion</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechversionex.md">TextToSpeechVersionEx</a></nobr
+        ><a href="texttospeechversionex">TextToSpeechVersionEx</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_the_core_api_functions.md"
-          >The Core API Calls</a
-        ></nobr
+        ><a href="idh_sdk_1_the_core_api_functions">The Core API Calls</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; audio output control</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_audio_output_control_functions.md"
+        ><a href="idh_sdk_1_audio_output_control_functions"
           >Audio Output Control Calls</a
         ></nobr
       ><br />
@@ -307,28 +293,26 @@
         ><b>API calls:&nbsp;&nbsp; blocking synchronization</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_blocking_synchronization_function.md"
+        ><a href="idh_sdk_1_blocking_synchronization_function"
           >Blocking Synchronization Call</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; control</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_control_and_status_functions.md"
+        ><a href="idh_sdk_1_control_and_status_functions"
           >Control and Status Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; core calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_the_core_api_functions.md"
-          >The Core API Calls</a
-        ></nobr
+        ><a href="idh_sdk_1_the_core_api_functions">The Core API Calls</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; introduction</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api.md"
+        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api"
           >Introduction to the DECtalk Software API</a
         ></nobr
       ><br />
@@ -336,14 +320,14 @@
         ><b>API calls:&nbsp;&nbsp; special Text-To-Speech modes</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_special_text_to_speech_modes.md"
+        ><a href="idh_sdk_1_special_text_to_speech_modes"
           >Special Text-To-Speech Modes</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; status</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_control_and_status_functions.md"
+        ><a href="idh_sdk_1_control_and_status_functions"
           >Control and Status Calls</a
         ></nobr
       ><br />
@@ -351,7 +335,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechAddBuffer</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechaddbuffer.md"
+        ><a href="idh_sdk_2_texttospeechaddbuffer"
           >TextToSpeechAddBuffer</a
         ></nobr
       ><br />
@@ -359,7 +343,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechCloseInMemory</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechcloseinmemory.md"
+        ><a href="idh_sdk_2_texttospeechcloseinmemory"
           >TextToSpeechCloseInMemory</a
         ></nobr
       ><br />
@@ -367,13 +351,13 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechCloseLang</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechcloselang.md">TextToSpeechCloseLang</a></nobr
+        ><a href="texttospeechcloselang">TextToSpeechCloseLang</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechCloseLogFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechcloselogfile.md"
+        ><a href="idh_sdk_2_texttospeechcloselogfile"
           >TextToSpeechCloseLogFile</a
         ></nobr
       ><br />
@@ -381,7 +365,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechCloseWaveOutFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+        ><a href="idh_sdk_2_texttospeechclosewaveoutfile"
           >TextToSpeechCloseWaveOutFile</a
         ></nobr
       ><br />
@@ -389,41 +373,37 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechEnumLangs</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechenumlangs.md">TextToSpeechEnumLangs</a></nobr
+        ><a href="texttospeechenumlangs">TextToSpeechEnumLangs</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechGetCaps</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetcaps.md"
-          >TextToSpeechGetCaps</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechgetcaps">TextToSpeechGetCaps</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechGetFeatures</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechgetfeatures.md">TextToSpeechGetFeatures</a></nobr
+        ><a href="texttospeechgetfeatures">TextToSpeechGetFeatures</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechGetLanguage</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetlanguage.md"
+        ><a href="idh_sdk_2_texttospeechgetlanguage"
           >TextToSpeechGetLanguage</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechGetRate</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetrate.md"
-          >TextToSpeechGetRate</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechgetrate">TextToSpeechGetRate</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechGetSpeaker</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetspeaker.md"
+        ><a href="idh_sdk_2_texttospeechgetspeaker"
           >TextToSpeechGetSpeaker</a
         ></nobr
       ><br />
@@ -431,7 +411,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechGetStatus</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetstatus.md"
+        ><a href="idh_sdk_2_texttospeechgetstatus"
           >TextToSpeechGetStatus</a
         ></nobr
       ><br />
@@ -439,7 +419,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechLoadUserDictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+        ><a href="idh_sdk_2_texttospeechloaduserdictionary"
           >TextToSpeechLoadUserDictionary</a
         ></nobr
       ><br />
@@ -447,7 +427,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechOpenInMemory</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+        ><a href="idh_sdk_2_texttospeechopeninmemory"
           >TextToSpeechOpenInMemory</a
         ></nobr
       ><br />
@@ -455,7 +435,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechOpenLogFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+        ><a href="idh_sdk_2_texttospeechopenlogfile"
           >TextToSpeechOpenLogFile</a
         ></nobr
       ><br />
@@ -463,30 +443,30 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechOpenWaveOutFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+        ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
           >TextToSpeechOpenWaveOutFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechPause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechpause.md">TextToSpeechPause</a></nobr
+        ><a href="idh_sdk_2_texttospeechpause">TextToSpeechPause</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechReset</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechreset.md">TextToSpeechReset</a></nobr
+        ><a href="idh_sdk_2_texttospeechreset">TextToSpeechReset</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechResume</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechresume.md">TextToSpeechResume</a></nobr
+        ><a href="idh_sdk_2_texttospeechresume">TextToSpeechResume</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechReturnBuffer</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechreturnbuffer.md"
+        ><a href="idh_sdk_2_texttospeechreturnbuffer"
           >TextToSpeechReturnBuffer</a
         ></nobr
       ><br />
@@ -494,54 +474,50 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechSelectLang</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechselectlang.md">TextToSpeechSelectLang</a></nobr
+        ><a href="texttospeechselectlang">TextToSpeechSelectLang</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechSetLanguage</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetlanguage.md"
+        ><a href="idh_sdk_2_texttospeechsetlanguage"
           >TextToSpeechSetLanguage</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechSetRate</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetrate.md"
-          >TextToSpeechSetRate</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechsetrate">TextToSpeechSetRate</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechSetSpeaker</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetspeaker.md"
+        ><a href="idh_sdk_2_texttospeechsetspeaker"
           >TextToSpeechSetSpeaker</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechShutdown</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechshutdown.md"
-          >TextToSpeechShutdown</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechshutdown">TextToSpeechShutdown</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechSpeak</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechspeak.md">TextToSpeechSpeak</a></nobr
+        ><a href="idh_sdk_2_texttospeechspeak">TextToSpeechSpeak</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechStartLang</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechstartlang.md">TextToSpeechStartLang</a></nobr
+        ><a href="texttospeechstartlang">TextToSpeechStartLang</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechStartup (UNIX only)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+        ><a href="idh_sdk_2_texttospeechstartup_unix_only"
           >TextToSpeechStartup (UNIX only)</a
         ></nobr
       ><br />
@@ -549,7 +525,7 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechStartup (Windows only)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+        ><a href="idh_sdk_2_texttospeechstartup_windows_only"
           >TextToSpeechStartup (Windows only)</a
         ></nobr
       ><br />
@@ -557,61 +533,58 @@
         ><b>API calls:&nbsp;&nbsp; TextToSpeechStartupEx</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartupex.md"
+        ><a href="idh_sdk_2_texttospeechstartupex"
           >TextToSpeechStartupEx</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechSync</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsync.md">TextToSpeechSync</a></nobr
+        ><a href="idh_sdk_2_texttospeechsync">TextToSpeechSync</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechTyping</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechtyping.md">TextToSpeechTyping</a></nobr
+        ><a href="texttospeechtyping">TextToSpeechTyping</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechUnloadUserDictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+        ><a href="idh_sdk_2_texttospeechunloaduserdictionary"
           >TextToSpeechUnloadUserDictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>API calls:&nbsp;&nbsp; TextToSpeechVersion</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechversion.md"
-          >TextToSpeechVersion</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechversion">TextToSpeechVersion</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>API calls:&nbsp;&nbsp; TextToSpeechVersionEx</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechversionex.md">TextToSpeechVersionEx</a></nobr
+        ><a href="texttospeechversionex">TextToSpeechVersionEx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_applet.md">applet</a></nobr
+        ><a href="idh_nt_apps_applet">applet</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>applet:&nbsp;&nbsp; definition</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_applet.md">applet</a></nobr
+        ><a href="idh_nt_apps_applet">applet</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>application development</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_avoiding_common_errors.md"
+        ><a href="idh_ref_2_avoiding_common_errors"
           >Avoiding Common Errors</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
@@ -619,7 +592,7 @@
         ><b>application development:&nbsp;&nbsp; common errors</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_avoiding_common_errors.md"
+        ><a href="idh_ref_2_avoiding_common_errors"
           >Avoiding Common Errors</a
         ></nobr
       ><br />
@@ -630,108 +603,107 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Application Programmer</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="application_programmer.md">Application Programmer</a></nobr
+        ><a href="application_programmer">Application Programmer</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>arpabet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_arpabet.md">arpabet</a></nobr
+        ><a href="idh_nt_apps_arpabet">arpabet</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>as option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_assertiveness_as.md">Assertiveness, as</a></nobr
+        ><a href="idh_sdk_3_assertiveness_as">Assertiveness, as</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Assertiveness (as option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_assertiveness_as.md">Assertiveness, as</a></nobr
+        ><a href="idh_sdk_3_assertiveness_as">Assertiveness, as</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Audio Output control calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_audio_output_control_functions.md"
+        ><a href="idh_sdk_1_audio_output_control_functions"
           >Audio Output Control Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Average Pitch (ap option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Baseline Fall (bf option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_baseline_fall_bf.md">Baseline Fall, bf</a></nobr
+        ><a href="idh_sdk_3_baseline_fall_bf">Baseline Fall, bf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Betty</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>bf option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_baseline_fall_bf.md">Baseline Fall, bf</a></nobr
+        ><a href="idh_sdk_3_baseline_fall_bf">Baseline Fall, bf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>boundary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_boundary.md">clause boundary</a></nobr
+        ><a href="idh_nt_apps_clause_boundary">clause boundary</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>boundary:&nbsp;&nbsp; clause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_boundary.md">clause boundary</a></nobr
+        ><a href="idh_nt_apps_clause_boundary">clause boundary</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>br option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_breathiness_br.md">Breathiness, br</a></nobr
+        ><a href="idh_sdk_3_breathiness_br">Breathiness, br</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Breathiness (br option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_breathiness_br.md">Breathiness, br</a></nobr
+        ><a href="idh_sdk_3_breathiness_br">Breathiness, br</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>buffer messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_buffer_messages.md">Buffer Messages</a></nobr
+        ><a href="idh_sdk_1_buffer_messages">Buffer Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>building a User Dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>callback</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phoneme_notifications.md">Phoneme Notifications</a></nobr
+        ><a href="phoneme_notifications">Phoneme Notifications</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Callback routines</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routine_example.md"
+        ><a href="idh_sdk_1_callback_routine_example"
           >Callback Routine Example</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
@@ -739,21 +711,21 @@
         ><b>Callback routines:&nbsp;&nbsp; defined in startup calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Callback routines:&nbsp;&nbsp; example</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routine_example.md"
+        ><a href="idh_sdk_1_callback_routine_example"
           >Callback Routine Example</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_dectalk_software_api_function_calls.md"
+        ><a href="idh_sdk_2_dectalk_software_api_function_calls"
           >DECtalk Software API Calls</a
         ></nobr
       ><br />
@@ -761,7 +733,7 @@
         ><b>Cascade Vocal Tract Gains (g1 through g4 options)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
           >Cascade Vocal Tract Gains, g1, g2, g3, and g4</a
         ></nobr
       ><br />
@@ -769,18 +741,18 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
           >Changing the Speaking Rate from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
           >Changing the Speaking Rate from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
           >Editing a Text File from the Dtsample Applet</a
         ></nobr
       ><br />
@@ -789,12 +761,12 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
           >Changing the Speaking Rate from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
           >Editing a Text File from the Dtsample Applet</a
         ></nobr
       ><br />
@@ -803,7 +775,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
           >Changing the Speaking Rate from the Speak Applet</a
         ></nobr
       ><br />
@@ -811,7 +783,7 @@
         ><b>changing relative gains and avoiding overloads</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
           >Changing Relative Gains and Avoiding Overloads</a
         ></nobr
       ><br />
@@ -820,30 +792,30 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
           >Changing the Speaking Rate from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>changing voices</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_changing_voice_selections.md"
+        ><a href="idh_nt_apps_changing_voice_selections"
           >Changing Voice Selections</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
           >Changing voices using DECtalk Software in-line commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu.md"
+        ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu"
           >Changing voices using the Voice menu</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
           >Editing a Text File and Playing Selected Segments from the Speak
           Applet</a
         ></nobr
@@ -853,7 +825,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
           >Editing a Text File and Playing Selected Segments from the Speak
           Applet</a
         ></nobr
@@ -861,7 +833,7 @@
       &nbsp;&nbsp;<nobr><b>changing voices:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_changing_voice_selections.md"
+        ><a href="idh_nt_apps_changing_voice_selections"
           >Changing Voice Selections</a
         ></nobr
       ><br />
@@ -872,21 +844,21 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
           >Changing voices using DECtalk Software in-line commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>clause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_clause_based_synthesis.md"
+        ><a href="idh_sdk_1_clause_based_synthesis"
           >Clause-Based Synthesis</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>clause-based synthesis</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_clause_based_synthesis.md"
+        ><a href="idh_sdk_1_clause_based_synthesis"
           >Clause-Based Synthesis</a
         ></nobr
       ><br />
@@ -894,109 +866,109 @@
         ><b>clause-based synthesis:&nbsp;&nbsp; boundary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_boundary.md">clause boundary</a></nobr
+        ><a href="idh_nt_apps_clause_boundary">clause boundary</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>clause-based synthesis:&nbsp;&nbsp; defined</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_clause_based_synthesis.md"
+        ><a href="idh_sdk_1_clause_based_synthesis"
           >Clause-Based Synthesis</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>clause-based synthesis:&nbsp;&nbsp; mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_mode.md">clause mode</a></nobr
+        ><a href="idh_nt_apps_clause_mode">clause mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>clause-based synthesis:&nbsp;&nbsp; terminator</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_terminator.md">clause terminator</a></nobr
+        ><a href="idh_nt_apps_clause_terminator">clause terminator</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_clause_based_synthesis.md"
+        ><a href="idh_sdk_1_clause_based_synthesis"
           >Clause-Based Synthesis</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>closing a language</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="closing_a_language.md">Closing a Language</a></nobr
+        ><a href="closing_a_language">Closing a Language</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>comma in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_comma_pause_comma.md">Comma Pause [:comma]</a></nobr
+        ><a href="idh_ref_1_comma_pause_comma">Comma Pause [:comma]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>comma pause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_comma_pause.md">comma pause</a></nobr
+        ><a href="idh_nt_apps_comma_pause">comma pause</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Comma Pause [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_comma_pause_comma.md">Comma Pause [:comma]</a></nobr
+        ><a href="idh_ref_1_comma_pause_comma">Comma Pause [:comma]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Comma Pause [:&nbsp;&nbsp;comma] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_comma_pause_comma.md">Comma Pause [:comma]</a></nobr
+        ><a href="idh_ref_1_comma_pause_comma">Comma Pause [:comma]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>comma pause duration</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations.md"
+        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations"
           >Adjusting Period and Comma Pause Durations</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>command-line applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_using_the_say_command_line_applet.md"
+        ><a href="idh_nt_apps_using_the_say_command_line_applet"
           >Using the Say Command-Line Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>command names</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>compiling</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary.md"
+        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary"
           >Saving and Compiling the User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>compiling:&nbsp;&nbsp; user dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary.md"
+        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary"
           >Saving and Compiling the User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>components</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="components.md">Components</a></nobr
+        ><a href="components">Components</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>configuring the Text-To-Speech server</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
           >To launch and configure the DECtalk Software Text-To-Speech Server</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>consonants</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
@@ -1004,26 +976,26 @@
         ><b>consonants:&nbsp;&nbsp; phonemic symbols for</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Control calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_control_and_status_functions.md"
+        ><a href="idh_sdk_1_control_and_status_functions"
           >Control and Status Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>cp in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_comma_pause_comma.md">Comma Pause [:comma]</a></nobr
+        ><a href="idh_ref_1_comma_pause_comma">Comma Pause [:comma]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>customizing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
           >Customizing a DECtalk Software Voice</a
         ></nobr
       ><br />
@@ -1031,22 +1003,21 @@
         ><b>customizing:&nbsp;&nbsp; DECtalk Software voices</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
           >Customizing a DECtalk Software Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DAPI</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api.md"
+        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api"
           >Introduction to the DECtalk Software API</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DDE applications</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+        ><a href="idh_nt_apps_running_dectalk_software_from_other_applications"
           >Using the TTS Server to Run DECtalk Software from Windows
           Applications</a
         ></nobr
@@ -1055,8 +1026,7 @@
         ><b>DDE applications:&nbsp;&nbsp; running DECtalk from</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+        ><a href="idh_nt_apps_running_dectalk_software_from_other_applications"
           >Using the TTS Server to Run DECtalk Software from Windows
           Applications</a
         ></nobr
@@ -1064,115 +1034,107 @@
       &nbsp;&nbsp;<nobr><b>DECtalk</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_changing_voice_selections.md"
+        ><a href="idh_nt_apps_changing_voice_selections"
           >Changing Voice Selections</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
           >Customizing a DECtalk Software Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_dectalk_software_api_function_calls.md"
+        ><a href="idh_sdk_2_dectalk_software_api_function_calls"
           >DECtalk Software API Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_dectalk_software_reference_tables.md"
+        ><a href="idh_ref_3_dectalk_software_reference_tables"
           >DECtalk Software Reference Tables</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
           >Editing a Text File and Playing Selected Segments from the Speak
           Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api.md"
+        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api"
           >Introduction to the DECtalk Software API</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop.md"
+        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop"
           >Speaking a Text File Using Drag and Drop</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_text_tuning_example.md"
-          >Text-Tuning Example</a
-        ></nobr
+        ><a href="idh_ref_2_text_tuning_example">Text-Tuning Example</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_using_the_say_command_line_applet.md"
+        ><a href="idh_nt_apps_using_the_say_command_line_applet"
           >Using the Say Command-Line Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk Software</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="dectalk_software_apis.md"
+        ><a href="dectalk_software_apis"
           >Application Programming Interfaces (APIs)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_dectalk_software_singing_happy_birthday.md"
+        ><a href="idh_ref_3_dectalk_software_singing_happy_birthday"
           >DECtalk Software Singing "Happy Birthday"</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="dectalk_software_dictionaries.md"
-          >Dictionary Facilities</a
-        ></nobr
+        ><a href="dectalk_software_dictionaries">Dictionary Facilities</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="voice_control_commands.md"
+        ><a href="voice_control_commands"
           >In-Line Voice Control Commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk Software:&nbsp;&nbsp; APIs</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="dectalk_software_apis.md"
+        ><a href="dectalk_software_apis"
           >Application Programming Interfaces (APIs)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk Software:&nbsp;&nbsp; Dictionaries</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="dectalk_software_dictionaries.md"
-          >Dictionary Facilities</a
-        ></nobr
+        ><a href="dectalk_software_dictionaries">Dictionary Facilities</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>DECtalk Software:&nbsp;&nbsp; in-line commands</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="voice_control_commands.md"
+        ><a href="voice_control_commands"
           >In-Line Voice Control Commands</a
         ></nobr
       ><br />
@@ -1180,26 +1142,26 @@
         ><b>DECtalk Software:&nbsp;&nbsp; singing "Happy Birthday"</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_dectalk_software_singing_happy_birthday.md"
+        ><a href="idh_ref_3_dectalk_software_singing_happy_birthday"
           >DECtalk Software Singing "Happy Birthday"</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk voices</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+        ><a href="idh_sdk_3_changing_gender_and_head_size"
           >Changing Gender and Head Size</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk voices:&nbsp;&nbsp; API calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_dectalk_software_api_function_calls.md"
+        ><a href="idh_sdk_2_dectalk_software_api_function_calls"
           >DECtalk Software API Calls</a
         ></nobr
       ><br />
@@ -1207,27 +1169,27 @@
         ><b>DECtalk voices:&nbsp;&nbsp; API introduction</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api.md"
+        ><a href="idh_sdk_1_introduction_to_the_dectalk_software_api"
           >Introduction to the DECtalk Software API</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk voices:&nbsp;&nbsp; applets</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_main_index.md">DECtalk Applet Master Index</a></nobr
+        ><a href="idh_main_index">DECtalk Applet Master Index</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>DECtalk voices:&nbsp;&nbsp; Audio output control calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_audio_output_control_functions.md"
+        ><a href="idh_sdk_1_audio_output_control_functions"
           >Audio Output Control Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk voices:&nbsp;&nbsp; changing gender</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+        ><a href="idh_sdk_3_changing_gender_and_head_size"
           >Changing Gender and Head Size</a
         ></nobr
       ><br />
@@ -1235,7 +1197,7 @@
         ><b>DECtalk voices:&nbsp;&nbsp; changing head size</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+        ><a href="idh_sdk_3_changing_gender_and_head_size"
           >Changing Gender and Head Size</a
         ></nobr
       ><br />
@@ -1243,7 +1205,7 @@
         ><b>DECtalk voices:&nbsp;&nbsp; changing voice selections</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_changing_voice_selections.md"
+        ><a href="idh_nt_apps_changing_voice_selections"
           >Changing Voice Selections</a
         ></nobr
       ><br />
@@ -1251,14 +1213,14 @@
         ><b>DECtalk voices:&nbsp;&nbsp; customizing a voice</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
           >Customizing a DECtalk Software Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk voices:&nbsp;&nbsp; defined</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
@@ -1266,8 +1228,7 @@
         ><b>DECtalk voices:&nbsp;&nbsp; developing an application</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
@@ -1275,7 +1236,7 @@
         ><b>DECtalk voices:&nbsp;&nbsp; in-line commands</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
@@ -1283,15 +1244,13 @@
         ><b>DECtalk voices:&nbsp;&nbsp; optimizing a spoken file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_text_tuning_example.md"
-          >Text-Tuning Example</a
-        ></nobr
+        ><a href="idh_ref_2_text_tuning_example">Text-Tuning Example</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>DECtalk voices:&nbsp;&nbsp; Reference Tables</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_dectalk_software_reference_tables.md"
+        ><a href="idh_ref_3_dectalk_software_reference_tables"
           >DECtalk Software Reference Tables</a
         ></nobr
       ><br />
@@ -1299,8 +1258,7 @@
         ><b>DECtalk voices:&nbsp;&nbsp; running the Sample applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
@@ -1310,7 +1268,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_using_the_say_command_line_applet.md"
+        ><a href="idh_nt_apps_using_the_say_command_line_applet"
           >Using the Say Command-Line Applet</a
         ></nobr
       ><br />
@@ -1319,7 +1277,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
           >Editing a Text File and Playing Selected Segments from the Speak
           Applet</a
         ></nobr
@@ -1330,7 +1288,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
@@ -1338,104 +1296,104 @@
         ><b>DECtalk voices:&nbsp;&nbsp; starting with drag and drop</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop.md"
+        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop"
           >Speaking a Text File Using Drag and Drop</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>DECtalk_Visual_Message</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phoneme_notifications.md">Phoneme Notifications</a></nobr
+        ><a href="phoneme_notifications">Phoneme Notifications</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Default Locations for Dictionaries</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="default_locations_for_dictionaries.md"
+        ><a href="default_locations_for_dictionaries"
           >Default Locations for Dictionaries</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dennis</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Design Voice [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_design_voice_dv.md"
+        ><a href="idh_sdk_3_design_voice_dv"
           >Design Voice [:dv] Command</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Design Voice [:&nbsp;&nbsp;dv] command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_design_voice_dv.md"
+        ><a href="idh_sdk_3_design_voice_dv"
           >Design Voice [:dv] Command</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Design Voice options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_design_voice_dv.md"
+        ><a href="idh_sdk_3_design_voice_dv"
           >Design Voice [:dv] Command</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dial Tones [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="dial_tones_dial.md">Dial Tones [:dial]</a></nobr
+        ><a href="dial_tones_dial">Dial Tones [:dial]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dial Tones [:&nbsp;&nbsp;dial]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="dial_tones_dial.md">Dial Tones [:dial]</a></nobr
+        ><a href="dial_tones_dial">Dial Tones [:dial]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Dial Tones [:&nbsp;&nbsp;dial] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dial_tones_dial.md">Dial Tones [:dial]</a></nobr
+        ><a href="idh_ref_1_dial_tones_dial">Dial Tones [:dial]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary.md"
+        ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary"
           >Loading the Main Dictionary (Dynamic Engine)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary (UNIX)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary"
           >Creating a User Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_dictionary_functions_unix_only.md"
+        ><a href="idh_sdk_1_dictionary_functions_unix_only"
           >Dictionary Calls (UNIX only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary.md"
+        ><a href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary"
           >Loading the Main Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_of_the_user_dictionary.md"
+        ><a href="idh_sdk_1_loading_of_the_user_dictionary"
           >Loading the User Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary (UNIX):&nbsp;&nbsp; creating</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary"
           >Creating a User Dictionary (UNIX)</a
         ></nobr
       ><br />
@@ -1443,7 +1401,7 @@
         ><b>Dictionary (UNIX):&nbsp;&nbsp; loading the Main Dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary.md"
+        ><a href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary"
           >Loading the Main Dictionary (UNIX)</a
         ></nobr
       ><br />
@@ -1451,54 +1409,54 @@
         ><b>Dictionary (UNIX):&nbsp;&nbsp; loading the User Dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_of_the_user_dictionary.md"
+        ><a href="idh_sdk_1_loading_of_the_user_dictionary"
           >Loading the User Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary (UNIX):&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_dictionary_functions_unix_only.md"
+        ><a href="idh_sdk_1_dictionary_functions_unix_only"
           >Dictionary Calls (UNIX only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary (Windows)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary_2.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary_2"
           >Creating a User Dictionary (Windows)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary (Windows):&nbsp;&nbsp; creating</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary_2.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary_2"
           >Creating a User Dictionary (Windows)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary Build Tool</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
           >Overview of the User Dictionary Build Tool</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary Build Tool:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
           >Overview of the User Dictionary Build Tool</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_dictionary_functions_unix_only.md"
+        ><a href="idh_sdk_1_dictionary_functions_unix_only"
           >Dictionary Calls (UNIX only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_dictionary_functions_windows_only.md"
+        ><a href="idh_sdk_1_dictionary_functions_windows_only"
           >Dictionary Calls (Windows only)</a
         ></nobr
       ><br />
@@ -1506,14 +1464,14 @@
         ><b>Dictionary calls:&nbsp;&nbsp; building a .tab source file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary calls:&nbsp;&nbsp; components of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
           >Overview of the User Dictionary Build Tool</a
         ></nobr
       ><br />
@@ -1524,50 +1482,49 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary.md"
+        ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary"
           >Loading the Main Dictionary (Dynamic Engine)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary calls:&nbsp;&nbsp; UNIX</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_dictionary_functions_unix_only.md"
+        ><a href="idh_sdk_1_dictionary_functions_unix_only"
           >Dictionary Calls (UNIX only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dictionary calls:&nbsp;&nbsp; Windows</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_dictionary_functions_windows_only.md"
+        ><a href="idh_sdk_1_dictionary_functions_windows_only"
           >Dictionary Calls (Windows only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>drag and drop to start DECtalk</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop.md"
+        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop"
           >Speaking a Text File Using Drag and Drop</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>duration</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations.md"
+        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations"
           >Adjusting Period and Comma Pause Durations</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>dv in-line commands</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_design_voice_dv.md"
+        ><a href="idh_sdk_3_design_voice_dv"
           >Design Voice [:dv] Command</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Dynamic Data Exchange applications</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+        ><a href="idh_nt_apps_running_dectalk_software_from_other_applications"
           >Using the TTS Server to Run DECtalk Software from Windows
           Applications</a
         ></nobr
@@ -1579,8 +1536,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+        ><a href="idh_nt_apps_running_dectalk_software_from_other_applications"
           >Using the TTS Server to Run DECtalk Software from Windows
           Applications</a
         ></nobr
@@ -1588,495 +1544,491 @@
       &nbsp;&nbsp;<nobr><b>dynamic engine</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="dynamic_engine.md">dynamic engine</a></nobr
+        ><a href="dynamic_engine">dynamic engine</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>e-mail parser</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>editing a text file from the sample applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
           >Editing a Text File from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Email</b></nobr
       ><br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="email.md">Email</a></nobr
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr><a href="email">Email</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>email mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>emphatic stress</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_emphatic_stress.md">emphatic stress</a></nobr
+        ><a href="idh_nt_apps_emphatic_stress">emphatic stress</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>English (UK)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="english_uk.md">English (UK)</a></nobr
+        ><a href="english_uk">English (UK)</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>English (US</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="english_us_uk.md">English (US, UK)</a></nobr
+        ><a href="english_us_uk">English (US, UK)</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>English (US:&nbsp;&nbsp; UK)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="english_us_uk.md">English (US, UK)</a></nobr
+        ><a href="english_us_uk">English (US, UK)</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Error [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_error_error.md">Error [:error]</a></nobr
+        ><a href="idh_ref_1_error_error">Error [:error]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Error [:&nbsp;&nbsp;error] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_error_error.md">Error [:error]</a></nobr
+        ><a href="idh_ref_1_error_error">Error [:error]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>error messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_error_messages.md">Error Messages</a></nobr
+        ><a href="idh_sdk_1_error_messages">Error Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>errror in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_error_error.md">Error [:error]</a></nobr
+        ><a href="idh_ref_1_error_error">Error [:error]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Europe mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>falling intonation</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_falling_intonation.md"
-          >falling intonation</a
-        ></nobr
+        ><a href="idh_nt_apps_falling_intonation">falling intonation</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Features and Functions</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="features_and_functions.md">Features and Functions</a></nobr
+        ><a href="features_and_functions">Features and Functions</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>fixed cycles</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_nopen_fixed_nf.md">Nopen Fixed, nf</a></nobr
+        ><a href="idh_sdk_3_nopen_fixed_nf">Nopen Fixed, nf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>fixed cycles:&nbsp;&nbsp; number of open</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_nopen_fixed_nf.md">Nopen Fixed, nf</a></nobr
+        ><a href="idh_sdk_3_nopen_fixed_nf">Nopen Fixed, nf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>flush</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_flush.md">flush</a></nobr
+        ><a href="idh_nt_apps_flush">flush</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Frank</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>g1 through g4 options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
           >Cascade Vocal Tract Gains, g1, g2, g3, and g4</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>g5 option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_loudness_g5.md">Loudness, g5</a></nobr
+        ><a href="idh_sdk_3_loudness_g5">Loudness, g5</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Gain of aspiration source (gh option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Gain of frication source (gf option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Gain of nasalization (gn option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Gain of voicing source (gv option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>gender</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+        ><a href="idh_sdk_3_changing_gender_and_head_size"
           >Changing Gender and Head Size</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>gender:&nbsp;&nbsp; changing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+        ><a href="idh_sdk_3_changing_gender_and_head_size"
           >Changing Gender and Head Size</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>General Parsing Rules</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="general_parsing_rules.md">General Parsing Rules</a></nobr
+        ><a href="general_parsing_rules">General Parsing Rules</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>General User</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="general_user.md">General User</a></nobr
+        ><a href="general_user">General User</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>German</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="german.md">German</a></nobr
+        ><a href="german">German</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>gf option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>gh option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>gn option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>gv option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Harry</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Hat Rise (hr option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_hat_rise_hr.md">Hat Rise, hr</a></nobr
+        ><a href="idh_sdk_3_hat_rise_hr">Hat Rise, hr</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>head size</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+        ><a href="idh_sdk_3_changing_gender_and_head_size"
           >Changing Gender and Head Size</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Head Size (hs option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_head_size_hs.md">Head Size, hs</a></nobr
+        ><a href="idh_sdk_3_head_size_hs">Head Size, hs</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Head Size (hs option):&nbsp;&nbsp; changing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+        ><a href="idh_sdk_3_changing_gender_and_head_size"
           >Changing Gender and Head Size</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Header files</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_header_files.md">Header Files</a></nobr
+        ><a href="idh_sdk_1_header_files">Header Files</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Header files:&nbsp;&nbsp; for languages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_header_files.md">Header Files</a></nobr
+        ><a href="idh_sdk_1_header_files">Header Files</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Header files:&nbsp;&nbsp; in sample programs</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_header_files.md">Header Files</a></nobr
+        ><a href="idh_sdk_1_header_files">Header Files</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>heuristic</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_heuristic.md">heuristic</a></nobr
+        ><a href="idh_nt_apps_heuristic">heuristic</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>higher formants</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
           >Higher Formants, f4, f5, b4, and b5</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>higher formants:&nbsp;&nbsp; specifying</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
           >Higher Formants, f4, f5, b4, and b5</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>highlighting spoken text</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken.md"
+        ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken"
           >Highlighting Text as it is Spoken</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_a.md"
+        ><a href="idh_ref_3_homograph_phonetics_a"
           >Homograph Phonetics - (A)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_b_c.md"
+        ><a href="idh_ref_3_homograph_phonetics_b_c"
           >Homograph Phonetics - (B-C)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_d_g.md"
+        ><a href="idh_ref_3_homograph_phonetics_d_g"
           >Homograph Phonetics - (D-G)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_i_l.md"
+        ><a href="idh_ref_3_homograph_phonetics_i_l"
           >Homograph Phonetics - (I-L)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_m_p.md"
+        ><a href="idh_ref_3_homograph_phonetics_m_p"
           >Homograph Phonetics - (M-P)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_r.md"
+        ><a href="idh_ref_3_homograph_phonetics_r"
           >Homograph Phonetics - (R)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_s_w.md"
+        ><a href="idh_ref_3_homograph_phonetics_s_w"
           >Homograph Phonetics - (S-W)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables:&nbsp;&nbsp; (A)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_a.md"
+        ><a href="idh_ref_3_homograph_phonetics_a"
           >Homograph Phonetics - (A)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables:&nbsp;&nbsp; (B-C)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_b_c.md"
+        ><a href="idh_ref_3_homograph_phonetics_b_c"
           >Homograph Phonetics - (B-C)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables:&nbsp;&nbsp; (D-G)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_d_g.md"
+        ><a href="idh_ref_3_homograph_phonetics_d_g"
           >Homograph Phonetics - (D-G)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables:&nbsp;&nbsp; (I-L)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_i_l.md"
+        ><a href="idh_ref_3_homograph_phonetics_i_l"
           >Homograph Phonetics - (I-L)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables:&nbsp;&nbsp; (M-P)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_m_p.md"
+        ><a href="idh_ref_3_homograph_phonetics_m_p"
           >Homograph Phonetics - (M-P)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables:&nbsp;&nbsp; (R)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_r.md"
+        ><a href="idh_ref_3_homograph_phonetics_r"
           >Homograph Phonetics - (R)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Homograph tables:&nbsp;&nbsp; (S-W)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_s_w.md"
+        ><a href="idh_ref_3_homograph_phonetics_s_w"
           >Homograph Phonetics - (S-W)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>homographs</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homographs.md">Homographs</a></nobr
+        ><a href="idh_ref_3_homographs">Homographs</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>homographs:&nbsp;&nbsp; definition</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_homograph.md">homograph</a></nobr
+        ><a href="idh_nt_apps_homograph">homograph</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>homographs:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homographs.md">Homographs</a></nobr
+        ><a href="idh_ref_3_homographs">Homographs</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>How It Works</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="how_it_works.md">How It Works</a></nobr
+        ><a href="how_it_works">How It Works</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>how to do multi-language programming</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="how_to_do_multi_language_programming.md"
+        ><a href="how_to_do_multi_language_programming"
           >How to do Multi-Language Programming</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>hr option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_hat_rise_hr.md">Hat Rise, hr</a></nobr
+        ><a href="idh_sdk_3_hat_rise_hr">Hat Rise, hr</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>hs option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_head_size_hs.md">Head Size, hs</a></nobr
+        ><a href="idh_sdk_3_head_size_hs">Head Size, hs</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>in-line commands</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
           >Changing voices using DECtalk Software in-line commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_comma_pause_comma.md">Comma Pause [:comma]</a></nobr
+        ><a href="idh_ref_1_comma_pause_comma">Comma Pause [:comma]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_design_voice_dv.md"
+        ><a href="idh_sdk_3_design_voice_dv"
           >Design Voice [:dv] Command</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dial_tones_dial.md">Dial Tones [:dial]</a></nobr
+        ><a href="idh_ref_1_dial_tones_dial">Dial Tones [:dial]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_error_error.md">Error [:error]</a></nobr
+        ><a href="idh_ref_1_error_error">Error [:error]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_index_mark_index_mark.md"
+        ><a href="idh_ref_1_index_mark_index_mark"
           >Index Mark [:index mark]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_log_log.md">Log [:log]</a></nobr
+        ><a href="idh_ref_1_log_log">Log [:log]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_period_pause_period.md"
+        ><a href="idh_ref_1_period_pause_period"
           >Period Pause [:period]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+        ><a href="idh_ref_1_phoneme_interpretation_phoneme"
           >Phoneme Interpretation [:phoneme]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_play_wave_files_play.md"
+        ><a href="idh_ref_1_play_wave_files_play"
           >Play Wave Files [:play]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_pronounce_pron.md">Pronounce [:pronounce]</a></nobr
+        ><a href="idh_ref_1_pronounce_pron">Pronounce [:pronounce]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_punctuation_punc.md">Punctuation [:punct]</a></nobr
+        ><a href="idh_ref_1_punctuation_punc">Punctuation [:punct]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_rate_selection_rate.md"
+        ><a href="idh_ref_1_rate_selection_rate"
           >Rate Selection [:rate]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_say_say.md">Say [:say]</a></nobr
+        ><a href="idh_ref_1_say_say">Say [:say]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_skip_skip_xx.md">Skip [:skip]</a></nobr
+        ><a href="idh_ref_1_skip_skip_xx">Skip [:skip]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_sync_sync.md">Sync [:sync]</a></nobr
+        ><a href="idh_ref_1_sync_sync">Sync [:sync]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_tone_tone.md">Tone [:tone]</a></nobr
+        ><a href="idh_ref_1_tone_tone">Tone [:tone]</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_using_in_line_commands.md"
+        ><a href="idh_ref_2_using_in_line_commands"
           >Using In-Line Commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_volume_volume.md">Volume [:volume]</a></nobr
+        ><a href="idh_ref_1_volume_volume">Volume [:volume]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -2084,7 +2036,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_comma_pause_comma.md">Comma Pause [:comma]</a></nobr
+        ><a href="idh_ref_1_comma_pause_comma">Comma Pause [:comma]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -2092,7 +2044,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_design_voice_dv.md"
+        ><a href="idh_sdk_3_design_voice_dv"
           >Design Voice [:dv] Command</a
         ></nobr
       ><br />
@@ -2102,13 +2054,13 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dial_tones_dial.md">Dial Tones [:dial]</a></nobr
+        ><a href="idh_ref_1_dial_tones_dial">Dial Tones [:dial]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>in-line commands:&nbsp;&nbsp; Error [:&nbsp;&nbsp;error]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_error_error.md">Error [:error]</a></nobr
+        ><a href="idh_ref_1_error_error">Error [:error]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -2116,7 +2068,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_index_mark_index_mark.md"
+        ><a href="idh_ref_1_index_mark_index_mark"
           >Index Mark [:index mark]</a
         ></nobr
       ><br />
@@ -2124,7 +2076,7 @@
         ><b>in-line commands:&nbsp;&nbsp; inserting in Sample applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
           >Changing voices using DECtalk Software in-line commands</a
         ></nobr
       ><br />
@@ -2132,24 +2084,24 @@
         ><b>in-line commands:&nbsp;&nbsp; Log [:&nbsp;&nbsp;log]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_log_log.md">Log [:log]</a></nobr
+        ><a href="idh_ref_1_log_log">Log [:log]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>in-line commands:&nbsp;&nbsp; Mode [:&nbsp;&nbsp;mode]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>in-line commands:&nbsp;&nbsp; Name [:&nbsp;&nbsp;name]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>in-line commands:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
@@ -2159,7 +2111,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_period_pause_period.md"
+        ><a href="idh_ref_1_period_pause_period"
           >Period Pause [:period]</a
         ></nobr
       ><br />
@@ -2170,7 +2122,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+        ><a href="idh_ref_1_phoneme_interpretation_phoneme"
           >Phoneme Interpretation [:phoneme]</a
         ></nobr
       ><br />
@@ -2180,7 +2132,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_play_wave_files_play.md"
+        ><a href="idh_ref_1_play_wave_files_play"
           >Play Wave Files [:play]</a
         ></nobr
       ><br />
@@ -2190,7 +2142,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_pronounce_pron.md">Pronounce [:pronounce]</a></nobr
+        ><a href="idh_ref_1_pronounce_pron">Pronounce [:pronounce]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -2198,7 +2150,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_punctuation_punc.md">Punctuation [:punct]</a></nobr
+        ><a href="idh_ref_1_punctuation_punc">Punctuation [:punct]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -2206,7 +2158,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_rate_selection_rate.md"
+        ><a href="idh_ref_1_rate_selection_rate"
           >Rate Selection [:rate]</a
         ></nobr
       ><br />
@@ -2214,24 +2166,24 @@
         ><b>in-line commands:&nbsp;&nbsp; Say [:&nbsp;&nbsp;say]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_say_say.md">Say [:say]</a></nobr
+        ><a href="idh_ref_1_say_say">Say [:say]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>in-line commands:&nbsp;&nbsp; Skip [:&nbsp;&nbsp;skip]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_skip_skip_xx.md">Skip [:skip]</a></nobr
+        ><a href="idh_ref_1_skip_skip_xx">Skip [:skip]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>in-line commands:&nbsp;&nbsp; Sync [:&nbsp;&nbsp;sync]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_sync_sync.md">Sync [:sync]</a></nobr
+        ><a href="idh_ref_1_sync_sync">Sync [:sync]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>in-line commands:&nbsp;&nbsp; syntax rules</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
@@ -2239,12 +2191,12 @@
         ><b>in-line commands:&nbsp;&nbsp; Tone [:&nbsp;&nbsp;tone]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_tone_tone.md">Tone [:tone]</a></nobr
+        ><a href="idh_ref_1_tone_tone">Tone [:tone]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>in-line commands:&nbsp;&nbsp; using</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_using_in_line_commands.md"
+        ><a href="idh_ref_2_using_in_line_commands"
           >Using In-Line Commands</a
         ></nobr
       ><br />
@@ -2252,12 +2204,12 @@
         ><b>in-line commands:&nbsp;&nbsp; Volume [:&nbsp;&nbsp;volume]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_volume_volume.md">Volume [:volume]</a></nobr
+        ><a href="idh_ref_1_volume_volume">Volume [:volume]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Index Mark [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_index_mark_index_mark.md"
+        ><a href="idh_ref_1_index_mark_index_mark"
           >Index Mark [:index mark]</a
         ></nobr
       ><br />
@@ -2265,14 +2217,14 @@
         ><b>Index Mark [:&nbsp;&nbsp;index mark] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_index_mark_index_mark.md"
+        ><a href="idh_ref_1_index_mark_index_mark"
           >Index Mark [:index mark]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Index Mark command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_blocking_synchronization_function.md"
+        ><a href="idh_sdk_1_blocking_synchronization_function"
           >Blocking Synchronization Call</a
         ></nobr
       ><br />
@@ -2280,28 +2232,24 @@
         ><b>Index Mark command and non-blocking synchronization</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_blocking_synchronization_function.md"
+        ><a href="idh_sdk_1_blocking_synchronization_function"
           >Blocking Synchronization Call</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Index mark messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_index_mark_messages.md"
-          >Index Mark Messages</a
-        ></nobr
+        ><a href="idh_sdk_1_index_mark_messages">Index Mark Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Index marker (flag)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_index_marker_flag.md"
-          >index marker (flag)</a
-        ></nobr
+        ><a href="idh_nt_apps_index_marker_flag">index marker (flag)</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>index marks</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_index_marks_for_speech_status.md"
+        ><a href="idh_ref_2_index_marks_for_speech_status"
           >Index Marks for Speech Status</a
         ></nobr
       ><br />
@@ -2309,7 +2257,7 @@
         ><b>index marks:&nbsp;&nbsp; used to indicate speech status</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_index_marks_for_speech_status.md"
+        ><a href="idh_ref_2_index_marks_for_speech_status"
           >Index Marks for Speech Status</a
         ></nobr
       ><br />
@@ -2317,87 +2265,81 @@
         ><b>Interpreting Punctuation Marks as Punctuation</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="interpreting_punctuation_marks_as_punctuation.md"
+        ><a href="interpreting_punctuation_marks_as_punctuation"
           >Interpreting Punctuation Marks as Punctuation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Interpreting Punctuation Marks as Words</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="interpreting_punctuation_marks_as_words.md"
+        ><a href="interpreting_punctuation_marks_as_words"
           >Interpreting Punctuation Marks as Words</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>intonation</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_pitch_and_intonation.md"
+        ><a href="idh_sdk_3_changing_pitch_and_intonation"
           >Changing Pitch and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_intonation.md">intonation</a></nobr
+        ><a href="idh_nt_apps_intonation">intonation</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>intonation:&nbsp;&nbsp; changing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_pitch_and_intonation.md"
+        ><a href="idh_sdk_3_changing_pitch_and_intonation"
           >Changing Pitch and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>intonation:&nbsp;&nbsp; control of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation.md"
+        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation"
           >Changing Rhythm, Stress, and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>intonation:&nbsp;&nbsp; falling</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_falling_intonation.md"
-          >falling intonation</a
-        ></nobr
+        ><a href="idh_nt_apps_falling_intonation">falling intonation</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Introduction to DECtalk Software</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="introduction_to_dectalk_software.md"
+        ><a href="introduction_to_dectalk_software"
           >Introduction to DECtalk Software</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Kit</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>la option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_laryngealization_la.md"
-          >Laryngealization, la</a
-        ></nobr
+        ><a href="idh_sdk_3_laryngealization_la">Laryngealization, la</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>LANGUAGE_PARAMS_T structure</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_the_langauge_params_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_2_the_langauge_params_t_structure_ttsapi_h"
           >LANGUAGE_PARAMS_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>languages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_header_files.md">Header Files</a></nobr
+        ><a href="idh_sdk_1_header_files">Header Files</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Laryngealization (la option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_laryngealization_la.md"
-          >Laryngealization, la</a
-        ></nobr
+        ><a href="idh_sdk_3_laryngealization_la">Laryngealization, la</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -2406,41 +2348,41 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
           >To launch and configure the DECtalk Software Text-To-Speech Server</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Lax Breathiness (lx option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_lax_breathiness_lx.md">Lax Breathiness, lx</a></nobr
+        ><a href="idh_sdk_3_lax_breathiness_lx">Lax Breathiness, lx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>letter mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_letter_mode.md">letter mode</a></nobr
+        ><a href="idh_nt_apps_letter_mode">letter mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>list of languages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_header_files.md">Header Files</a></nobr
+        ><a href="idh_sdk_1_header_files">Header Files</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>loading the Main Dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary.md"
+        ><a href="idh_sdk_1_loading_the_main_pronunciation_dictionary"
           >Loading the Main Dictionary (Dynamic Engine)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary.md"
+        ><a href="idh_sdk_1_loading_of_the_main_pronunciation_dictionary"
           >Loading the Main Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Loading the Main Dictionary (Static Engine)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="loading_the_main_dictionary_static_engine.md"
+        ><a href="loading_the_main_dictionary_static_engine"
           >Loading the Main Dictionary (Static Engine)</a
         ></nobr
       ><br />
@@ -2448,7 +2390,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet"
           >Loading a User Dictionary from the Speak Applet</a
         ></nobr
       ><br />
@@ -2459,99 +2401,95 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet"
           >Loading a User Dictionary from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>log-file mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_log_file_mode.md">Log-File Mode</a></nobr
+        ><a href="idh_sdk_1_log_file_mode">Log-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="log_file_mode.md">log-file mode</a></nobr
+        ><a href="log_file_mode">log-file mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Log [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_log_log.md">Log [:log]</a></nobr
+        ><a href="idh_ref_1_log_log">Log [:log]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Log [:&nbsp;&nbsp;log] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_log_log.md">Log [:log]</a></nobr
+        ><a href="idh_ref_1_log_log">Log [:log]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>log file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_log_file.md">log file</a></nobr
+        ><a href="idh_nt_apps_log_file">log file</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_log_file_mode.md">Log-File Mode</a></nobr
+        ><a href="idh_sdk_1_log_file_mode">Log-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Loudness (g5 option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_loudness_g5.md">Loudness, g5</a></nobr
+        ><a href="idh_sdk_3_loudness_g5">Loudness, g5</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>LPARAM</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_buffer_messages.md">Buffer Messages</a></nobr
+        ><a href="idh_sdk_1_buffer_messages">Buffer Messages</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_error_messages.md">Error Messages</a></nobr
+        ><a href="idh_sdk_1_error_messages">Error Messages</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_index_mark_messages.md"
-          >Index Mark Messages</a
-        ></nobr
+        ><a href="idh_sdk_1_index_mark_messages">Index Mark Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>LPARAM:&nbsp;&nbsp; in buffer messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_buffer_messages.md">Buffer Messages</a></nobr
+        ><a href="idh_sdk_1_buffer_messages">Buffer Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>LPARAM:&nbsp;&nbsp; in error messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_error_messages.md">Error Messages</a></nobr
+        ><a href="idh_sdk_1_error_messages">Error Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>LPARAM:&nbsp;&nbsp; in index mark messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_index_mark_messages.md"
-          >Index Mark Messages</a
-        ></nobr
+        ><a href="idh_sdk_1_index_mark_messages">Index Mark Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>lx option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_lax_breathiness_lx.md">Lax Breathiness, lx</a></nobr
+        ><a href="idh_sdk_3_lax_breathiness_lx">Lax Breathiness, lx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>macro</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
           >Creating a Word Macro and associating it with a file or template</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>macro to run DECtalk with MS Word</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
           >Associating a macro with a toolbar button</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
           >Creating a Word Macro and associating it with a file or template</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
           >Speaking text with the DECtalk TTS Server</a
         ></nobr
       ><br />
@@ -2562,7 +2500,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
           >Associating a macro with a toolbar button</a
         ></nobr
       ><br />
@@ -2571,7 +2509,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
           >Creating a Word Macro and associating it with a file or template</a
         ></nobr
       ><br />
@@ -2581,259 +2519,257 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
           >Speaking text with the DECtalk TTS Server</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Math characters</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Math characters:&nbsp;&nbsp; interpretation of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>math mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>memory buffers</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_initialization_of_memory_buffers.md"
+        ><a href="idh_sdk_1_initialization_of_memory_buffers"
           >Initialization of Memory Buffers</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_return_of_memory_buffers.md"
+        ><a href="idh_sdk_1_return_of_memory_buffers"
           >Return of Memory Buffers</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>memory buffers:&nbsp;&nbsp; initializing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_initialization_of_memory_buffers.md"
+        ><a href="idh_sdk_1_initialization_of_memory_buffers"
           >Initialization of Memory Buffers</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>memory buffers:&nbsp;&nbsp; return of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_return_of_memory_buffers.md"
+        ><a href="idh_sdk_1_return_of_memory_buffers"
           >Return of Memory Buffers</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phoneme_notifications.md">Phoneme Notifications</a></nobr
+        ><a href="phoneme_notifications">Phoneme Notifications</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_mode.md">clause mode</a></nobr
+        ><a href="idh_nt_apps_clause_mode">clause mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Mode [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Mode [:&nbsp;&nbsp; clause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_mode.md">clause mode</a></nobr
+        ><a href="idh_nt_apps_clause_mode">clause mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Mode [:&nbsp;&nbsp;mode] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Morpheme</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_morpheme.md">morpheme</a></nobr
+        ><a href="idh_nt_apps_morpheme">morpheme</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>multi-language programming</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="closing_a_language.md">Closing a Language</a></nobr
+        ><a href="closing_a_language">Closing a Language</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="multi_language_programming_example.md"
+        ><a href="multi_language_programming_example"
           >Multi-Language Programming Example</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="selecting_a_language.md">Selecting a Language</a></nobr
+        ><a href="selecting_a_language">Selecting a Language</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="starting_a_language.md">Starting a Language</a></nobr
+        ><a href="starting_a_language">Starting a Language</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>musical sounds</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>musical sounds:&nbsp;&nbsp; coding</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Name [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Name [:&nbsp;&nbsp;name] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>name mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_mode_mode.md">Mode [:mode]</a></nobr
+        ><a href="idh_ref_1_mode_mode">Mode [:mode]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>names</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>nb (full female voice)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>nd (male voice)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>nf (aged male voice)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>nf option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_nopen_fixed_nf.md">Nopen Fixed, nf</a></nobr
+        ><a href="idh_sdk_3_nopen_fixed_nf">Nopen Fixed, nf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>nh (full male voice)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Nopen Fixed (nf option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_nopen_fixed_nf.md">Nopen Fixed, nf</a></nobr
+        ><a href="idh_sdk_3_nopen_fixed_nf">Nopen Fixed, nf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>notification</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phoneme_notifications.md">Phoneme Notifications</a></nobr
+        ><a href="phoneme_notifications">Phoneme Notifications</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>np (default male voice)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>nu (aged female voice)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>option names</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview.md"
+        ><a href="idh_ref_1_dectalk_software_in_line_commands_overview"
           >DECtalk Software In-Line Commands: Overview</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>overloads</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
           >Changing Relative Gains and Avoiding Overloads</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>overloads:&nbsp;&nbsp; avoiding</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
           >Changing Relative Gains and Avoiding Overloads</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>parameters</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>parser</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>parser:&nbsp;&nbsp; e-mail</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Parsing Email</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="parsing_email.md">Parsing Email</a></nobr
+        ><a href="parsing_email">Parsing Email</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Parsing Punctuation</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="parsing_punctuation.md">Parsing Punctuation</a></nobr
+        ><a href="parsing_punctuation">Parsing Punctuation</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Paul</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>pause duration</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations.md"
+        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations"
           >Adjusting Period and Comma Pause Durations</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>period in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_period_pause_period.md"
+        ><a href="idh_ref_1_period_pause_period"
           >Period Pause [:period]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Period pause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_period_pause.md">period pause</a></nobr
+        ><a href="idh_nt_apps_period_pause">period pause</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Period Pause [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_period_pause_period.md"
+        ><a href="idh_ref_1_period_pause_period"
           >Period Pause [:period]</a
         ></nobr
       ><br />
@@ -2841,33 +2777,33 @@
         ><b>Period Pause [:&nbsp;&nbsp;period] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_period_pause_period.md"
+        ><a href="idh_ref_1_period_pause_period"
           >Period Pause [:period]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>period pause duration</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations.md"
+        ><a href="idh_ref_2_adjusting_period_and_comma_pause_durations"
           >Adjusting Period and Comma Pause Durations</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>phoneme</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phoneme.md">phoneme</a></nobr
+        ><a href="idh_nt_apps_phoneme">phoneme</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phoneme Arpabet command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phoneme_arpabet_command.md"
+        ><a href="idh_nt_apps_phoneme_arpabet_command"
           >phoneme arpabet command</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phoneme command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
@@ -2875,7 +2811,7 @@
         ><b>Phoneme command:&nbsp;&nbsp; proper use of bracket</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
@@ -2883,14 +2819,14 @@
         ><b>Phoneme Identifiers and Phonemic Symbols - English</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phoneme_identifiers_and_phonemic_symbols_english.md"
+        ><a href="phoneme_identifiers_and_phonemic_symbols_english"
           >Phoneme Identifiers and Phonemic Symbols - English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phoneme Interpretation [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+        ><a href="idh_ref_1_phoneme_interpretation_phoneme"
           >Phoneme Interpretation [:phoneme]</a
         ></nobr
       ><br />
@@ -2900,89 +2836,85 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+        ><a href="idh_ref_1_phoneme_interpretation_phoneme"
           >Phoneme Interpretation [:phoneme]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phoneme Notifications</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phoneme_notifications.md">Phoneme Notifications</a></nobr
+        ><a href="phoneme_notifications">Phoneme Notifications</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>phoneme string</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phoneme_string.md">phoneme string</a></nobr
+        ><a href="idh_nt_apps_phoneme_string">phoneme string</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>PHONEME_TAG</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phoneme_notifications.md">Phoneme Notifications</a></nobr
+        ><a href="phoneme_notifications">Phoneme Notifications</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phonemes in Unicode Sequence</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phonemes_in_unicode_sequence.md"
+        ><a href="phonemes_in_unicode_sequence"
           >Phonemes in Unicode Sequence</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>phonemic</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phonemic_mode.md">phonemic mode</a></nobr
+        ><a href="idh_nt_apps_phonemic_mode">phonemic mode</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols.md"
+        ><a href="idh_ref_3_phonemic_symbols"
           >Phonemic Symbols Listed By Language</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_syntax_for_singing.md"
+        ><a href="idh_ref_3_phonemic_syntax_for_singing"
           >Phonemic Syntax for Singing</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phonemic_transcription.md"
+        ><a href="idh_nt_apps_phonemic_transcription"
           >phonemic transcription</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phonemic Symbols - Castilian Spanish</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phonemic_symbols_castilian_spanish.md"
+        ><a href="phonemic_symbols_castilian_spanish"
           >Phonemic Symbols - Castilian Spanish</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phonemic Symbols - French</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phonemic_symbols_french.md"
-          >Phonemic Symbols - French</a
-        ></nobr
+        ><a href="phonemic_symbols_french">Phonemic Symbols - French</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phonemic Symbols - German</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phonemic_symbols_german.md"
-          >Phonemic Symbols - German</a
-        ></nobr
+        ><a href="phonemic_symbols_german">Phonemic Symbols - German</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phonemic Symbols - Latin American Spanish</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phonemic_symbols_latin_american_spanish.md"
+        ><a href="phonemic_symbols_latin_american_spanish"
           >Phonemic Symbols - Latin American Spanish</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Phonemic Symbols - U.K. English</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="phonemic_symbols_u_k_english.md"
+        ><a href="phonemic_symbols_u_k_english"
           >Phonemic Symbols - U.K. English</a
         ></nobr
       ><br />
@@ -2990,13 +2922,13 @@
         ><b>Phonemic Symbols - U.K. English:&nbsp;&nbsp; mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phonemic_mode.md">phonemic mode</a></nobr
+        ><a href="idh_nt_apps_phonemic_mode">phonemic mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Phonemic Symbols - U.K. English:&nbsp;&nbsp; symbols</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
@@ -3006,7 +2938,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols.md"
+        ><a href="idh_ref_3_phonemic_symbols"
           >Phonemic Symbols Listed By Language</a
         ></nobr
       ><br />
@@ -3016,7 +2948,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_syntax_for_singing.md"
+        ><a href="idh_ref_3_phonemic_syntax_for_singing"
           >Phonemic Syntax for Singing</a
         ></nobr
       ><br />
@@ -3024,59 +2956,59 @@
         ><b>Phonemic Symbols - U.K. English:&nbsp;&nbsp;transcription</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phonemic_transcription.md"
+        ><a href="idh_nt_apps_phonemic_transcription"
           >phonemic transcription</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>phonemicize</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phonemicize.md">phonemicize</a></nobr
+        ><a href="idh_nt_apps_phonemicize">phonemicize</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>phrase boundary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_phrase_boundary.md">phrase boundary</a></nobr
+        ><a href="idh_nt_apps_phrase_boundary">phrase boundary</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>pitch</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_pitch_and_intonation.md"
+        ><a href="idh_sdk_3_changing_pitch_and_intonation"
           >Changing Pitch and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Pitch [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="pitch_pitch.md">Pitch [:pitch]</a></nobr
+        ><a href="pitch_pitch">Pitch [:pitch]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Pitch [:&nbsp;&nbsp;pitch]</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="pitch_pitch.md">Pitch [:pitch]</a></nobr
+        ><a href="pitch_pitch">Pitch [:pitch]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>pitch control symbols</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_pitch_control_symbols.md"
+        ><a href="idh_nt_apps_pitch_control_symbols"
           >pitch control symbols</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>pitch numbers</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>pitch numbers:&nbsp;&nbsp; used to code musical sounds</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Pitch Range (pr option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
@@ -3084,14 +3016,14 @@
         ><b>Pitch Range (pr option):&nbsp;&nbsp; changing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_pitch_and_intonation.md"
+        ><a href="idh_sdk_3_changing_pitch_and_intonation"
           >Changing Pitch and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>play WAVE files [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_play_wave_files_play.md"
+        ><a href="idh_ref_1_play_wave_files_play"
           >Play Wave Files [:play]</a
         ></nobr
       ><br />
@@ -3099,7 +3031,7 @@
         ><b>play WAVE files [:&nbsp;&nbsp;play] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_play_wave_files_play.md"
+        ><a href="idh_ref_1_play_wave_files_play"
           >Play Wave Files [:play]</a
         ></nobr
       ><br />
@@ -3107,34 +3039,34 @@
         ><b>playing selected text from the Sample applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet"
           >Playing Selected Text from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>pr option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Preprocessor Rules for Parsing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="preprocessor_rules_for_parsing.md"
+        ><a href="preprocessor_rules_for_parsing"
           >Preprocessor Rules for Parsing</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>primary stress</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_primary_stress.md">primary stress</a></nobr
+        ><a href="idh_nt_apps_primary_stress">primary stress</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>program applets</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics.md"
+          href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics"
           >Using the Applets to Learn DECtalk Software Basics</a
         ></nobr
       ><br />
@@ -3142,56 +3074,56 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics.md"
+          href="idh_nt_apps_using_the_program_applets_to_learn_dectalk_software_basics"
           >Using the Applets to Learn DECtalk Software Basics</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Programming Aids</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="programming_aids.md">Programming Aids</a></nobr
+        ><a href="programming_aids">Programming Aids</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Pronounce [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_pronounce_pron.md">Pronounce [:pronounce]</a></nobr
+        ><a href="idh_ref_1_pronounce_pron">Pronounce [:pronounce]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Pronounce [:&nbsp;&nbsp;pronounce] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_pronounce_pron.md">Pronounce [:pronounce]</a></nobr
+        ><a href="idh_ref_1_pronounce_pron">Pronounce [:pronounce]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>proper name</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_proper_name.md">proper name</a></nobr
+        ><a href="idh_nt_apps_proper_name">proper name</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Punctuation</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="punctuation.md">Punctuation</a></nobr
+        ><a href="punctuation">Punctuation</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Punctuation [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_punctuation_punc.md">Punctuation [:punct]</a></nobr
+        ><a href="idh_ref_1_punctuation_punc">Punctuation [:punct]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Punctuation [:&nbsp;&nbsp;punct] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_punctuation_punc.md">Punctuation [:punct]</a></nobr
+        ><a href="idh_ref_1_punctuation_punc">Punctuation [:punct]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>qu option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_quickness_qu.md">Quickness, qu</a></nobr
+        ><a href="idh_sdk_3_quickness_qu">Quickness, qu</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>quality</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_optimizing_the_quality_of_spoken_text.md"
+        ><a href="idh_ref_2_optimizing_the_quality_of_spoken_text"
           >Optimizing the Quality of Spoken Text</a
         ></nobr
       ><br />
@@ -3199,38 +3131,38 @@
         ><b>quality:&nbsp;&nbsp; optimizing for spoken text</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_optimizing_the_quality_of_spoken_text.md"
+        ><a href="idh_ref_2_optimizing_the_quality_of_spoken_text"
           >Optimizing the Quality of Spoken Text</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Quickness (qu option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_quickness_qu.md">Quickness, qu</a></nobr
+        ><a href="idh_sdk_3_quickness_qu">Quickness, qu</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>rate</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
           >Changing the Speaking Rate from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
           >Changing the Speaking Rate from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
           >Editing a Text File from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Rate Selection [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_rate_selection_rate.md"
+        ><a href="idh_ref_1_rate_selection_rate"
           >Rate Selection [:rate]</a
         ></nobr
       ><br />
@@ -3240,7 +3172,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
           >Editing a Text File from the Dtsample Applet</a
         ></nobr
       ><br />
@@ -3248,71 +3180,71 @@
         ><b>Rate Selection [:&nbsp;&nbsp;rate] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_rate_selection_rate.md"
+        ><a href="idh_ref_1_rate_selection_rate"
           >Rate Selection [:rate]</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>reference tables</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_dectalk_software_reference_tables.md"
+        ><a href="idh_ref_3_dectalk_software_reference_tables"
           >DECtalk Software Reference Tables</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_a.md"
+        ><a href="idh_ref_3_homograph_phonetics_a"
           >Homograph Phonetics - (A)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_b_c.md"
+        ><a href="idh_ref_3_homograph_phonetics_b_c"
           >Homograph Phonetics - (B-C)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_d_g.md"
+        ><a href="idh_ref_3_homograph_phonetics_d_g"
           >Homograph Phonetics - (D-G)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_i_l.md"
+        ><a href="idh_ref_3_homograph_phonetics_i_l"
           >Homograph Phonetics - (I-L)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_m_p.md"
+        ><a href="idh_ref_3_homograph_phonetics_m_p"
           >Homograph Phonetics - (M-P)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_r.md"
+        ><a href="idh_ref_3_homograph_phonetics_r"
           >Homograph Phonetics - (R)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_s_w.md"
+        ><a href="idh_ref_3_homograph_phonetics_s_w"
           >Homograph Phonetics - (S-W)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_symbols.md">Stress Symbols</a></nobr
+        ><a href="idh_ref_3_stress_symbols">Stress Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_syntactic_symbols.md">Syntactic Symbols</a></nobr
+        ><a href="idh_ref_3_syntactic_symbols">Syntactic Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>reference tables:&nbsp;&nbsp; homograph phonetics - (A)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_a.md"
+        ><a href="idh_ref_3_homograph_phonetics_a"
           >Homograph Phonetics - (A)</a
         ></nobr
       ><br />
@@ -3320,7 +3252,7 @@
         ><b>reference tables:&nbsp;&nbsp; homograph phonetics - (B-C)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_b_c.md"
+        ><a href="idh_ref_3_homograph_phonetics_b_c"
           >Homograph Phonetics - (B-C)</a
         ></nobr
       ><br />
@@ -3328,7 +3260,7 @@
         ><b>reference tables:&nbsp;&nbsp; homograph phonetics -(D-G)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_d_g.md"
+        ><a href="idh_ref_3_homograph_phonetics_d_g"
           >Homograph Phonetics - (D-G)</a
         ></nobr
       ><br />
@@ -3336,7 +3268,7 @@
         ><b>reference tables:&nbsp;&nbsp; homograph phonetics -(I-L)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_i_l.md"
+        ><a href="idh_ref_3_homograph_phonetics_i_l"
           >Homograph Phonetics - (I-L)</a
         ></nobr
       ><br />
@@ -3344,7 +3276,7 @@
         ><b>reference tables:&nbsp;&nbsp; homograph phonetics -(M-P)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_m_p.md"
+        ><a href="idh_ref_3_homograph_phonetics_m_p"
           >Homograph Phonetics - (M-P)</a
         ></nobr
       ><br />
@@ -3352,7 +3284,7 @@
         ><b>reference tables:&nbsp;&nbsp; homograph phonetics -(R)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_r.md"
+        ><a href="idh_ref_3_homograph_phonetics_r"
           >Homograph Phonetics - (R)</a
         ></nobr
       ><br />
@@ -3360,14 +3292,14 @@
         ><b>reference tables:&nbsp;&nbsp; homograph phonetics -(S-W)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_homograph_phonetics_s_w.md"
+        ><a href="idh_ref_3_homograph_phonetics_s_w"
           >Homograph Phonetics - (S-W)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>reference tables:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_dectalk_software_reference_tables.md"
+        ><a href="idh_ref_3_dectalk_software_reference_tables"
           >DECtalk Software Reference Tables</a
         ></nobr
       ><br />
@@ -3375,7 +3307,7 @@
         ><b>reference tables:&nbsp;&nbsp; phonemic symbols</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
@@ -3383,132 +3315,125 @@
         ><b>reference tables:&nbsp;&nbsp; stress symbols</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_symbols.md">Stress Symbols</a></nobr
+        ><a href="idh_ref_3_stress_symbols">Stress Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>reference tables:&nbsp;&nbsp; syntactic symbols</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_syntactic_symbols.md">Syntactic Symbols</a></nobr
+        ><a href="idh_ref_3_syntactic_symbols">Syntactic Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>reference tables:&nbsp;&nbsp; tone table</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Registry Entry Information</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="registry_entry_information.md"
+        ><a href="registry_entry_information"
           >Registry Entry Information</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>relative gains</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
           >Changing Relative Gains and Avoiding Overloads</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>relative gains:&nbsp;&nbsp; changing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+        ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
           >Changing Relative Gains and Avoiding Overloads</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>resources</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_the_core_api_functions.md"
-          >The Core API Calls</a
-        ></nobr
+        ><a href="idh_sdk_1_the_core_api_functions">The Core API Calls</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>rhythm</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation.md"
+        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation"
           >Changing Rhythm, Stress, and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>rhythm:&nbsp;&nbsp; control of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation.md"
+        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation"
           >Changing Rhythm, Stress, and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>ri option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_richness_ri.md">Richness, ri</a></nobr
+        ><a href="idh_sdk_3_richness_ri">Richness, ri</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Richness (ri option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_richness_ri.md">Richness, ri</a></nobr
+        ><a href="idh_sdk_3_richness_ri">Richness, ri</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Rita</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Rules</b></nobr
       ><br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="rules.md">Rules</a></nobr
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr><a href="rules">Rules</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sample applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_about_the_sample_applet.md"
+        ><a href="idh_nt_apps_about_the_sample_applet"
           >About the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sample applet:&nbsp;&nbsp; description</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_about_the_sample_applet.md"
+        ><a href="idh_nt_apps_about_the_sample_applet"
           >About the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sample applet:&nbsp;&nbsp; starting</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sample Program Applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="sample_program_applet.md">Dtsample Applet (Windows)</a></nobr
+        ><a href="sample_program_applet">Dtsample Applet (Windows)</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sample programs</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_sample_programs_windows_only.md"
+        ><a href="idh_sdk_1_sample_programs_windows_only"
           >Sample Programs (Windows only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_shareable_libraries.md"
-          >Shareable Libraries</a
-        ></nobr
+        ><a href="idh_sdk_1_shareable_libraries">Shareable Libraries</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sample programs:&nbsp;&nbsp; Windows</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_sample_programs_windows_only.md"
+        ><a href="idh_sdk_1_sample_programs_windows_only"
           >Sample Programs (Windows only)</a
         ></nobr
       ><br />
@@ -3516,7 +3441,7 @@
         ><b>Sample programs:&nbsp;&nbsp; building (UNIX)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_building_sample_programs.md"
+        ><a href="idh_sdk_1_building_sample_programs"
           >Building Sample Programs</a
         ></nobr
       ><br />
@@ -3524,51 +3449,49 @@
         ><b>Sample programs:&nbsp;&nbsp; Header files (UNIX)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_header_files.md">Header Files</a></nobr
+        ><a href="idh_sdk_1_header_files">Header Files</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Sample programs:&nbsp;&nbsp; shareable libraries (UNIX)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_shareable_libraries.md"
-          >Shareable Libraries</a
-        ></nobr
+        ><a href="idh_sdk_1_shareable_libraries">Shareable Libraries</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sample programs:&nbsp;&nbsp; UNIX only</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_sample_programs_unix_only.md"
+        ><a href="idh_sdk_1_sample_programs_unix_only"
           >Sample Programs (UNIX only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Save option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_save_save.md">Save, save</a></nobr
+        ><a href="idh_sdk_3_save_save">Save, save</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Save option:&nbsp;&nbsp; specifying</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_save_save.md">Save, save</a></nobr
+        ><a href="idh_sdk_3_save_save">Save, save</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>saving</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+        ><a href="idh_sdk_3_saving_changes_to_val_s_voice"
           >Saving Changes as Val's Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>saving and compiling the User Dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary.md"
+        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary"
           >Saving and Compiling the User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>saving changes as Val's voice</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+        ><a href="idh_sdk_3_saving_changes_to_val_s_voice"
           >Saving Changes as Val's Voice</a
         ></nobr
       ><br />
@@ -3576,35 +3499,33 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application.md"
+          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application"
           >Saving Text as a .WAV File from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>saving text:&nbsp;&nbsp; voice changes</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+        ><a href="idh_sdk_3_saving_changes_to_val_s_voice"
           >Saving Changes as Val's Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>SAY command-line applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_dictionary_options.md"
-          >Dictionary Options</a
-        ></nobr
+        ><a href="idh_nt_apps_dictionary_options">Dictionary Options</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_help_options.md">Help Options</a></nobr
+        ><a href="idh_nt_apps_help_options">Help Options</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_input_options.md">Input Options</a></nobr
+        ><a href="idh_nt_apps_input_options">Input Options</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_output_options.md">Output Options</a></nobr
+        ><a href="idh_nt_apps_output_options">Output Options</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_using_the_say_command_line_applet.md"
+        ><a href="idh_nt_apps_using_the_say_command_line_applet"
           >Using the Say Command-Line Applet</a
         ></nobr
       ><br />
@@ -3612,225 +3533,215 @@
         ><b>SAY command-line applet:&nbsp;&nbsp; dictionary options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_dictionary_options.md"
-          >Dictionary Options</a
-        ></nobr
+        ><a href="idh_nt_apps_dictionary_options">Dictionary Options</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>SAY command-line applet:&nbsp;&nbsp; help options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_help_options.md">Help Options</a></nobr
+        ><a href="idh_nt_apps_help_options">Help Options</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>SAY command-line applet:&nbsp;&nbsp; input options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_input_options.md">Input Options</a></nobr
+        ><a href="idh_nt_apps_input_options">Input Options</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>SAY command-line applet:&nbsp;&nbsp; output options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_output_options.md">Output Options</a></nobr
+        ><a href="idh_nt_apps_output_options">Output Options</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Say [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_say_say.md">Say [:say]</a></nobr
+        ><a href="idh_ref_1_say_say">Say [:say]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Say [:&nbsp;&nbsp;say] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_say_say.md">Say [:say]</a></nobr
+        ><a href="idh_ref_1_say_say">Say [:say]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>secondary stress</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_secondary_stress.md">secondary stress</a></nobr
+        ><a href="idh_nt_apps_secondary_stress">secondary stress</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>selecting a language</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="selecting_a_language.md">Selecting a Language</a></nobr
+        ><a href="selecting_a_language">Selecting a Language</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sex (sx option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sex_sx.md">Sex, sx</a></nobr
+        ><a href="idh_sdk_3_sex_sx">Sex, sx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>shareable libraries</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_shareable_libraries.md"
-          >Shareable Libraries</a
-        ></nobr
+        ><a href="idh_sdk_1_shareable_libraries">Shareable Libraries</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>shareable libraries:&nbsp;&nbsp; UNIX</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_shareable_libraries.md"
-          >Shareable Libraries</a
-        ></nobr
+        ><a href="idh_sdk_1_shareable_libraries">Shareable Libraries</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>silence phoneme</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_silence_phonemes.md">silence phonemes</a></nobr
+        ><a href="idh_nt_apps_silence_phonemes">silence phonemes</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>silence phoneme:&nbsp;&nbsp; definition</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_silence_phonemes.md">silence phonemes</a></nobr
+        ><a href="idh_nt_apps_silence_phonemes">silence phonemes</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>silence phoneme:&nbsp;&nbsp; in e-mail application</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_ref_2_developing_an_electronic_mail_reading_application.md"
+        ><a href="idh_ref_2_developing_an_electronic_mail_reading_application"
           >Developing an Electronic Mail-Reading Application</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>silence phoneme:&nbsp;&nbsp; symbol for</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>singing and musical tones</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table.md">Pitch and Duration of Tones</a></nobr
+        ><a href="idh_ref_3_tone_table">Pitch and Duration of Tones</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Skip [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_skip_skip_xx.md">Skip [:skip]</a></nobr
+        ><a href="idh_ref_1_skip_skip_xx">Skip [:skip]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Skip [:&nbsp;&nbsp;skip] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_skip_skip_xx.md">Skip [:skip]</a></nobr
+        ><a href="idh_ref_1_skip_skip_xx">Skip [:skip]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>sm option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_smoothness_sm.md">Smoothness, sm</a></nobr
+        ><a href="idh_sdk_3_smoothness_sm">Smoothness, sm</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Smoothness (sm option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_smoothness_sm.md">Smoothness, sm</a></nobr
+        ><a href="idh_sdk_3_smoothness_sm">Smoothness, sm</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Spanish (Castilian and Latin American)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="spanish_castilian_and_latin_american.md"
+        ><a href="spanish_castilian_and_latin_american"
           >Spanish (Castilian and Latin American)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Speak applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet1.md"
+        ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet1"
           >Using the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Speak applet:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet1.md"
+        ><a href="idh_nt_apps_using_the_dectalk_software_speak_applet1"
           >Using the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Speak Program Applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="speak_program_applet.md">Speak Applet</a></nobr
+        ><a href="speak_program_applet">Speak Applet</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Speaker-definition options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_assertiveness_as.md">Assertiveness, as</a></nobr
+        ><a href="idh_sdk_3_assertiveness_as">Assertiveness, as</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_baseline_fall_bf.md">Baseline Fall, bf</a></nobr
+        ><a href="idh_sdk_3_baseline_fall_bf">Baseline Fall, bf</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_breathiness_br.md">Breathiness, br</a></nobr
+        ><a href="idh_sdk_3_breathiness_br">Breathiness, br</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
           >Cascade Vocal Tract Gains, g1, g2, g3, and g4</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_voice_quality.md"
+        ><a href="idh_sdk_3_changing_voice_quality"
           >Changing Voice Quality</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_hat_rise_hr.md">Hat Rise, hr</a></nobr
+        ><a href="idh_sdk_3_hat_rise_hr">Hat Rise, hr</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_head_size_hs.md">Head Size, hs</a></nobr
+        ><a href="idh_sdk_3_head_size_hs">Head Size, hs</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
           >Higher Formants, f4, f5, b4, and b5</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_laryngealization_la.md"
-          >Laryngealization, la</a
-        ></nobr
+        ><a href="idh_sdk_3_laryngealization_la">Laryngealization, la</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_lax_breathiness_lx.md">Lax Breathiness, lx</a></nobr
+        ><a href="idh_sdk_3_lax_breathiness_lx">Lax Breathiness, lx</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_loudness_g5.md">Loudness, g5</a></nobr
+        ><a href="idh_sdk_3_loudness_g5">Loudness, g5</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_nopen_fixed_nf.md">Nopen Fixed, nf</a></nobr
+        ><a href="idh_sdk_3_nopen_fixed_nf">Nopen Fixed, nf</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_quickness_qu.md">Quickness, qu</a></nobr
+        ><a href="idh_sdk_3_quickness_qu">Quickness, qu</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_richness_ri.md">Richness, ri</a></nobr
+        ><a href="idh_sdk_3_richness_ri">Richness, ri</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sex_sx.md">Sex, sx</a></nobr
+        ><a href="idh_sdk_3_sex_sx">Sex, sx</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_smoothness_sm.md">Smoothness, sm</a></nobr
+        ><a href="idh_sdk_3_smoothness_sm">Smoothness, sm</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_stress_rise_sr.md">Stress Rise, sr</a></nobr
+        ><a href="idh_sdk_3_stress_rise_sr">Stress Rise, sr</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3838,7 +3749,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_assertiveness_as.md">Assertiveness, as</a></nobr
+        ><a href="idh_sdk_3_assertiveness_as">Assertiveness, as</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3846,7 +3757,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
@@ -3856,7 +3767,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_baseline_fall_bf.md">Baseline Fall, bf</a></nobr
+        ><a href="idh_sdk_3_baseline_fall_bf">Baseline Fall, bf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3864,7 +3775,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_breathiness_br.md">Breathiness, br</a></nobr
+        ><a href="idh_sdk_3_breathiness_br">Breathiness, br</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3873,7 +3784,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
           >Cascade Vocal Tract Gains, g1, g2, g3, and g4</a
         ></nobr
       ><br />
@@ -3884,7 +3795,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
@@ -3895,7 +3806,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
@@ -3906,7 +3817,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
@@ -3917,7 +3828,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
@@ -3927,7 +3838,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_hat_rise_hr.md">Hat Rise, hr</a></nobr
+        ><a href="idh_sdk_3_hat_rise_hr">Hat Rise, hr</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3935,7 +3846,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_head_size_hs.md">Head Size, hs</a></nobr
+        ><a href="idh_sdk_3_head_size_hs">Head Size, hs</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3944,9 +3855,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_laryngealization_la.md"
-          >Laryngealization, la</a
-        ></nobr
+        ><a href="idh_sdk_3_laryngealization_la">Laryngealization, la</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3955,7 +3864,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_lax_breathiness_lx.md">Lax Breathiness, lx</a></nobr
+        ><a href="idh_sdk_3_lax_breathiness_lx">Lax Breathiness, lx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3963,7 +3872,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_loudness_g5.md">Loudness, g5</a></nobr
+        ><a href="idh_sdk_3_loudness_g5">Loudness, g5</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3971,7 +3880,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_nopen_fixed_nf.md">Nopen Fixed, nf</a></nobr
+        ><a href="idh_sdk_3_nopen_fixed_nf">Nopen Fixed, nf</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3979,7 +3888,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
@@ -3989,7 +3898,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_quickness_qu.md">Quickness, qu</a></nobr
+        ><a href="idh_sdk_3_quickness_qu">Quickness, qu</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -3997,13 +3906,13 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_richness_ri.md">Richness, ri</a></nobr
+        ><a href="idh_sdk_3_richness_ri">Richness, ri</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Speaker-definition options:&nbsp;&nbsp; Sex (sx option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sex_sx.md">Sex, sx</a></nobr
+        ><a href="idh_sdk_3_sex_sx">Sex, sx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -4011,7 +3920,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_smoothness_sm.md">Smoothness, sm</a></nobr
+        ><a href="idh_sdk_3_smoothness_sm">Smoothness, sm</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -4019,25 +3928,24 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_stress_rise_sr.md">Stress Rise, sr</a></nobr
+        ><a href="idh_sdk_3_stress_rise_sr">Stress Rise, sr</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>speaker-definition parameters</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>speaking a file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop.md"
+        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop"
           >Speaking a Text File Using Drag and Drop</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
@@ -4045,7 +3953,7 @@
         ><b>speaking a file:&nbsp;&nbsp; using drag and drop</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop.md"
+        ><a href="idh_nt_apps_to_speak_a_file_using_drag_and_drop"
           >Speaking a Text File Using Drag and Drop</a
         ></nobr
       ><br />
@@ -4053,8 +3961,7 @@
         ><b>speaking a file:&nbsp;&nbsp; using the Sample Applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
@@ -4062,84 +3969,84 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
           >Changing the Speaking Rate from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
           >Changing the Speaking Rate from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_speaking_rate.md">Speaking Rate</a></nobr
+        ><a href="idh_ref_2_speaking_rate">Speaking Rate</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>speaking rate:&nbsp;&nbsp; changing from the Speak applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_change_the_speaking_rate_from_the_dectalk_speak_applet"
           >Changing the Speaking Rate from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>speaking rate:&nbsp;&nbsp; control of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_speaking_rate.md">Speaking Rate</a></nobr
+        ><a href="idh_ref_2_speaking_rate">Speaking Rate</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>special modes</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_log_file_mode.md">Log-File Mode</a></nobr
+        ><a href="idh_sdk_1_log_file_mode">Log-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_speech_to_memory_mode.md"
+        ><a href="idh_sdk_1_speech_to_memory_mode"
           >Speech-To-Memory Mode</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_wave_file_mode.md">Wave-File Mode</a></nobr
+        ><a href="idh_sdk_1_wave_file_mode">Wave-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>special modes:&nbsp;&nbsp; log-file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_log_file_mode.md">Log-File Mode</a></nobr
+        ><a href="idh_sdk_1_log_file_mode">Log-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>special modes:&nbsp;&nbsp; Speech-To-Memory</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_speech_to_memory_mode.md"
+        ><a href="idh_sdk_1_speech_to_memory_mode"
           >Speech-To-Memory Mode</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>special modes:&nbsp;&nbsp; wave-file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_wave_file_mode.md">Wave-File Mode</a></nobr
+        ><a href="idh_sdk_1_wave_file_mode">Wave-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Special Text-To-Speech modes</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_special_text_to_speech_modes.md"
+        ><a href="idh_sdk_1_special_text_to_speech_modes"
           >Special Text-To-Speech Modes</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>speech-to-memory mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_speech_to_memory_mode.md"
+        ><a href="idh_sdk_1_speech_to_memory_mode"
           >Speech-To-Memory Mode</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="speech_to_memory_mode.md">speech-to-memory mode</a></nobr
+        ><a href="speech_to_memory_mode">speech-to-memory mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>speech status</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_index_marks_for_speech_status.md"
+        ><a href="idh_ref_2_index_marks_for_speech_status"
           >Index Marks for Speech Status</a
         ></nobr
       ><br />
@@ -4147,264 +4054,260 @@
         ><b>speech status:&nbsp;&nbsp; indicating with index marks</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_index_marks_for_speech_status.md"
+        ><a href="idh_ref_2_index_marks_for_speech_status"
           >Index Marks for Speech Status</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>sr option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_stress_rise_sr.md">Stress Rise, sr</a></nobr
+        ><a href="idh_sdk_3_stress_rise_sr">Stress Rise, sr</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>starting a language</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="starting_a_language.md">Starting a Language</a></nobr
+        ><a href="starting_a_language">Starting a Language</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>startup function</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="startup_function.md">startup function</a></nobr
+        ><a href="startup_function">startup function</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>startup functions</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_the_core_api_functions.md"
-          >The Core API Calls</a
-        ></nobr
+        ><a href="idh_sdk_1_the_core_api_functions">The Core API Calls</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>startup state</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="startup_state.md">startup state</a></nobr
+        ><a href="startup_state">startup state</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>static engine</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="static_engine.md">static engine</a></nobr
+        ><a href="static_engine">static engine</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Status calls</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_control_and_status_functions.md"
+        ><a href="idh_sdk_1_control_and_status_functions"
           >Control and Status Calls</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Stress rise (sr option)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_stress_rise_sr.md">Stress Rise, sr</a></nobr
+        ><a href="idh_sdk_3_stress_rise_sr">Stress Rise, sr</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Stress symbols</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_and_syntactic_symbols.md"
+        ><a href="idh_ref_3_stress_and_syntactic_symbols"
           >Stress and Syntactic Symbols</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_symbols.md">Stress Symbols</a></nobr
+        ><a href="idh_ref_3_stress_symbols">Stress Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Stress symbols:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_and_syntactic_symbols.md"
+        ><a href="idh_ref_3_stress_and_syntactic_symbols"
           >Stress and Syntactic Symbols</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Stress symbols:&nbsp;&nbsp; table</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_symbols.md">Stress Symbols</a></nobr
+        ><a href="idh_ref_3_stress_symbols">Stress Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>structures</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h"
           >TTS_BUFFER_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_tts_caps_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_2_tts_caps_t_structure_ttsapi_h"
           >TTS_CAPS_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h"
           >TTS_INDEX_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h"
           >TTS_PHONEME_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>structures:&nbsp;&nbsp; LANGUAGE_PARAMS_T</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_the_langauge_params_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_2_the_langauge_params_t_structure_ttsapi_h"
           >LANGUAGE_PARAMS_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>structures:&nbsp;&nbsp; TTS_BUFFER_T</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h"
           >TTS_BUFFER_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>structures:&nbsp;&nbsp; TTS_CAPS_T</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_tts_caps_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_2_tts_caps_t_structure_ttsapi_h"
           >TTS_CAPS_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>structures:&nbsp;&nbsp; TTS_INDEX_T</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h"
           >TTS_INDEX_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>structures:&nbsp;&nbsp; TTS_PHONEME_T</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h"
           >TTS_PHONEME_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Supported SAPI functions</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="supported_sapi_functions.md"
+        ><a href="supported_sapi_functions"
           >Supported SAPI Functions (Windows 95/98/ME/NT/2000)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Supported SAPI Version 5 Features</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="supported_sapi_version_5_features.md"
+        ><a href="supported_sapi_version_5_features"
           >Supported SAPI Version 5 Features (Windows 98/ME/NT/2000)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>sx option</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sex_sx.md">Sex, sx</a></nobr
+        ><a href="idh_sdk_3_sex_sx">Sex, sx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>syllabic stress</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation.md"
+        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation"
           >Changing Rhythm, Stress, and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>syllabic stress:&nbsp;&nbsp; control of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation.md"
+        ><a href="idh_ref_2_changing_rhythm_stress_and_intonation"
           >Changing Rhythm, Stress, and Intonation</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sync [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_sync_sync.md">Sync [:sync]</a></nobr
+        ><a href="idh_ref_1_sync_sync">Sync [:sync]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Sync [:&nbsp;&nbsp;sync] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_sync_sync.md">Sync [:sync]</a></nobr
+        ><a href="idh_ref_1_sync_sync">Sync [:sync]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>synchronization</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_blocking_synchronization_function.md"
+        ><a href="idh_sdk_1_blocking_synchronization_function"
           >Blocking Synchronization Call</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>synchronization:&nbsp;&nbsp; blocking</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_blocking_synchronization_function.md"
+        ><a href="idh_sdk_1_blocking_synchronization_function"
           >Blocking Synchronization Call</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>synchronization:&nbsp;&nbsp; non-blocking</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_blocking_synchronization_function.md"
+        ><a href="idh_sdk_1_blocking_synchronization_function"
           >Blocking Synchronization Call</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>syntactic function words</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_syntactic_function_words.md"
+        ><a href="idh_nt_apps_syntactic_function_words"
           >syntactic function words</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Syntactic symbols</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_and_syntactic_symbols.md"
+        ><a href="idh_ref_3_stress_and_syntactic_symbols"
           >Stress and Syntactic Symbols</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_syntactic_symbols.md">Syntactic Symbols</a></nobr
+        ><a href="idh_ref_3_syntactic_symbols">Syntactic Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Syntactic symbols:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_stress_and_syntactic_symbols.md"
+        ><a href="idh_ref_3_stress_and_syntactic_symbols"
           >Stress and Syntactic Symbols</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Syntactic symbols:&nbsp;&nbsp; table</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_syntactic_symbols.md">Syntactic Symbols</a></nobr
+        ><a href="idh_ref_3_syntactic_symbols">Syntactic Symbols</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>syntax</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>syntax:&nbsp;&nbsp; for in-line commands</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>system resources</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_the_core_api_functions.md"
-          >The Core API Calls</a
-        ></nobr
+        ><a href="idh_sdk_1_the_core_api_functions">The Core API Calls</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>template</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
           >Creating a Word Macro and associating it with a file or template</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>terminator clause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_clause_terminator.md">clause terminator</a></nobr
+        ><a href="idh_nt_apps_clause_terminator">clause terminator</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Text-To-Speech DDE Server</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="text_to_speech_dde_server.md"
+        ><a href="text_to_speech_dde_server"
           >Text-to-Speech Server (Windows 95/98/ME/NT/2000 Only)</a
         ></nobr
       ><br />
@@ -4412,13 +4315,12 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
           >To launch and configure the DECtalk Software Text-To-Speech Server</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+        ><a href="idh_nt_apps_running_dectalk_software_from_other_applications"
           >Using the TTS Server to Run DECtalk Software from Windows
           Applications</a
         ></nobr
@@ -4430,7 +4332,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
           >To launch and configure the DECtalk Software Text-To-Speech Server</a
         ></nobr
       ><br />
@@ -4441,8 +4343,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_running_dectalk_software_from_other_applications.md"
+        ><a href="idh_nt_apps_running_dectalk_software_from_other_applications"
           >Using the TTS Server to Run DECtalk Software from Windows
           Applications</a
         ></nobr
@@ -4451,41 +4352,40 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
           >Editing a Text File and Playing Selected Segments from the Speak
           Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
           >Editing a Text File from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken.md"
+        ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken"
           >Highlighting Text as it is Spoken</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet"
           >Playing Selected Text from the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>text files:&nbsp;&nbsp; editing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
           >Editing a Text File from the Dtsample Applet</a
         ></nobr
       ><br />
@@ -4494,7 +4394,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
           >Editing a Text File and Playing Selected Segments from the Speak
           Applet</a
         ></nobr
@@ -4503,7 +4403,7 @@
         ><b>text files:&nbsp;&nbsp; highlighting when spoken</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken.md"
+        ><a href="idh_nt_apps_to_highlight_text_as_it_is_spoken"
           >Highlighting Text as it is Spoken</a
         ></nobr
       ><br />
@@ -4511,15 +4411,14 @@
         ><b>text files:&nbsp;&nbsp; inserting commands into</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>text files:&nbsp;&nbsp; opening</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a
-          href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+        ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
           >Speaking a Text File Using the Dtsample Applet</a
         ></nobr
       ><br />
@@ -4527,7 +4426,7 @@
         ><b>text files:&nbsp;&nbsp; playing from the Sample applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet.md"
+        ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet"
           >Playing Selected Text from the Dtsample Applet</a
         ></nobr
       ><br />
@@ -4536,7 +4435,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_edit_and_play_text_from_the_dectalk_speak_applet"
           >Editing a Text File and Playing Selected Segments from the Speak
           Applet</a
         ></nobr
@@ -4544,192 +4443,182 @@
       &nbsp;&nbsp;<nobr><b>text queuing with TextToSpeechSpeak</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_important_text_queuing_information.md"
+        ><a href="idh_sdk_1_important_text_queuing_information"
           >Important Text-Queuing Information</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>text tuning</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_2_text_tuning_example.md"
-          >Text-Tuning Example</a
-        ></nobr
+        ><a href="idh_ref_2_text_tuning_example">Text-Tuning Example</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechAddBuffer</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechaddbuffer.md"
+        ><a href="idh_sdk_2_texttospeechaddbuffer"
           >TextToSpeechAddBuffer</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechCloseInMemory</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechcloseinmemory.md"
+        ><a href="idh_sdk_2_texttospeechcloseinmemory"
           >TextToSpeechCloseInMemory</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechCloseLang</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechcloselang.md">TextToSpeechCloseLang</a></nobr
+        ><a href="texttospeechcloselang">TextToSpeechCloseLang</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechCloseLogFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechcloselogfile.md"
+        ><a href="idh_sdk_2_texttospeechcloselogfile"
           >TextToSpeechCloseLogFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechCloseWaveOutFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+        ><a href="idh_sdk_2_texttospeechclosewaveoutfile"
           >TextToSpeechCloseWaveOutFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechEnumLangs</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechenumlangs.md">TextToSpeechEnumLangs</a></nobr
+        ><a href="texttospeechenumlangs">TextToSpeechEnumLangs</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechGetCaps</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetcaps.md"
-          >TextToSpeechGetCaps</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechgetcaps">TextToSpeechGetCaps</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechGetFeatures</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechgetfeatures.md">TextToSpeechGetFeatures</a></nobr
+        ><a href="texttospeechgetfeatures">TextToSpeechGetFeatures</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechGetLanguage</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetlanguage.md"
+        ><a href="idh_sdk_2_texttospeechgetlanguage"
           >TextToSpeechGetLanguage</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechGetRate</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetrate.md"
-          >TextToSpeechGetRate</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechgetrate">TextToSpeechGetRate</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechGetSpeaker</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetspeaker.md"
+        ><a href="idh_sdk_2_texttospeechgetspeaker"
           >TextToSpeechGetSpeaker</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechGetStatus</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechgetstatus.md"
+        ><a href="idh_sdk_2_texttospeechgetstatus"
           >TextToSpeechGetStatus</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechLoadUserDictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechloaduserdictionary.md"
+        ><a href="idh_sdk_2_texttospeechloaduserdictionary"
           >TextToSpeechLoadUserDictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechOpenInMemory</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+        ><a href="idh_sdk_2_texttospeechopeninmemory"
           >TextToSpeechOpenInMemory</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechOpenLogFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+        ><a href="idh_sdk_2_texttospeechopenlogfile"
           >TextToSpeechOpenLogFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechOpenWaveOutFile</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+        ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
           >TextToSpeechOpenWaveOutFile</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechPause</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechpause.md">TextToSpeechPause</a></nobr
+        ><a href="idh_sdk_2_texttospeechpause">TextToSpeechPause</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechReset</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechreset.md">TextToSpeechReset</a></nobr
+        ><a href="idh_sdk_2_texttospeechreset">TextToSpeechReset</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechResume</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechresume.md">TextToSpeechResume</a></nobr
+        ><a href="idh_sdk_2_texttospeechresume">TextToSpeechResume</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechReturnBuffer</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechreturnbuffer.md"
+        ><a href="idh_sdk_2_texttospeechreturnbuffer"
           >TextToSpeechReturnBuffer</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechSelectLang</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechselectlang.md">TextToSpeechSelectLang</a></nobr
+        ><a href="texttospeechselectlang">TextToSpeechSelectLang</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechSetLanguage</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetlanguage.md"
+        ><a href="idh_sdk_2_texttospeechsetlanguage"
           >TextToSpeechSetLanguage</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechSetRate</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetrate.md"
-          >TextToSpeechSetRate</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechsetrate">TextToSpeechSetRate</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechSetSpeaker</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsetspeaker.md"
+        ><a href="idh_sdk_2_texttospeechsetspeaker"
           >TextToSpeechSetSpeaker</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechShutdown</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechshutdown.md"
-          >TextToSpeechShutdown</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechshutdown">TextToSpeechShutdown</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechSpeak</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_important_text_queuing_information.md"
+        ><a href="idh_sdk_1_important_text_queuing_information"
           >Important Text-Queuing Information</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechspeak.md">TextToSpeechSpeak</a></nobr
+        ><a href="idh_sdk_2_texttospeechspeak">TextToSpeechSpeak</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b
@@ -4737,105 +4626,103 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechSpeak:&nbsp;&nbsp; text queuing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_important_text_queuing_information.md"
+        ><a href="idh_sdk_1_important_text_queuing_information"
           >Important Text-Queuing Information</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechStartLang</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechstartlang.md">TextToSpeechStartLang</a></nobr
+        ><a href="texttospeechstartlang">TextToSpeechStartLang</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechStartup (UNIX only)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartup_unix_only.md"
+        ><a href="idh_sdk_2_texttospeechstartup_unix_only"
           >TextToSpeechStartup (UNIX only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechStartup (Windows only)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartup_windows_only.md"
+        ><a href="idh_sdk_2_texttospeechstartup_windows_only"
           >TextToSpeechStartup (Windows only)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechStartupEx</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechstartupex.md"
+        ><a href="idh_sdk_2_texttospeechstartupex"
           >TextToSpeechStartupEx</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechSync</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechsync.md">TextToSpeechSync</a></nobr
+        ><a href="idh_sdk_2_texttospeechsync">TextToSpeechSync</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechTyping</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechtyping.md">TextToSpeechTyping</a></nobr
+        ><a href="texttospeechtyping">TextToSpeechTyping</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechUnloadUserDictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechunloaduserdictionary.md"
+        ><a href="idh_sdk_2_texttospeechunloaduserdictionary"
           >TextToSpeechUnloadUserDictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechVersion</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_texttospeechversion.md"
-          >TextToSpeechVersion</a
-        ></nobr
+        ><a href="idh_sdk_2_texttospeechversion">TextToSpeechVersion</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TextToSpeechVersionEx</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="texttospeechversionex.md">TextToSpeechVersionEx</a></nobr
+        ><a href="texttospeechversionex">TextToSpeechVersionEx</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Tone [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_tone_tone.md">Tone [:tone]</a></nobr
+        ><a href="idh_ref_1_tone_tone">Tone [:tone]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Tone [:&nbsp;&nbsp;tone] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_tone_tone.md">Tone [:tone]</a></nobr
+        ><a href="idh_ref_1_tone_tone">Tone [:tone]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Tone table</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table.md">Pitch and Duration of Tones</a></nobr
+        ><a href="idh_ref_3_tone_table">Pitch and Duration of Tones</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Tone table:&nbsp;&nbsp; overview</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table.md">Pitch and Duration of Tones</a></nobr
+        ><a href="idh_ref_3_tone_table">Pitch and Duration of Tones</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Tone table:&nbsp;&nbsp; used to code musical sounds</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_tone_table_2.md">Tone Table</a></nobr
+        ><a href="idh_ref_3_tone_table_2">Tone Table</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>toolbar</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
           >Associating a macro with a toolbar button</a
         ></nobr
       ><br />
@@ -4843,7 +4730,7 @@
         ><b>toolbar:&nbsp;&nbsp; associating Word macro with</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
           >Associating a macro with a toolbar button</a
         ></nobr
       ><br />
@@ -4851,7 +4738,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
           >To launch and configure the DECtalk Software Text-To-Speech Server</a
         ></nobr
       ><br />
@@ -4860,125 +4747,125 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server.md"
+          href="idh_nt_apps_to_launch_and_configure_the_dectalk_software_text_to_speech_server"
           >To launch and configure the DECtalk Software Text-To-Speech Server</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_BUFFER_T structure</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_buffer_t_structure_ttsapi_h"
           >TTS_BUFFER_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_CAPS_T structure</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_2_tts_caps_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_2_tts_caps_t_structure_ttsapi_h"
           >TTS_CAPS_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_CAPS_T Structure (ttsapi.h)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="tts_caps_t_structure_ttsapi_h.md"
+        ><a href="tts_caps_t_structure_ttsapi_h"
           >TTS_CAPS_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_FORCE flag</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_controlling_queuing_with_flags.md"
+        ><a href="idh_sdk_1_controlling_queuing_with_flags"
           >Controlling Queuing with Flags</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_FORCE flag:&nbsp;&nbsp; description</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_controlling_queuing_with_flags.md"
+        ><a href="idh_sdk_1_controlling_queuing_with_flags"
           >Controlling Queuing with Flags</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_INDEX_T structure</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_index_t_structure_ttsapi_h"
           >TTS_INDEX_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_NORMAL flag</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_controlling_queuing_with_flags.md"
+        ><a href="idh_sdk_1_controlling_queuing_with_flags"
           >Controlling Queuing with Flags</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_NORMAL flag:&nbsp;&nbsp; description</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_controlling_queuing_with_flags.md"
+        ><a href="idh_sdk_1_controlling_queuing_with_flags"
           >Controlling Queuing with Flags</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>TTS_PHONEME_T structure</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h.md"
+        ><a href="idh_sdk_1_tts_phoneme_t_structure_ttsapi_h"
           >TTS_PHONEME_T Structure (ttsapi.h)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Ursula</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>User dictionary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary"
           >Creating a User Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary_2.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary_2"
           >Creating a User Dictionary (Windows)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet"
           >Loading a User Dictionary from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_of_the_user_dictionary.md"
+        ><a href="idh_sdk_1_loading_of_the_user_dictionary"
           >Loading the User Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_the_user_dictionary.md"
+        ><a href="idh_sdk_1_loading_the_user_dictionary"
           >Loading the User Dictionary (Windows)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary.md"
+        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary"
           >Saving and Compiling the User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_user_dictionary.md">user dictionary</a></nobr
+        ><a href="idh_nt_apps_user_dictionary">user dictionary</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>User Dictionary Build Tool</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
           >Overview of the User Dictionary Build Tool</a
         ></nobr
       ><br />
@@ -4986,7 +4873,7 @@
         ><b>User Dictionary Build Tool:&nbsp;&nbsp; components of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
           >Overview of the User Dictionary Build Tool</a
         ></nobr
       ><br />
@@ -4994,14 +4881,14 @@
         ><b>User Dictionary Build Tool:&nbsp;&nbsp; overview of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool.md"
+        ><a href="idh_nt_apps_overview_of_the_user_dictionary_build_tool"
           >Overview of the User Dictionary Build Tool</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>User dictionary builder</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_user_dictionary_builder.md"
+        ><a href="idh_nt_apps_user_dictionary_builder"
           >user dictionary builder</a
         ></nobr
       ><br />
@@ -5011,7 +4898,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_build_a_user_dictionary.md"
+        ><a href="idh_nt_apps_to_build_a_user_dictionary"
           >Building a User Dictionary</a
         ></nobr
       ><br />
@@ -5019,12 +4906,12 @@
         ><b>User dictionary builder:&nbsp;&nbsp; creating</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary"
           >Creating a User Dictionary (UNIX)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_creating_a_user_dictionary_2.md"
+        ><a href="idh_sdk_1_creating_a_user_dictionary_2"
           >Creating a User Dictionary (Windows)</a
         ></nobr
       ><br />
@@ -5032,7 +4919,7 @@
         ><b>User dictionary builder:&nbsp;&nbsp; loading (UNIX)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_of_the_user_dictionary.md"
+        ><a href="idh_sdk_1_loading_of_the_user_dictionary"
           >Loading the User Dictionary (UNIX)</a
         ></nobr
       ><br />
@@ -5040,7 +4927,7 @@
         ><b>User dictionary builder:&nbsp;&nbsp; loading (Windows)</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_loading_the_user_dictionary.md"
+        ><a href="idh_sdk_1_loading_the_user_dictionary"
           >Loading the User Dictionary (Windows)</a
         ></nobr
       ><br />
@@ -5051,7 +4938,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet.md"
+          href="idh_nt_apps_to_load_a_user_dictionary_from_the_dectalk_speak_applet"
           >Loading a User Dictionary from the Speak Applet</a
         ></nobr
       ><br />
@@ -5059,33 +4946,33 @@
         ><b>User dictionary builder:&nbsp;&nbsp; saving and compiling</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary.md"
+        ><a href="idh_nt_apps_to_save_and_compile_the_user_dictionary"
           >Saving and Compiling the User Dictionary</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>using DECtalk Software in-line commands</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
           >Changing voices using DECtalk Software in-line commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Using the Components</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="using_the_components.md">Using the Components</a></nobr
+        ><a href="using_the_components">Using the Components</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Val</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voice-control commands</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_voice_control_command.md"
+        ><a href="idh_nt_apps_voice_control_command"
           >voice-control command</a
         ></nobr
       ><br />
@@ -5093,52 +4980,52 @@
         ><b>voice-control commands:&nbsp;&nbsp; examples of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+        ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
           >Inserting DECtalk Software In-Line Commands (Syntax Rules)</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voice changes</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+        ><a href="idh_sdk_3_saving_changes_to_val_s_voice"
           >Saving Changes as Val's Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voice changes:&nbsp;&nbsp; saving</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+        ><a href="idh_sdk_3_saving_changes_to_val_s_voice"
           >Saving Changes as Val's Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voice quality</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_voice_quality.md"
+        ><a href="idh_sdk_3_changing_voice_quality"
           >Changing Voice Quality</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voice quality:&nbsp;&nbsp; specifying</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_changing_voice_quality.md"
+        ><a href="idh_sdk_3_changing_voice_quality"
           >Changing Voice Quality</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voice selections</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_changing_voice_selections.md"
+        ><a href="idh_nt_apps_changing_voice_selections"
           >Changing Voice Selections</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
           >Changing voices using DECtalk Software in-line commands</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu.md"
+        ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu"
           >Changing voices using the Voice menu</a
         ></nobr
       ><br />
@@ -5149,7 +5036,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu.md"
+        ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu"
           >Changing voices using the Voice menu</a
         ></nobr
       ><br />
@@ -5159,7 +5046,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+        ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
           >Changing voices using DECtalk Software in-line commands</a
         ></nobr
       ><br />
@@ -5167,141 +5054,141 @@
         ><b>voice selections:&nbsp;&nbsp; description of</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_changing_voice_selections.md"
+        ><a href="idh_nt_apps_changing_voice_selections"
           >Changing Voice Selections</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voices</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
           >Customizing a DECtalk Software Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_voice_selection_voice.md">Name [:name]</a></nobr
+        ><a href="idh_ref_1_voice_selection_voice">Name [:name]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voices:&nbsp;&nbsp; customizing</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice.md"
+        ><a href="idh_sdk_3_customizing_a_dectalk_software_voice"
           >Customizing a DECtalk Software Voice</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>voices:&nbsp;&nbsp; speaker definitions for</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Volume [</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_volume_volume.md">Volume [:volume]</a></nobr
+        ><a href="idh_ref_1_volume_volume">Volume [:volume]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>Volume [:&nbsp;&nbsp;volume] in-line command</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_1_volume_volume.md">Volume [:volume]</a></nobr
+        ><a href="idh_ref_1_volume_volume">Volume [:volume]</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>vowels</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>vowels:&nbsp;&nbsp; phonemic symbols for</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_ref_3_phonemic_symbols_2.md"
+        ><a href="idh_ref_3_phonemic_symbols_2"
           >Phonemic Symbols - U.S. English</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>wave-file mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="wave_file_mode.md">wave-file mode</a></nobr
+        ><a href="wave_file_mode">wave-file mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>WAVE file</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application.md"
+          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application"
           >Saving Text as a .WAV File from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_wave_file.md">WAVE file</a></nobr
+        ><a href="idh_nt_apps_wave_file">WAVE file</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_wave_file_mode.md">Wave-File Mode</a></nobr
+        ><a href="idh_sdk_1_wave_file_mode">Wave-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>WAVE file:&nbsp;&nbsp; mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_wave_file_mode.md">Wave-File Mode</a></nobr
+        ><a href="idh_sdk_1_wave_file_mode">Wave-File Mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr
         ><b>WAVE file:&nbsp;&nbsp; saving from Speak applet</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application.md"
+          href="idh_nt_apps_to_save_text_as_a_wave_file_from_the_dectalk_speak_application"
           >Saving Text as a .WAV File from the Speak Applet</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>wave form output</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_wave_form_output.md">wave form output</a></nobr
+        ><a href="idh_nt_apps_wave_form_output">wave form output</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Wendy</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+        ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
           >Definitions of DECtalk Software Voices</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>What's New in DECtalk Software V4.6</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="what_s_new_in_dectalk_software_v4_6.md"
+        ><a href="what_s_new_in_dectalk_software_v4_6"
           >What's New in DECtalk Software V4.6?</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>What's New in DECtalk V4.61?</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="what_s_new_in_dectalk_v4_61.md"
+        ><a href="what_s_new_in_dectalk_v4_61"
           >What's New in DECtalk Software V4.61?</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Window procedure</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_window_procedure_example.md"
+        ><a href="idh_sdk_1_window_procedure_example"
           >Window Procedure Example</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Window procedure:&nbsp;&nbsp; example</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_window_procedure_example.md"
+        ><a href="idh_sdk_1_window_procedure_example"
           >Window Procedure Example</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Window procedures</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
@@ -5311,30 +5198,30 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>word boundary</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_word_boundary.md">word boundary</a></nobr
+        ><a href="idh_nt_apps_word_boundary">word boundary</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>Word macro to run DECtalk</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
           >Associating a macro with a toolbar button</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
           >Creating a Word Macro and associating it with a file or template</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
           >Speaking text with the DECtalk TTS Server</a
         ></nobr
       ><br />
@@ -5344,7 +5231,7 @@
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button.md"
+        ><a href="idh_nt_apps_to_associate_a_macro_with_a_tool_bar_button"
           >Associating a macro with a toolbar button</a
         ></nobr
       ><br />
@@ -5353,7 +5240,7 @@
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
         ><a
-          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template.md"
+          href="idh_nt_apps_to_create_a_word_macro_and_associate_it_with_a_file_or_template"
           >Creating a Word Macro and associating it with a file or template</a
         ></nobr
       ><br />
@@ -5361,107 +5248,105 @@
         ><b>Word macro to run DECtalk:&nbsp;&nbsp; using to speak text</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server.md"
+        ><a href="idh_nt_apps_to_speak_text_with_the_dectalk_tts_server"
           >Speaking text with the DECtalk TTS Server</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>word mode</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_nt_apps_word_mode.md">word mode</a></nobr
+        ><a href="idh_nt_apps_word_mode">word mode</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>WPARAM</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_error_messages.md">Error Messages</a></nobr
+        ><a href="idh_sdk_1_error_messages">Error Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>WPARAM:&nbsp;&nbsp; in callback routine</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_callback_routines_and_window_procedures.md"
+        ><a href="idh_sdk_1_callback_routines_and_window_procedures"
           >Callback Routines and Window Procedures</a
         ></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>WPARAM:&nbsp;&nbsp; in error messages</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_1_error_messages.md">Error Messages</a></nobr
+        ><a href="idh_sdk_1_error_messages">Error Messages</a></nobr
       ><br />
       &nbsp;&nbsp;<nobr><b>WPARAM:&nbsp;&nbsp;dv command options</b></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_assertiveness_as.md">Assertiveness, as</a></nobr
+        ><a href="idh_sdk_3_assertiveness_as">Assertiveness, as</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+        ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
           >Average Pitch, ap, and Pitch Range, pr</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_baseline_fall_bf.md">Baseline Fall, bf</a></nobr
+        ><a href="idh_sdk_3_baseline_fall_bf">Baseline Fall, bf</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_breathiness_br.md">Breathiness, br</a></nobr
+        ><a href="idh_sdk_3_breathiness_br">Breathiness, br</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4.md"
+        ><a href="idh_sdk_3_cascade_vocal_tract_gains_g1_g2_g3_and_g4"
           >Cascade Vocal Tract Gains, g1, g2, g3, and g4</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_design_voice_dv.md"
+        ><a href="idh_sdk_3_design_voice_dv"
           >Design Voice [:dv] Command</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_hat_rise_hr.md">Hat Rise, hr</a></nobr
+        ><a href="idh_sdk_3_hat_rise_hr">Hat Rise, hr</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_head_size_hs.md">Head Size, hs</a></nobr
+        ><a href="idh_sdk_3_head_size_hs">Head Size, hs</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5.md"
+        ><a href="idh_sdk_3_higher_formants_f4_f5_b4_and_b5"
           >Higher Formants, f4, f5, b4, and b5</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_laryngealization_la.md"
-          >Laryngealization, la</a
-        ></nobr
+        ><a href="idh_sdk_3_laryngealization_la">Laryngealization, la</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_lax_breathiness_lx.md">Lax Breathiness, lx</a></nobr
+        ><a href="idh_sdk_3_lax_breathiness_lx">Lax Breathiness, lx</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_loudness_g5.md">Loudness, g5</a></nobr
+        ><a href="idh_sdk_3_loudness_g5">Loudness, g5</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_nopen_fixed_nf.md">Nopen Fixed, nf</a></nobr
+        ><a href="idh_sdk_3_nopen_fixed_nf">Nopen Fixed, nf</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_quickness_qu.md">Quickness, qu</a></nobr
+        ><a href="idh_sdk_3_quickness_qu">Quickness, qu</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_richness_ri.md">Richness, ri</a></nobr
+        ><a href="idh_sdk_3_richness_ri">Richness, ri</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sex_sx.md">Sex, sx</a></nobr
+        ><a href="idh_sdk_3_sex_sx">Sex, sx</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_smoothness_sm.md">Smoothness, sm</a></nobr
+        ><a href="idh_sdk_3_smoothness_sm">Smoothness, sm</a></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn.md"
+        ><a href="idh_sdk_3_sound_source_gains_gv_gh_gf_and_gn"
           >Sound Source Gains, gv, gh, gf, and gn</a
         ></nobr
       ><br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<nobr
-        ><a href="idh_sdk_3_stress_rise_sr.md">Stress Rise, sr</a></nobr
+        ><a href="idh_sdk_3_stress_rise_sr">Stress Rise, sr</a></nobr
       ><br />
     </p>
     <p></p>

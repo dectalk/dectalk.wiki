@@ -98,7 +98,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_baseline_fall_bf.md"
+          <a href="idh_sdk_3_baseline_fall_bf"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -114,7 +114,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_baseline_fall_bf.md"
+          ><a href="idh_sdk_3_baseline_fall_bf"
             ><font
               size="1"
               style="
@@ -149,7 +149,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_baseline_fall_bf.md"
+          <a href="idh_sdk_3_baseline_fall_bf"
             ><font
               size="1"
               style="
@@ -184,7 +184,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_hat_rise_hr.md"
+          <a href="idh_sdk_3_hat_rise_hr"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -200,7 +200,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_hat_rise_hr.md"
+          ><a href="idh_sdk_3_hat_rise_hr"
             ><font
               size="1"
               style="
@@ -235,7 +235,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_hat_rise_hr.md"
+          <a href="idh_sdk_3_hat_rise_hr"
             ><font
               size="1"
               style="
@@ -270,7 +270,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_stress_rise_sr.md"
+          <a href="idh_sdk_3_stress_rise_sr"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -286,7 +286,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_stress_rise_sr.md"
+          ><a href="idh_sdk_3_stress_rise_sr"
             ><font
               size="1"
               style="
@@ -321,7 +321,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_stress_rise_sr.md"
+          <a href="idh_sdk_3_stress_rise_sr"
             ><font
               size="1"
               style="
@@ -356,7 +356,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_assertiveness_as.md"
+          <a href="idh_sdk_3_assertiveness_as"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -372,7 +372,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_assertiveness_as.md"
+          ><a href="idh_sdk_3_assertiveness_as"
             ><font
               size="1"
               style="
@@ -407,7 +407,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_assertiveness_as.md"
+          <a href="idh_sdk_3_assertiveness_as"
             ><font
               size="1"
               style="
@@ -442,7 +442,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_quickness_qu.md"
+          <a href="idh_sdk_3_quickness_qu"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -458,7 +458,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_quickness_qu.md"
+          ><a href="idh_sdk_3_quickness_qu"
             ><font
               size="1"
               style="
@@ -493,7 +493,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_quickness_qu.md"
+          <a href="idh_sdk_3_quickness_qu"
             ><font
               size="1"
               style="
@@ -528,7 +528,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -544,7 +544,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><font
               size="1"
               style="
@@ -579,7 +579,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><font
               size="1"
               style="
@@ -614,7 +614,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -630,7 +630,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          ><a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><font
               size="1"
               style="
@@ -665,7 +665,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr.md"
+          <a href="idh_sdk_3_average_pitch_ap_and_pitch_range_pr"
             ><font
               size="1"
               style="

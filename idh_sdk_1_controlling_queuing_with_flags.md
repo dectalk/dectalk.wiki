@@ -19,7 +19,7 @@
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
-  ><a href="idh_sdk_2_texttospeechspeak.md"
+  ><a href="idh_sdk_2_texttospeechspeak"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechSpeak</font
     ></a
@@ -32,7 +32,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The following three examples illustrate the use of the </font
   ><a
-    href="javascript:BSSCPopup('idh_tts_normal_0x00000000_ttsapi_h.md');"
+    href="javascript:BSSCPopup('idh_tts_normal_0x00000000_ttsapi_h');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_NORMAL</font
@@ -148,7 +148,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >The </font
   ><a
-    href="javascript:BSSCPopup('idh_tts_force_0x00000001_ttsapi_h.md');"
+    href="javascript:BSSCPopup('idh_tts_force_0x00000001_ttsapi_h');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TTS_FORCE</font

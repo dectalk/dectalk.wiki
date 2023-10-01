@@ -20,7 +20,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >After the startup function is called by an application, the application can
     then call </font
-  ><a href="idh_sdk_2_texttospeechspeak.md"
+  ><a href="idh_sdk_2_texttospeechspeak"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >TextToSpeechSpeak</font
     ></a
@@ -135,7 +135,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_1_wave_file_mode.md"
+          <a href="idh_sdk_1_wave_file_mode"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -151,7 +151,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_1_wave_file_mode.md"
+          ><a href="idh_sdk_1_wave_file_mode"
             ><font
               size="1"
               style="
@@ -183,7 +183,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          <a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -199,7 +199,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenwaveoutfile.md"
+          ><a href="idh_sdk_2_texttospeechopenwaveoutfile"
             ><font
               size="1"
               style="
@@ -232,7 +232,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+          <a href="idh_sdk_2_texttospeechclosewaveoutfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -248,7 +248,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechclosewaveoutfile.md"
+          ><a href="idh_sdk_2_texttospeechclosewaveoutfile"
             ><font
               size="1"
               style="
@@ -283,7 +283,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_1_log_file_mode.md"
+          <a href="idh_sdk_1_log_file_mode"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -299,7 +299,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_1_log_file_mode.md"
+          ><a href="idh_sdk_1_log_file_mode"
             ><font
               size="1"
               style="
@@ -331,7 +331,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechopenlogfile.md"
+          <a href="idh_sdk_2_texttospeechopenlogfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -347,7 +347,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopenlogfile.md"
+          ><a href="idh_sdk_2_texttospeechopenlogfile"
             ><font
               size="1"
               style="
@@ -380,7 +380,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechcloselogfile.md"
+          <a href="idh_sdk_2_texttospeechcloselogfile"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -396,7 +396,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechcloselogfile.md"
+          ><a href="idh_sdk_2_texttospeechcloselogfile"
             ><font
               size="1"
               style="
@@ -431,7 +431,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_1_speech_to_memory_mode.md"
+          <a href="idh_sdk_1_speech_to_memory_mode"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -447,7 +447,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_1_speech_to_memory_mode.md"
+          ><a href="idh_sdk_1_speech_to_memory_mode"
             ><font
               size="1"
               style="
@@ -479,7 +479,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechopeninmemory.md"
+          <a href="idh_sdk_2_texttospeechopeninmemory"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -495,7 +495,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechopeninmemory.md"
+          ><a href="idh_sdk_2_texttospeechopeninmemory"
             ><font
               size="1"
               style="
@@ -528,7 +528,7 @@
             line-height: 10.5pt;
           "
         >
-          <a href="idh_sdk_2_texttospeechcloseinmemory.md"
+          <a href="idh_sdk_2_texttospeechcloseinmemory"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -544,7 +544,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechcloseinmemory.md"
+          ><a href="idh_sdk_2_texttospeechcloseinmemory"
             ><font
               size="1"
               style="

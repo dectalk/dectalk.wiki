@@ -37,7 +37,7 @@
     command changes the mode for all text processed after this command. It
     remains in effect until the end of the file is reached or until the next
     mode command is encountered. This is an asynchronous command. Use the </font
-  ><a href="idh_ref_1_sync_sync.md"
+  ><a href="idh_ref_1_sync_sync"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Sync command</font
     ></a
@@ -928,7 +928,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="javascript:BSSCPopup('idh_ref_1_europe_mode_example.md');"
+    href="javascript:BSSCPopup('idh_ref_1_europe_mode_example');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Europe Mode Example</font
@@ -937,7 +937,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="javascript:BSSCPopup('idh_ref_1_math_mode_example.md');"
+    href="javascript:BSSCPopup('idh_ref_1_math_mode_example');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Math Mode Example</font
@@ -946,7 +946,7 @@
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
   <a
-    href="javascript:BSSCPopup('idh_ref_1_name_mode_example.md');"
+    href="javascript:BSSCPopup('idh_ref_1_name_mode_example');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Name Mode Example</font
@@ -954,7 +954,7 @@
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="email_mode_example.md"
+  <a href="email_mode_example"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Email Mode Example</font
     ></a

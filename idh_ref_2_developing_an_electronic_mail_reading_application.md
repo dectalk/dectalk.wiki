@@ -20,7 +20,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >DECtalk Software supplies an e-mail parser for Windows and for Tru64 UNIX
     (not for MS DOS). See the email option of the </font
-  ><a href="idh_ref_1_mode_mode.md"
+  ><a href="idh_ref_1_mode_mode"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Mode command</font
     ></a
@@ -84,7 +84,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_syntactic_symbols.md"
+  <a href="idh_ref_3_syntactic_symbols"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -93,7 +93,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_syntactic_symbols.md"
+  ><a href="idh_ref_3_syntactic_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -158,7 +158,7 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Add the </font
-  ><a href="idh_ref_1_pronounce_pron.md"
+  ><a href="idh_ref_1_pronounce_pron"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Pronounce command</font
     ></a
@@ -203,7 +203,7 @@
     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >Replace the database word with its phoneme text. You must use the </font
-  ><a href="idh_ref_1_phoneme_interpretation_phoneme.md"
+  ><a href="idh_ref_1_phoneme_interpretation_phoneme"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Phoneme Interpretation command</font
     ></a
@@ -265,7 +265,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_phonemic_symbols_2.md"
+  <a href="idh_ref_3_phonemic_symbols_2"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -274,7 +274,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_phonemic_symbols_2.md"
+  ><a href="idh_ref_3_phonemic_symbols_2"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -293,7 +293,7 @@
     text-align: left;
   "
 >
-  <a href="idh_ref_3_tone_table.md"
+  <a href="idh_ref_3_tone_table"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -302,7 +302,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     Click </font
-  ><a href="idh_ref_3_tone_table.md"
+  ><a href="idh_ref_3_tone_table"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >here</font
     ></a
@@ -321,7 +321,7 @@
   "
 >
   <a
-    href="javascript:BSSCPopup('idh_ref_2_example_of_the_use_of_pauses_in_numerical_strings.md');"
+    href="javascript:BSSCPopup('idh_ref_2_example_of_the_use_of_pauses_in_numerical_strings');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><b
       ><font

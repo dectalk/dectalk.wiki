@@ -23,7 +23,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
     >A text-to-speech engine that accesses .lib files without using dynamic link
     libraries (DLLs). See also </font
-  ><a href="dynamic_engine.md"
+  ><a href="dynamic_engine"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >dynamic engine</font
     ></a

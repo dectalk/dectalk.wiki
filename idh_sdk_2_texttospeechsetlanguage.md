@@ -79,14 +79,14 @@
 >
   <font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt"
     >For multi-language programming, see </font
-  ><a href="texttospeechstartlang.md"
+  ><a href="texttospeechstartlang"
     ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt"
       >TextToSpeechStartLang</font
     ></a
   ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt">
     to check for an installed language and to load that language into the
     DECtalk Multi-Language (ML) engine, and see </font
-  ><a href="texttospeechselectlang.md"
+  ><a href="texttospeechselectlang"
     ><font size="1" style="font-family: &quot;Helvetica&quot;; font-size: 9pt"
       >TextToSpeechSelectLang</font
     ></a
@@ -287,7 +287,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_sdk_2_typedef_dword_language_t_ttsapi_h.md');"
+            href="javascript:BSSCPopup('idh_sdk_2_typedef_dword_language_t_ttsapi_h');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><i
               ><font
@@ -637,7 +637,7 @@
             text-align: left;
           "
         >
-          <a href="idh_sdk_2_texttospeechgetlanguage.md"
+          <a href="idh_sdk_2_texttospeechgetlanguage"
             ><img
               src="btn_mini.gif"
               border="0"
@@ -653,7 +653,7 @@
             "
           >
           </font
-          ><a href="idh_sdk_2_texttospeechgetlanguage.md"
+          ><a href="idh_sdk_2_texttospeechgetlanguage"
             ><font
               size="1"
               style="

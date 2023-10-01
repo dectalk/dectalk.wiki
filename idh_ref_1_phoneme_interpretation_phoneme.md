@@ -44,7 +44,7 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >When you phonemicize text, simply put legal phoneme strings in brackets.
     Phoneme strings are sequences of </font
-  ><a href="idh_ref_3_phonemic_symbols_2.md"
+  ><a href="idh_ref_3_phonemic_symbols_2"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >phoneme symbols</font
     ></a
@@ -80,19 +80,19 @@
   <font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >When phoneme interpretation is on, additional attributes can be associated
     with the phoneme text. These attributes include </font
-  ><a href="idh_ref_3_tone_table.md"
+  ><a href="idh_ref_3_tone_table"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >singing and musical tones</font
     ></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >, </font
-  ><a href="idh_ref_3_stress_symbols.md"
+  ><a href="idh_ref_3_stress_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >stress symbols</font
     ></a
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
     >, and </font
-  ><a href="idh_ref_3_syntactic_symbols.md"
+  ><a href="idh_ref_3_syntactic_symbols"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >syntactic symbols</font
     ></a

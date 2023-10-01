@@ -286,7 +286,7 @@
               letter-spacing: -0.25pt;
             "
             >: Pitch number from </font
-          ><a href="idh_ref_3_tone_table_2.md"
+          ><a href="idh_ref_3_tone_table_2"
             ><font
               size="1"
               style="
@@ -431,7 +431,7 @@
           "
         >
           <a
-            href="javascript:BSSCPopup('idh_ref_3_dectalk_software_singing_happy_birthday.md');"
+            href="javascript:BSSCPopup('idh_ref_3_dectalk_software_singing_happy_birthday');"
             onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
             ><font
               size="1"

@@ -31,7 +31,7 @@
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_3_design_voice_dv.md"
+  <a href="idh_sdk_3_design_voice_dv"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -40,7 +40,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_3_design_voice_dv.md"
+  ><a href="idh_sdk_3_design_voice_dv"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >Design Voice [:dv] Command</font
     ></a
@@ -48,7 +48,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+  <a href="idh_sdk_3_definitions_of_dectalk_software_voices"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -57,14 +57,14 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_3_definitions_of_dectalk_software_voices.md"
+  ><a href="idh_sdk_3_definitions_of_dectalk_software_voices"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >Definitions of DECtalk Software Voices</font
     ></a
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_3_changing_gender_and_head_size.md"
+  <a href="idh_sdk_3_changing_gender_and_head_size"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -73,14 +73,14 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_3_changing_gender_and_head_size.md"
+  ><a href="idh_sdk_3_changing_gender_and_head_size"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >Changing Gender and Head Size</font
     ></a
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_3_changing_voice_quality.md"
+  <a href="idh_sdk_3_changing_voice_quality"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -89,14 +89,14 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_3_changing_voice_quality.md"
+  ><a href="idh_sdk_3_changing_voice_quality"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >Changing Voice Quality</font
     ></a
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_3_changing_pitch_and_intonation.md"
+  <a href="idh_sdk_3_changing_pitch_and_intonation"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -105,14 +105,14 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_3_changing_pitch_and_intonation.md"
+  ><a href="idh_sdk_3_changing_pitch_and_intonation"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >Changing Pitch and Intonation</font
     ></a
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+  <a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -121,14 +121,14 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads.md"
+  ><a href="idh_sdk_3_changing_relative_gains_and_avoiding_overloads"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >Changing Relative Gains and Avoiding Overloads</font
     ></a
   >
 </p>
 <p align="left" style="margin-top: 3pt; margin-bottom: 3pt; text-align: left">
-  <a href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+  <a href="idh_sdk_3_saving_changes_to_val_s_voice"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -137,7 +137,7 @@
       alt="btn_mini.gif" /></a
   ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt">
   </font
-  ><a href="idh_sdk_3_saving_changes_to_val_s_voice.md"
+  ><a href="idh_sdk_3_saving_changes_to_val_s_voice"
     ><font size="2" style="font-family: &quot;HELVETICA&quot;; font-size: 10pt"
       >Saving Changes as Val's Voice</font
     ></a

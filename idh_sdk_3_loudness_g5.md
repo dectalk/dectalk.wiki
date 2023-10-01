@@ -108,7 +108,7 @@
   ><br />
   DECtalk Software comes with volume control so that modification of the g5
   option should not be necessary. Using the
-  <a href="idh_ref_1_volume_volume.md"
+  <a href="idh_ref_1_volume_volume"
     ><font size="1" style="font-family: &quot;HELVETICA&quot;; font-size: 9pt"
       >Volume command</font
     ></a

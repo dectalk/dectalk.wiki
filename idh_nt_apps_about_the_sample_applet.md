@@ -23,7 +23,7 @@
     applet and speak a text file, you can then learn more about controlling
     voice characteristics through </font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps_voice_control_command.md');"
+    href="javascript:BSSCPopup('idh_nt_apps_voice_control_command');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >voice-control commands</font
@@ -31,7 +31,7 @@
   ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt">
     and the </font
   ><a
-    href="javascript:BSSCPopup('idh_nt_apps_user_dictionary.md');"
+    href="javascript:BSSCPopup('idh_nt_apps_user_dictionary');"
     onmouseover="if ((parseInt(navigator.appVersion) >= 4) &amp;&amp; (typeof(BSPSPopupOnMouseOver) == 'function') ) BSPSPopupOnMouseOver(event);;"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >user dictionary</font
@@ -46,7 +46,7 @@
   >
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="dectalk_hlp_(w95sec.md"
+  <a href="dectalk_hlp_(w95sec"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -59,7 +59,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file.md"
+  ><a href="idh_nt_apps_to_start_the_sample_applet_and_open_a_text_file"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Open a text file for speaking</font
     ></a
@@ -71,7 +71,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+  <a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -84,7 +84,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules.md"
+  ><a href="idh_nt_apps_inserting_voice_control_commands_syntax_rules"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Insert voice control commands</font
     ></a
@@ -112,7 +112,7 @@
     text-align: left;
   "
 >
-  <a href="dectalk_hlp_(w95sec.md"
+  <a href="dectalk_hlp_(w95sec"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -125,7 +125,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu.md"
+  ><a href="idh_nt_apps_to_change_voices_using_the_speaking_voice_menu"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Using the speaking voice menu</font
     ></a
@@ -145,7 +145,7 @@
     text-align: left;
   "
 >
-  <a href="dectalk_hlp_(w95sec.md"
+  <a href="dectalk_hlp_(w95sec"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -158,7 +158,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands.md"
+  ><a href="idh_nt_apps_to_change_voices_using_voice_control_commands"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Using voice control commands</font
     ></a
@@ -170,7 +170,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="dectalk_hlp_(w95sec.md"
+  <a href="dectalk_hlp_(w95sec"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -183,7 +183,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet.md"
+  ><a href="idh_nt_apps_to_edit_a_text_file_from_the_sample_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Edit a text file</font
     ></a
@@ -195,7 +195,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="dectalk_hlp_(w95sec.md"
+  <a href="dectalk_hlp_(w95sec"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -208,7 +208,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet.md"
+  ><a href="idh_nt_apps_to_play_selected_text_from_the_sample_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Play selected text</font
     ></a
@@ -220,7 +220,7 @@
   </font>
 </p>
 <p align="left" style="margin-top: 0pt; margin-bottom: 8pt; text-align: left">
-  <a href="dectalk_hlp_(w95sec.md"
+  <a href="dectalk_hlp_(w95sec"
     ><img
       src="btn_mini.gif"
       border="0"
@@ -233,7 +233,7 @@
     style="font-family: &quot;Helvetica&quot;; font-size: 10pt; color: black"
   >
   </font
-  ><a href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet.md"
+  ><a href="idh_nt_apps_to_change_the_speaking_rate_from_the_sample_applet"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >Change the speaking rate</font
     ></a

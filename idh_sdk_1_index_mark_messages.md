@@ -115,7 +115,7 @@
     >The LPARAM parameter contains the index mark value. Note that the index
     mark information can also be returned in the Buffer Message. This happens
     when the text-to-speech system is in the </font
-  ><a href="idh_sdk_1_special_text_to_speech_modes.md"
+  ><a href="idh_sdk_1_special_text_to_speech_modes"
     ><font size="2" style="font-family: &quot;Helvetica&quot;; font-size: 10pt"
       >speech-to-memory mode</font
     ></a
